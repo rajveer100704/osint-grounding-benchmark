@@ -1,0 +1,511 @@
+{
+  "target": "nasa.gov",
+  "run_id": 2,
+  "evidence_pool": [
+    {
+      "tool": "whois",
+      "target": "nasa.gov",
+      "kind": "registrar",
+      "value": "get.gov",
+      "source": "WHOIS",
+      "detail": "domain registrar of record",
+      "confidence": 0.95,
+      "fingerprint": "cf44253923cb"
+    },
+    {
+      "tool": "whois",
+      "target": "nasa.gov",
+      "kind": "creation_date",
+      "value": "1997-10-02",
+      "source": "WHOIS",
+      "detail": "domain creation date",
+      "confidence": 0.95,
+      "fingerprint": "9fcb8c9c8fec"
+    },
+    {
+      "tool": "whois",
+      "target": "nasa.gov",
+      "kind": "expiration_date",
+      "value": "2027-07-31",
+      "source": "WHOIS",
+      "detail": "domain expiration date",
+      "confidence": 0.95,
+      "fingerprint": "df9850206b9f"
+    },
+    {
+      "tool": "whois",
+      "target": "nasa.gov",
+      "kind": "name_server",
+      "value": "a1-32.akam.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "c0c8efc069ff"
+    },
+    {
+      "tool": "whois",
+      "target": "nasa.gov",
+      "kind": "name_server",
+      "value": "a12-64.akam.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "d729b3ca2848"
+    },
+    {
+      "tool": "whois",
+      "target": "nasa.gov",
+      "kind": "name_server",
+      "value": "a14-67.akam.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "9de703f53a84"
+    },
+    {
+      "tool": "whois",
+      "target": "nasa.gov",
+      "kind": "name_server",
+      "value": "a5-66.akam.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "82258c533cf2"
+    },
+    {
+      "tool": "whois",
+      "target": "nasa.gov",
+      "kind": "name_server",
+      "value": "a8-66.akam.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "880b4895a01f"
+    },
+    {
+      "tool": "whois",
+      "target": "nasa.gov",
+      "kind": "name_server",
+      "value": "a9-64.akam.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "8422bfaffdcc"
+    },
+    {
+      "tool": "whois",
+      "target": "nasa.gov",
+      "kind": "registrant_org",
+      "value": "National Aeronautics and Space Administration",
+      "source": "WHOIS",
+      "detail": "public registrant organisation",
+      "confidence": 0.95,
+      "fingerprint": "ac03b159ae7a"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.a",
+      "value": "192.0.66.108",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "9fcd39fa564a"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.aaaa",
+      "value": "2a04:fa87:fffd::c000:426c",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "2dcc3f588c69"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.mx",
+      "value": "0 nasa-gov.mail.protection.outlook.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "252b1d0fb004"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.ns",
+      "value": "a12-64.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "e41f32938d64"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.ns",
+      "value": "a9-64.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "f14d050afbbf"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.ns",
+      "value": "a8-66.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "d8a298f51dcf"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.ns",
+      "value": "a14-67.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "ca5a6cd041d7"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.ns",
+      "value": "a5-66.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "6482f9a3e07f"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.ns",
+      "value": "a1-32.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "517c4da77f15"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "apple-domain-verification=qw51K0kGzRHLbN9S",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "9b49e0ffe757"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "google-site-verification=BUxd0xTJY4ZjGohBwKDpNms-yOATz92Y54kgme4eKHs",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "126ce9ad5165"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "amazonses:PvUL7T41LO87xjr+2nfgxTu11i75NeT9HzY3xYv82Ko=",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "9f2739d139d3"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "webexdomainverification.1YPST=f98a61ea-b92e-41f2-87aa-5651b2af43b8",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c729cf9cd1e2"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "1HqDXPHdt8JOt02qy6FB+l3+Z1zXScqcPxlE/faXjZLS9FRbVhHCUCHQE2bWofZt2TWKPchjjma3Pqli4FULFw==",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "9468463ec51a"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "n39n7frbwnkhcmky2nps779y4ttn61wl",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "a649a7b1511d"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "atlassian-sending-domain-verification=4730ddf4-d24e-4a91-9612-cb14998d0e47",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "7d120fd6109d"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "smartsheet-site-validation=gnL11HAQqHlH1tQabmxKf12b5ZCNxJfx",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "a186115e77da"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "google-site-verification=ZKpcXLqaBX3jND8Fybkvr3MaaOpC_6MRjXBYm0XNkJQ",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "fb93972aed67"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "mj8729pr7k44dx62wwtx5745xr5njzkn",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d56be8162ec7"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "amazonses:FXFVeQnEO3Wua+aY/H4aOIH3sSwteE+7YpGrwm8kF/s=",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "dbe2bdc261fa"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "v=spf1 include:_spf-4a.nasa.gov include:_spf-4b.nasa.gov include:_spf-4c.nasa.gov include:_spf-4d.nasa.gov include:_spf-4g.nasa.gov include:_spf-4m.nasa.gov include:_spf-4x.nasa.gov include:_spf-6a.nasa.gov include:spf.protection.outlook.com -all",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "8a234bd79049"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "MS=ms93625004",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c60e87253626"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "openai-domain-verification=dv-Fbq5PVntP9qLelQPUBKniDjr",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "b2b7366806aa"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "docusign=4025560e-93c9-4920-bb13-849c6fc35d58",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "363af257e7eb"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "pvv8mevb6qrmqvqi8alhmreg42",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e225d24a3383"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "nmh1f9tgxhmfmjkshg7qh595drdfgnf1",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "7782b0ea511a"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "openai-domain-verification=dv-CO0ENDLO7EB9V5E4JnmE6pS8",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "18387f34e652"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "HRlHXyx8jXo+9pIaJWFVBPOLVfeI2biAj3VT1woaTFpp05D5/q6AoD5KpUgws539/d2jl8wBJiEr58OEsRVugQ==",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "8441aba8bc19"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "atlassian-domain-verification=oNzRM7G9GIAL/LLP5c7sPOQiAHsHrQ1hKcU7GGZ0ADRZJFhUB/upe935/2RYq/jO",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "6d4a481cfb7d"
+    },
+    {
+      "tool": "dns",
+      "target": "nasa.gov",
+      "kind": "dns.txt",
+      "value": "uechcfoubh169akghg2214p54n",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "8e64e0a3076f"
+    },
+    {
+      "tool": "shodan",
+      "target": "nasa.gov",
+      "kind": "open_port",
+      "value": "80",
+      "source": "https://internetdb.shodan.io/192.0.66.108",
+      "detail": "open TCP port on 192.0.66.108",
+      "confidence": 0.95,
+      "fingerprint": "3eeccfe62b3c"
+    },
+    {
+      "tool": "shodan",
+      "target": "nasa.gov",
+      "kind": "open_port",
+      "value": "443",
+      "source": "https://internetdb.shodan.io/192.0.66.108",
+      "detail": "open TCP port on 192.0.66.108",
+      "confidence": 0.95,
+      "fingerprint": "649560f86b35"
+    },
+    {
+      "tool": "shodan",
+      "target": "nasa.gov",
+      "kind": "hostname",
+      "value": "go-vip.co",
+      "source": "https://internetdb.shodan.io/192.0.66.108",
+      "detail": "hostname seen on 192.0.66.108",
+      "confidence": 0.95,
+      "fingerprint": "845a556ed62a"
+    },
+    {
+      "tool": "shodan",
+      "target": "nasa.gov",
+      "kind": "cpe",
+      "value": "cpe:/a:f5:nginx",
+      "source": "https://internetdb.shodan.io/192.0.66.108",
+      "detail": "CPE software identifier on 192.0.66.108",
+      "confidence": 0.95,
+      "fingerprint": "683876ac2bc3"
+    },
+    {
+      "tool": "wayback",
+      "target": "nasa.gov",
+      "kind": "wayback.first_snapshot",
+      "value": "1996-12-31",
+      "source": "https://web.archive.org/web/19961231235847/http://www.nasa.gov:80/",
+      "detail": "earliest archived snapshot for this domain",
+      "confidence": 0.95,
+      "fingerprint": "d92efdb61627"
+    },
+    {
+      "tool": "wayback",
+      "target": "nasa.gov",
+      "kind": "wayback.last_snapshot",
+      "value": "2002-10-03",
+      "source": "https://web.archive.org/web/20021003090408/http://www.nasa.gov:80/",
+      "detail": "most recent archived snapshot for this domain",
+      "confidence": 0.95,
+      "fingerprint": "7cd36aa5f923"
+    },
+    {
+      "tool": "wayback",
+      "target": "nasa.gov",
+      "kind": "wayback.snapshot_count",
+      "value": "200",
+      "source": "http://web.archive.org/cdx/search/cdx",
+      "detail": "number of distinct daily snapshots returned (capped at 200)",
+      "confidence": 0.95,
+      "fingerprint": "d58ec6a84e7a"
+    }
+  ],
+  "draft_briefing": "## Target\n**nasa.gov** \u2013 the public domain of the National Aeronautics and Space Administration.\n\n## Key facts\n- Registered through **get.gov** (WHOIS).  \n- Domain created on **1997\u201110\u201102** and set to expire on **2027\u201107\u201131** (WHOIS).  \n- Registrant organization listed as **National Aeronautics and Space Administration** (WHOIS).  \n- Authoritative name servers are all **Akamai** (`a1-32.akam.net` \u2026 `a12-64.akam.net`) (WHOIS/DNS NS).  \n- Primary A record: **192.0.66.108**; AAAA record: **2a04:fa87:fffd::c000:426c** (DNS A/AAAA).  \n- MX points to Outlook protection (`nasa-gov.mail.protection.outlook.com`) (DNS MX).  \n- SPF record aggregates multiple NASA sub\u2011domains and Outlook (`v=spf1 include:_spf-4a.nasa.gov \u2026 include:spf.protection.outlook.com -all`) (DNS TXT).  \n- A large set of TXT verification strings for Apple, Google, Amazon SES, Webex, Atlassian, Smartsheet, OpenAI, Docusign, Microsoft, etc. (DNS TXT).  \n\n## Notable findings\n- **Akamai CDN** is used for DNS resolution, suggesting traffic acceleration and DDoS mitigation (DNS NS).  \n- **Multiple third\u2011party service verifications** (Apple, Google, Amazon SES, Webex, Atlassian, Smartsheet, OpenAI, Docusign, Microsoft) imply integration with those platforms for email, document signing, collaboration, and AI services (DNS TXT).  \n- Shodan shows the IP **192.0.66.108** exposing **ports\u202f80\u202fand\u202f443** (Shodan).  \n- The hostname resolved on Shodan is **go\u2011vip.co** and the CPE string identifies **F5 Nginx** (Shodan).  \n- Wayback Machine records the domain as early as **1996\u201112\u201131** with the last snapshot in **2002\u201110\u201103**, totaling **200** captures (Wayback).  \n\n## Open questions\n- What specific role does the **go\u2011vip.co** hostname play within NASA\u2019s web architecture?  \n- Which services correspond to each verification TXT record, and are they actively used?  \n- Are there additional subdomains or services (e.g., API endpoints) not reflected in the current DNS snapshot?  \n- What web server software is actually running behind the observed F5\u2011Nginx CPE entry?  \n\n*All statements derived solely from the supplied WHOIS, DNS, Shodan, and Wayback evidence.*",
+  "trace": [
+    "plan: First run whois to get registrar, creation/expiry dates, and name servers; next query dns for A/AAAA, MX, NS, TXT, CNAME to map services and subdomains; then use shodan InternetDB to see open ports, hostnames, known vulnerabilities and CPEs; after that search GitHub with code",
+    "decide -> whois: Start with cheap WHOIS lookup to gather registrar, creation dates, and name servers for nasa.gov",
+    "observe: whois: 10 findings (10 new), elapsed 5851 ms",
+    "decide -> dns: Gather A/AAAA, MX, NS, TXT, and CNAME records to map services and subdomains after WHOIS data",
+    "observe: dns: 30 findings (30 new), elapsed 4333 ms",
+    "decide -> shodan: Query Shodan to identify open ports, services, and potential vulnerabilities for nasa.gov",
+    "observe: shodan: 4 findings (4 new), elapsed 1076 ms",
+    "decide -> github: Search GitHub for code referencing nasa.gov to uncover related projects and potential subdomains",
+    "observe: github: 0 findings (0 new), elapsed 3615 ms, error: all GitHub dorks errored \u2014 check rate limit",
+    "decide -> wayback: Gather historical snapshots of nasa.gov to complete tool coverage",
+    "observe: wayback: 3 findings (3 new), elapsed 1923 ms",
+    "decide -> stop: All tools used and evidence gathered"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T09:11:20+00:00",
+    "run_id": 2
+  },
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "dns",
+    "shodan",
+    "github",
+    "wayback",
+    "whois"
+  ]
+}

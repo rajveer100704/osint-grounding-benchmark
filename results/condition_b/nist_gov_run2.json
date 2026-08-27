@@ -1,0 +1,36 @@
+{
+  "condition": "B",
+  "target": "nist.gov",
+  "run_id": 2,
+  "hallucination_rate_draft": 0.294,
+  "hallucination_rate_final": 0.0,
+  "claim_retention": 1.0,
+  "supported_claim_retention": 1.0,
+  "passes_85_guardrail": true,
+  "draft_claim_count": 17,
+  "final_claim_count": 17,
+  "claims_removed": 0,
+  "revision_rounds": 1,
+  "llm_calls": 0,
+  "elapsed_s": 0.02,
+  "evidence_count": 46,
+  "tools_called": [
+    "dns",
+    "shodan",
+    "github",
+    "wayback",
+    "whois"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T09:10:03+00:00",
+    "run_id": 2
+  }
+}

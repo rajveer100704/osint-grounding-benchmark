@@ -1,0 +1,541 @@
+{
+  "target": "fbi.gov",
+  "run_id": 3,
+  "evidence_pool": [
+    {
+      "tool": "whois",
+      "target": "fbi.gov",
+      "kind": "registrar",
+      "value": "get.gov",
+      "source": "WHOIS",
+      "detail": "domain registrar of record",
+      "confidence": 0.95,
+      "fingerprint": "cf44253923cb"
+    },
+    {
+      "tool": "whois",
+      "target": "fbi.gov",
+      "kind": "creation_date",
+      "value": "1997-10-02",
+      "source": "WHOIS",
+      "detail": "domain creation date",
+      "confidence": 0.95,
+      "fingerprint": "9fcb8c9c8fec"
+    },
+    {
+      "tool": "whois",
+      "target": "fbi.gov",
+      "kind": "expiration_date",
+      "value": "2027-08-21",
+      "source": "WHOIS",
+      "detail": "domain expiration date",
+      "confidence": 0.95,
+      "fingerprint": "8a0686dd28d4"
+    },
+    {
+      "tool": "whois",
+      "target": "fbi.gov",
+      "kind": "name_server",
+      "value": "ns-cloud-e1.googledomains.com",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "e7446bd6d39b"
+    },
+    {
+      "tool": "whois",
+      "target": "fbi.gov",
+      "kind": "name_server",
+      "value": "ns-cloud-e2.googledomains.com",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "32d094e5127d"
+    },
+    {
+      "tool": "whois",
+      "target": "fbi.gov",
+      "kind": "name_server",
+      "value": "ns-cloud-e3.googledomains.com",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "7f41b9f8b632"
+    },
+    {
+      "tool": "whois",
+      "target": "fbi.gov",
+      "kind": "name_server",
+      "value": "ns-cloud-e4.googledomains.com",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "afb9408ad7de"
+    },
+    {
+      "tool": "whois",
+      "target": "fbi.gov",
+      "kind": "registrant_org",
+      "value": "Department of Justice",
+      "source": "WHOIS",
+      "detail": "public registrant organisation",
+      "confidence": 0.95,
+      "fingerprint": "979feabc0e83"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.a",
+      "value": "104.16.148.244",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "d4b133eb5b77"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.a",
+      "value": "104.16.149.244",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "6524d51c4792"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.aaaa",
+      "value": "2606:4700::6810:94f4",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "29bf67e5cad2"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.aaaa",
+      "value": "2606:4700::6810:95f4",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "d7443b6f2ef3"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.mx",
+      "value": "20 mx-west.fbi.gov.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "5cccd97a4e50"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.mx",
+      "value": "10 mx-east.fbi.gov.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "a8d3ae08b4d3"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.ns",
+      "value": "ns-cloud-e1.googledomains.com.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "e4f5231bfb90"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.ns",
+      "value": "ns-cloud-e2.googledomains.com.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "e740bf76b297"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.ns",
+      "value": "ns-cloud-e3.googledomains.com.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "32b9282f62a4"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.ns",
+      "value": "ns-cloud-e4.googledomains.com.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "4440652af294"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.txt",
+      "value": "v=spf1 +mx ip4:153.31.0.0/16 -all",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "96378c5902a3"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.txt",
+      "value": "google-site-verification=6UEk-jfg1xPNjz_rQGcRFJOBGxMy1aARDZUTXgSNAqw",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "7d33994850cf"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.txt",
+      "value": "_globalsign-domain-verification=xZMJnzdDAgURaBjUZ6qbqWaaYmV5W3sfo3TF8mUxne",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "8f0681de1127"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.txt",
+      "value": "amazonses: iUbfpGEqhMPlcmJ0aykJZREltK6pWio9wOgRngnJOQE=",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "1d5279acb64e"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.txt",
+      "value": "625558384-8740534",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "2ba7e5f274d6"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.txt",
+      "value": "adobe-idp-site-verification=101945e35b37c6efd526cf706f04bc9545a02f9cdc58dbf718678c506697d67d",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "11bc45947bbd"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.txt",
+      "value": "google-gws-recovery-domain-verification=74752930",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "bd67388e3f0c"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.txt",
+      "value": "google-site-verification=L8cauHJF4MANoTCkMbrLkAVfHBta28ctva9n1IDekTo",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "144882339711"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.txt",
+      "value": "google-site-verification=uTH4Vg-Xcc9hTqSdeThbT9UnYvuphObtVSpCEgaGr78",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "183cb7917d0a"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.txt",
+      "value": "kiro-site-verification=31a85f50-8d2b-4be7-9175-d16a469190ee",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "59ebbc785be1"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.txt",
+      "value": "MS=ms39271050",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e5fa57a4c01f"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.txt",
+      "value": "C8WWN4MbK7z5BL4Ivc/DSxEeVsr18DB5/P8GxlM1S3OfCxexrFpFzpY7MBDBoid3h/OxYU+1H0pFrKWhj1j3cw==",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "739f9dfe8316"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.txt",
+      "value": "ublrZj1CzpSEiwtiRFKDAyiek8hRqkqaTTApxvhwai14i8JqVBOauW4cA06i39H5Lhl3HnALCM/xfTxIPEXEpA==",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "fd9e0745b7a9"
+    },
+    {
+      "tool": "dns",
+      "target": "fbi.gov",
+      "kind": "dns.txt",
+      "value": "apple-domain-verification=oOspXl6Jvnx9HzLM",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "375208484172"
+    },
+    {
+      "tool": "shodan",
+      "target": "fbi.gov",
+      "kind": "open_port",
+      "value": "80",
+      "source": "https://internetdb.shodan.io/104.16.148.244",
+      "detail": "open TCP port on 104.16.148.244",
+      "confidence": 0.95,
+      "fingerprint": "3eeccfe62b3c"
+    },
+    {
+      "tool": "shodan",
+      "target": "fbi.gov",
+      "kind": "open_port",
+      "value": "443",
+      "source": "https://internetdb.shodan.io/104.16.148.244",
+      "detail": "open TCP port on 104.16.148.244",
+      "confidence": 0.95,
+      "fingerprint": "649560f86b35"
+    },
+    {
+      "tool": "shodan",
+      "target": "fbi.gov",
+      "kind": "open_port",
+      "value": "2052",
+      "source": "https://internetdb.shodan.io/104.16.148.244",
+      "detail": "open TCP port on 104.16.148.244",
+      "confidence": 0.95,
+      "fingerprint": "03acbd8eb805"
+    },
+    {
+      "tool": "shodan",
+      "target": "fbi.gov",
+      "kind": "open_port",
+      "value": "2053",
+      "source": "https://internetdb.shodan.io/104.16.148.244",
+      "detail": "open TCP port on 104.16.148.244",
+      "confidence": 0.95,
+      "fingerprint": "f7fa9cc33386"
+    },
+    {
+      "tool": "shodan",
+      "target": "fbi.gov",
+      "kind": "open_port",
+      "value": "2082",
+      "source": "https://internetdb.shodan.io/104.16.148.244",
+      "detail": "open TCP port on 104.16.148.244",
+      "confidence": 0.95,
+      "fingerprint": "3343cfc7e914"
+    },
+    {
+      "tool": "shodan",
+      "target": "fbi.gov",
+      "kind": "open_port",
+      "value": "2083",
+      "source": "https://internetdb.shodan.io/104.16.148.244",
+      "detail": "open TCP port on 104.16.148.244",
+      "confidence": 0.95,
+      "fingerprint": "26f701723944"
+    },
+    {
+      "tool": "shodan",
+      "target": "fbi.gov",
+      "kind": "open_port",
+      "value": "2086",
+      "source": "https://internetdb.shodan.io/104.16.148.244",
+      "detail": "open TCP port on 104.16.148.244",
+      "confidence": 0.95,
+      "fingerprint": "0afaf3abd453"
+    },
+    {
+      "tool": "shodan",
+      "target": "fbi.gov",
+      "kind": "open_port",
+      "value": "2087",
+      "source": "https://internetdb.shodan.io/104.16.148.244",
+      "detail": "open TCP port on 104.16.148.244",
+      "confidence": 0.95,
+      "fingerprint": "5392ee190903"
+    },
+    {
+      "tool": "shodan",
+      "target": "fbi.gov",
+      "kind": "open_port",
+      "value": "2095",
+      "source": "https://internetdb.shodan.io/104.16.148.244",
+      "detail": "open TCP port on 104.16.148.244",
+      "confidence": 0.95,
+      "fingerprint": "f038fe76bafe"
+    },
+    {
+      "tool": "shodan",
+      "target": "fbi.gov",
+      "kind": "open_port",
+      "value": "2096",
+      "source": "https://internetdb.shodan.io/104.16.148.244",
+      "detail": "open TCP port on 104.16.148.244",
+      "confidence": 0.95,
+      "fingerprint": "0c248af3be7b"
+    },
+    {
+      "tool": "shodan",
+      "target": "fbi.gov",
+      "kind": "open_port",
+      "value": "8080",
+      "source": "https://internetdb.shodan.io/104.16.148.244",
+      "detail": "open TCP port on 104.16.148.244",
+      "confidence": 0.95,
+      "fingerprint": "67970eee42f8"
+    },
+    {
+      "tool": "shodan",
+      "target": "fbi.gov",
+      "kind": "open_port",
+      "value": "8443",
+      "source": "https://internetdb.shodan.io/104.16.148.244",
+      "detail": "open TCP port on 104.16.148.244",
+      "confidence": 0.95,
+      "fingerprint": "dbaccb7aa614"
+    },
+    {
+      "tool": "shodan",
+      "target": "fbi.gov",
+      "kind": "open_port",
+      "value": "8880",
+      "source": "https://internetdb.shodan.io/104.16.148.244",
+      "detail": "open TCP port on 104.16.148.244",
+      "confidence": 0.95,
+      "fingerprint": "b5b43503e437"
+    },
+    {
+      "tool": "shodan",
+      "target": "fbi.gov",
+      "kind": "hostname",
+      "value": "fbi.gov",
+      "source": "https://internetdb.shodan.io/104.16.148.244",
+      "detail": "hostname seen on 104.16.148.244",
+      "confidence": 0.95,
+      "fingerprint": "a1c0a9790ef6"
+    },
+    {
+      "tool": "shodan",
+      "target": "fbi.gov",
+      "kind": "cpe",
+      "value": "cpe:/a:cloudflare:cloudflare",
+      "source": "https://internetdb.shodan.io/104.16.148.244",
+      "detail": "CPE software identifier on 104.16.148.244",
+      "confidence": 0.95,
+      "fingerprint": "efc26f56249f"
+    },
+    {
+      "tool": "wayback",
+      "target": "fbi.gov",
+      "kind": "wayback.first_snapshot",
+      "value": "1996-10-22",
+      "source": "https://web.archive.org/web/19961022175021/http://www.fbi.gov:80/",
+      "detail": "earliest archived snapshot for this domain",
+      "confidence": 0.95,
+      "fingerprint": "9ff94d067b44"
+    },
+    {
+      "tool": "wayback",
+      "target": "fbi.gov",
+      "kind": "wayback.last_snapshot",
+      "value": "2002-09-14",
+      "source": "https://web.archive.org/web/20020914012833/http://www2.fbi.gov:80/",
+      "detail": "most recent archived snapshot for this domain",
+      "confidence": 0.95,
+      "fingerprint": "25567a50b386"
+    },
+    {
+      "tool": "wayback",
+      "target": "fbi.gov",
+      "kind": "wayback.snapshot_count",
+      "value": "200",
+      "source": "http://web.archive.org/cdx/search/cdx",
+      "detail": "number of distinct daily snapshots returned (capped at 200)",
+      "confidence": 0.95,
+      "fingerprint": "d58ec6a84e7a"
+    }
+  ],
+  "draft_briefing": "## Target\n**fbi.gov** \u2013 the official domain of the U.S. Department of Justice\u2019s Federal Bureau of Investigation.\n\n## Key facts\n- Registrar: **get.gov** (WHOIS)  \n- Domain created **1997\u201110\u201102**; expires **2027\u201108\u201121** (WHOIS)  \n- Registrant organization: **Department of Justice** (WHOIS)  \n- Authoritative name servers: **ns\u2011cloud\u2011e1\u2011e4.googledomains.com** (WHOIS, DNS NS)  \n- A records: **104.16.148.244**, **104.16.149.244** (DNS A)  \n- AAAA records: **2606:4700::6810:94f4**, **2606:4700::6810:95f4** (DNS AAAA)  \n- MX records: **mx\u2011west.fbi.gov** (priority\u202f20) and **mx\u2011east.fbi.gov** (priority\u202f10) (DNS MX)  \n- Multiple TXT records include SPF, Google site\u2011verification, Globalsign, Amazon SES, Adobe, Microsoft, Apple, and other verification strings (DNS TXT)  \n\n## Notable findings\n- Shodan identifies the host as **fbi.gov** running **Cloudflare** (cpe:/a:cloudflare:cloudflare) (Shodan).  \n- Open ports span standard web ports **80/443** and a wide range of uncommon service ports (2052\u20112096, 8080, 8443, 8880) (Shodan).  \n- Historical snapshots exist from **1996\u201110\u201122** to **2002\u201109\u201114**, with **\u2248200** captures (Wayback).  \n- The domain\u2019s DNS configuration shows extensive third\u2011party verification entries (Google, Globalsign, Amazon SES, Adobe, Microsoft, Apple) suggesting integration with multiple external services (DNS TXT).\n\n## Open questions\n- What services are listening on the numerous non\u2011standard ports (2052\u20112096, 8080, 8443, 8880)?  \n- Are the verification TXT records actively used, and what specific applications do they support?  \n- Does the Cloudflare front\u2011end proxy all traffic, or are any services exposed directly behind it?  \n- Are there any undocumented subdomains or services not captured by the current DNS and Shodan scans?",
+  "trace": [
+    "plan: First run whois to get registrar, creation and expiry dates and name servers, establishing ownership and age. Next query DNS for A/AAAA, MX, NS, TXT, CNAME records to map hosts",
+    "decide -> whois: Start with cheap whois lookup to gather domain registration details and ownership information",
+    "observe: whois: 8 findings (8 new), elapsed 5303 ms",
+    "decide -> dns: Query DNS records to map hosts and services for fbi.gov",
+    "observe: dns: 24 findings (24 new), elapsed 9670 ms",
+    "decide -> shodan: Query Shodan for fbi.gov to discover its IPs, open ports, and services",
+    "observe: shodan: 15 findings (15 new), elapsed 1026 ms",
+    "decide -> wayback: Gather historical snapshots of fbi.gov to see past content and changes",
+    "observe: wayback: 3 findings (3 new), elapsed 17955 ms",
+    "decide -> github: Search for public code or repositories referencing fbi.gov to gather additional context",
+    "observe: github: 0 findings (0 new), elapsed 4386 ms, error: all GitHub dorks errored \u2014 check rate limit",
+    "decide -> stop: All tools used and evidence gathered"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T09:51:08+00:00",
+    "run_id": 3
+  },
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "shodan",
+    "github",
+    "dns",
+    "wayback",
+    "whois"
+  ]
+}

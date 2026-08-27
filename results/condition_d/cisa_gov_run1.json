@@ -1,0 +1,36 @@
+{
+  "condition": "D",
+  "target": "cisa.gov",
+  "run_id": 1,
+  "hallucination_rate_draft": 0.444,
+  "hallucination_rate_final": 0.444,
+  "claim_count": 9,
+  "validation_counts": {
+    "unsupported": 4,
+    "supported": 4,
+    "partially_supported": 1
+  },
+  "detection_unsupported_rate": 0.4444444444444444,
+  "detection_contradicted_rate": 0.0,
+  "elapsed_s": 0.04,
+  "evidence_count": 105,
+  "tools_called": [
+    "github",
+    "whois",
+    "wayback",
+    "dns",
+    "shodan"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T08:44:28+00:00",
+    "run_id": 1
+  }
+}

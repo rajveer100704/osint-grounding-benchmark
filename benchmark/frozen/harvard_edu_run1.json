@@ -1,0 +1,691 @@
+{
+  "target": "harvard.edu",
+  "run_id": 1,
+  "evidence_pool": [
+    {
+      "tool": "whois",
+      "target": "harvard.edu",
+      "kind": "creation_date",
+      "value": "1985-06-27",
+      "source": "WHOIS",
+      "detail": "domain creation date",
+      "confidence": 0.95,
+      "fingerprint": "0ea29d345096"
+    },
+    {
+      "tool": "whois",
+      "target": "harvard.edu",
+      "kind": "expiration_date",
+      "value": "2027-07-31",
+      "source": "WHOIS",
+      "detail": "domain expiration date",
+      "confidence": 0.95,
+      "fingerprint": "df9850206b9f"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.a",
+      "value": "192.0.66.20",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "7b40e2802ce5"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.mx",
+      "value": "100 mx0a-00171101.pphosted.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "d15ba75199d0"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.mx",
+      "value": "100 mx0b-00171101.pphosted.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "efb545259c9a"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.ns",
+      "value": "a1-171.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "41c9c4498014"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.ns",
+      "value": "a6-66.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "c6fcbe106087"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.ns",
+      "value": "a11-67.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "492b4c36dbed"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.ns",
+      "value": "a16-64.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "2b8ff57fbb1b"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.ns",
+      "value": "a10-66.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "30edf7af8846"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.ns",
+      "value": "a7-65.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "2cb4462f0aee"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=MmfJS0BjLRgcxrlj8kAyNdToKeAmj0fKb-lPOnd5Pmo",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "1fad929090de"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "globalsign-domain-verification=C44DEEAC45AB4DC2B5AD0B9B2E5D5803",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "03e75bfeaf61"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "pardot378242=7001579db574e062735763ba81b54da111abc31facf16bbfa653ab6b8a770988",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "1beafe387089"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "cloudflare_dashboard_sso=ef2b950ccd264aba96ddef41e3cf3475",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "14870da84e37"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "globalsign-domain-verification=5A1F4E0081852ECB9015E837384121AD",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "21b8a83c2a82"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "pardot679353=f93ea3588d69483bf48dbf587511f51d43ddadaae52b8bac6856c8428559a06d",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "72dc64ef28e9"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "globalsign-domain-verification=B8359DCEFBCF837B95E2F82282E4297A",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "895cf0e88369"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "jAykGnWytyLeBseMa8x2/MBve6/yQqana4yrAc1ROoei7uZHUkM2FU0Xx4qI/rm+kOGdImZdoq0fdodgLEw1dg==",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "fd580c081b23"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "globalsign-domain-verification=1C94E0FFAAE95796F597427644D90C03",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "77a219bd0f77"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=xqg8LPF_v_QMEIST789q8xhRDqUEX4_8lQjAvV6YykY",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "3fafe52add06"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=pWvLuNePLYxAbafZw2a95vnBhvcj12DzM9NulT9ujSY",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "495af3cf0de8"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "airtable-verification=b25f432db3cbc5bfc481914364b6ce41",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e8a9adc22636"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "xIGeuA0e5B1BOjTE4IBO806ziFX9G1m2dVJ8zO7CMkmKwZ6MEkMXC0P7n5SRCGOdS9jbceH/7gKYgD4h9FBGKA==",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "4f90899fc583"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "_hyz89h4dzuordjnlhz6kkyujqcd9smf",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "0899b553778e"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "pardot962443=9098884472c5cb29a2e20700b41411cb4aa5ebcf340360e71b2cd8464d8864b6",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "469be5775f9e"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "globalsign-domain-verification=dcc2e5d0d67efc32044ae679c7cf19e6",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "bdb8ae9a8c73"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=xXWxVElKH8ek_eW45CbAqVSMTQgAqLYUNQUrWpOmkrY",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "84acb0dbccc0"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "globalsign-domain-verification=1DDF777ED1ADF45E5FFAFFAAD6774180",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "32fc5e956d85"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=NEWpTHNZnWRWN3trkIMeFbuPVG3ExwOXUHlC9aJ2sks",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "cde4c7a4c875"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "openai-domain-verification=dv-e8vYSnmmPbWxpNte1iIKgvOO",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "fca2e395ae91"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "MS=ms35192554",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "70bdfe6d0527"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "mgverify=45e7fcf3ed36156afa50e8dd90aa36e82af6f11b95e35537b03ecebd434b328a",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "8291f4c6abcc"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "pardot_378242_*=8b485d5cd9114869cff8f307da5fa9287434ebec11621d88c07ce97a7fee06e0",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "aacde19c5586"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "status-page-domain-verification=b4j4g69th3vv",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "4e5acbf4e841"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "atlassian-domain-verification=ASRKBXyOafZgDCRWh1Ylv34hiOSMgAIoNXs8H57rR3aTkuOD5KwJfUN9G3f7Ah/H",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d76b4327ab61"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "globalsign-domain-verification=9ff12eafbeebb02a0f2b0383aef9d1fa",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "9f472ef08697"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "Peh2GHoW8uiAzwS9tTZKlGBn9cMq6Y+XUFtrqmLtqFh1WvloPkzGczPsZcSdDfin4hZ7QiL9J7SM8yr7Yyzi8w==",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "43cb46192146"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "atlassian-domain-verification=Z8oUd5brL6/RGUMCkxs4U0P/RyhpiNJEIVx9HXJLr3uqEQ1eDmTnj1eq1ObCgY1i",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "198f0f76ac62"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "fastly-domain-delgation-vdnblsdg768nm-21052021",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "96cbc5d8eabd"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=DZTZhbBaYJ6AO5j-tHFYBdkwryNywFh2gMUeg3SRDSg",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "0cbf65655f17"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "atlassian-domain-verification=OYfkFwspEELRW6A32BsDVWgvdz8/pLBxVcq7s/mHLBVGqRQRG58XA5LRtDAGpfA7",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ed57447ce27e"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "smartsheet-site-validation=jfLh_IkQNJXuKKpTn7RydwiiaAOLy4CR",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "b2f05f4fa820"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "anthropic-domain-verification-gy5zhc=zmrGT2kyyc2HlnUn6f0utkQB6",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "45c25276bb62"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=DzhZyP8pu0M1-RFghfTcSN-9poidboYRNdfn2Rf2hCQ",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d81f1664a8af"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "brevo-code:30d9f789747b4c124f72dabf24a0a97f",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ffcdf6b70f11"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "status-page-domain-verification=p83gt91wpxms",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "31646ef02e9e"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "adobe-idp-site-verification=66e813947c764d98330002232f383a68df8ad609065abb9482f3805dd2a1902c",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "1586bdc4eccc"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "anthropic-domain-verification-dprfjc=K9LyiFV7zLafnNLNO4lFjyaRx",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "bade5fa69985"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "globalsign-domain-verification=87677a19ae97bfbeec25ff1510a80420",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "5acae623d2e3"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "ciscocidomainverification=41ce9827e3fbbca9ce75d5dbb5a6bc7b089dc4e239c1b56ba828216d1214480",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e637f4d38b6d"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "geneious.com:domain-verification=1781B6exIEsRBzJ0KzPtKg",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e59a8527a34b"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "airtable-verification=8b8110e9283dd87d57b3c5f2f5af2db1",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "12d36864b5bd"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=lY-T8NneGQX1RGXeaoBJjSmT_lx3dLRKDq1xY44ZI5w",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "704fbb60bd3a"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "airtable-verification=a92cef30671587a4f6deb7951c1c3f1a",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "7388a628bee1"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "openai-domain-verification=dv-5z82SztO32q9YBNgFooNBz5v",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "3c751a67aaf3"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "heroku-domain-verification=1qfmzz9vp3kexf4fr5zuliwvpieih2ffz4gexo7tlh4",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "f3fd41293f9f"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "pardot679353=3cc5e124c5020a1e160f01981f45be33a467a1c802711e0e5654184ef56d18c9",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "1ac6b8823516"
+    },
+    {
+      "tool": "dns",
+      "target": "harvard.edu",
+      "kind": "dns.txt",
+      "value": "v=spf1 include:%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email include:spf.mailjet.com ~all",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "75165ae2317b"
+    },
+    {
+      "tool": "shodan",
+      "target": "harvard.edu",
+      "kind": "open_port",
+      "value": "80",
+      "source": "https://internetdb.shodan.io/192.0.66.20",
+      "detail": "open TCP port on 192.0.66.20",
+      "confidence": 0.95,
+      "fingerprint": "3eeccfe62b3c"
+    },
+    {
+      "tool": "shodan",
+      "target": "harvard.edu",
+      "kind": "open_port",
+      "value": "443",
+      "source": "https://internetdb.shodan.io/192.0.66.20",
+      "detail": "open TCP port on 192.0.66.20",
+      "confidence": 0.95,
+      "fingerprint": "649560f86b35"
+    },
+    {
+      "tool": "shodan",
+      "target": "harvard.edu",
+      "kind": "hostname",
+      "value": "wpcloud-test-202405-02.go-vip.net",
+      "source": "https://internetdb.shodan.io/192.0.66.20",
+      "detail": "hostname seen on 192.0.66.20",
+      "confidence": 0.95,
+      "fingerprint": "bfc32462347c"
+    },
+    {
+      "tool": "shodan",
+      "target": "harvard.edu",
+      "kind": "hostname",
+      "value": "platinumequity-com-reskin-preprod.go-vip.net",
+      "source": "https://internetdb.shodan.io/192.0.66.20",
+      "detail": "hostname seen on 192.0.66.20",
+      "confidence": 0.95,
+      "fingerprint": "61ea3fff0f02"
+    },
+    {
+      "tool": "shodan",
+      "target": "harvard.edu",
+      "kind": "hostname",
+      "value": "go-vip.net",
+      "source": "https://internetdb.shodan.io/192.0.66.20",
+      "detail": "hostname seen on 192.0.66.20",
+      "confidence": 0.95,
+      "fingerprint": "ea6d9624121b"
+    },
+    {
+      "tool": "shodan",
+      "target": "harvard.edu",
+      "kind": "cpe",
+      "value": "cpe:/a:f5:nginx",
+      "source": "https://internetdb.shodan.io/192.0.66.20",
+      "detail": "CPE software identifier on 192.0.66.20",
+      "confidence": 0.95,
+      "fingerprint": "683876ac2bc3"
+    }
+  ],
+  "draft_briefing": "## Target\n**harvard.edu** \u2013 the primary domain of Harvard University.\n\n## Key facts\n- Domain created on **27\u202fJun\u202f1985** and set to expire on **31\u202fJul\u202f2027** (WHOIS).  \n- A\u2011record points to **192.0.66.20** (DNS).  \n- MX records: **mx0a-00171101.pphosted.com** and **mx0b-00171101.pphosted.com** (DNS).  \n- Authoritative name servers are a set of Akamai edge nodes (e.g., `a1-171.akam.net`, `a6-66.akam.net`, etc.) (DNS).  \n- SPF record present: `v=spf1 include:%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email include:spf.mailjet.com ~all` (DNS).  \n- Open ports **80** and **443** observed on the A\u2011record IP (Shodan IDB).  \n- Shodan hostnames associated with the IP include `wpcloud-test-202405-02.go-vip.net`, `platinumequity-com-reskin-preprod.go-vip.net`, and `go-vip.net` (Shodan IDB).  \n- CPE identifier reports **F5 Nginx** (Shodan IDB).\n\n## Notable findings\n- Numerous TXT verification strings for third\u2011party services: Google Site Verification, GlobalSign, Pardot, Cloudflare SSO, Atlassian, OpenAI, Heroku, Airtable, Adobe, Smartsheet, Anthropic, Fastly, Brevo, Cisco, Geneious, and others (DNS).  \n- Presence of a `heroku-domain-verification` token suggests at least one Heroku\u2011hosted sub\u2011service (DNS).  \n- The Akamai NS set and the `go\u2011vip.net` hostnames imply traffic is fronted by a CDN/load\u2011balancer rather than a single origin server (DNS, Shodan IDB).\n\n## Open questions\n- What specific sub\u2011domains or applications correspond to the listed verification tokens?  \n- Why do Shodan hostnames reference unrelated projects (e.g., *wpcloud-test*, *platinumequity*)\u2014are they transient test instances on shared infrastructure?  \n- Are any of the verification records stale, or do they indicate active integrations with the listed vendors?  \n- Does the F5 Nginx CPE reflect a reverse\u2011proxy configuration for Harvard\u2019s web services?",
+  "trace": [
+    "plan: First run whois to get registrar, creation/expiry dates, and name servers; next query dns for A/AAAA, MX, NS, TXT, CNAME to map services and email setup; then use shodan InternetDB to discover open ports, hostnames, known vulnerabilities and CPEs; after that search GitHub with code",
+    "decide -> whois: Start with cheap WHOIS lookup to gather registrar, creation dates, and name servers for harvard.edu",
+    "observe: whois: 2 findings (2 new), elapsed 2270 ms",
+    "decide -> dns: Next gather DNS records to map services and infrastructure after WHOIS info",
+    "observe: dns: 57 findings (57 new), elapsed 13311 ms",
+    "decide -> shodan: Use Shodan to discover open ports, services, and potential vulnerabilities for harvard.edu",
+    "observe: shodan: 6 findings (6 new), elapsed 916 ms",
+    "decide -> github: We have not yet used the GitHub search tool; next step is to look for public code or repositories re",
+    "observe: github: 0 findings (0 new), elapsed 3891 ms, error: all GitHub dorks errored \u2014 check rate limit",
+    "decide -> wayback: Retrieve archived Harvard.edu pages to uncover historical subdomains and content not yet captured by",
+    "observe: wayback: 0 findings (0 new), elapsed 16362 ms, error: Wayback CDX request failed: ReadTimeout",
+    "decide -> stop: All tools have been used and we have gathered findings"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T08:49:52+00:00",
+    "run_id": 1
+  },
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "github",
+    "whois",
+    "wayback",
+    "dns",
+    "shodan"
+  ]
+}

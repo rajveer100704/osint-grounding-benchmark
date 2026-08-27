@@ -1,0 +1,1091 @@
+{
+  "target": "cisa.gov",
+  "run_id": 1,
+  "evidence_pool": [
+    {
+      "tool": "whois",
+      "target": "cisa.gov",
+      "kind": "registrar",
+      "value": "get.gov",
+      "source": "WHOIS",
+      "detail": "domain registrar of record",
+      "confidence": 0.95,
+      "fingerprint": "cf44253923cb"
+    },
+    {
+      "tool": "whois",
+      "target": "cisa.gov",
+      "kind": "creation_date",
+      "value": "2018-12-06",
+      "source": "WHOIS",
+      "detail": "domain creation date",
+      "confidence": 0.95,
+      "fingerprint": "0a49cd7b45cc"
+    },
+    {
+      "tool": "whois",
+      "target": "cisa.gov",
+      "kind": "expiration_date",
+      "value": "2026-11-04",
+      "source": "WHOIS",
+      "detail": "domain expiration date",
+      "confidence": 0.95,
+      "fingerprint": "9996fd6a700e"
+    },
+    {
+      "tool": "whois",
+      "target": "cisa.gov",
+      "kind": "name_server",
+      "value": "blue.foundationdns.com",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "df04fc57e3bf"
+    },
+    {
+      "tool": "whois",
+      "target": "cisa.gov",
+      "kind": "name_server",
+      "value": "blue.foundationdns.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "9067c9a82ff7"
+    },
+    {
+      "tool": "whois",
+      "target": "cisa.gov",
+      "kind": "name_server",
+      "value": "blue.foundationdns.org",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "1cc03eb2758c"
+    },
+    {
+      "tool": "whois",
+      "target": "cisa.gov",
+      "kind": "registrant_org",
+      "value": "Department of Homeland Security",
+      "source": "WHOIS",
+      "detail": "public registrant organisation",
+      "confidence": 0.95,
+      "fingerprint": "d36b0e235956"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.a",
+      "value": "23.57.222.103",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "618405d669e5"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.aaaa",
+      "value": "2600:1417:75:d8c::3ff9",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "3649577cf72f"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.aaaa",
+      "value": "2600:1417:75:d9f::3ff9",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "f4f696395650"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.mx",
+      "value": "10 mxa-00376703.gslb.gpphosted.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "02f99d73779a"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.mx",
+      "value": "10 mxb-00376703.gslb.gpphosted.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "5dd914c68e2f"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.ns",
+      "value": "blue.foundationdns.org.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "5b22e05f5889"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.ns",
+      "value": "blue.foundationdns.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "f73e394e559a"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.ns",
+      "value": "blue.foundationdns.com.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "9d4bf80b0895"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "_tufdw17aa2wht723upz8w56htpvpgkw",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "6564ea85621a"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "f188eb27-a746-4aa8-b160-eb68b0aab05d",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "aa105194c63e"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "MS=ms53160703",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e7cd1bd5e67b"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "_9vww26511eydsytzuhsqlonuwahjiva",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "089c339ce3a3"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "atlassian-domain-verification=6giaC2mSFTvNOIaXO5fDn6FluCJU7Pqp7jLmCm7A7AeajrX9wswfX7dDFbBG3nzk",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "6eab6efa622d"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "google-site-verification=wsLVyeZYgv0NLikdmfm2m3XPP-986Ylo8XxUkrjIOvA",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "0ca3645d0f83"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "censys-domain-verification=kSZxqevdrY_nf9ogHWhuUq2O39C9Lkj-pSfnrCzSOVxO",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e56621211adb"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "adobe-idp-site-verification=edfd88b4c2bdf65395c78b55da3580466eefa9aa874d5bcfb853692813e80515",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "a24989c79c55"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "_rr8gice4wv589e4uxop5zqhh6gbqh32",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "bf019adfe1dc"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "v=spf1 include:spf.dhs.gov include:spf.protection.outlook.com include:spf-00376703.gpphosted.com -all",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e75181ccbcf0"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "MS=ms41452370",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "add5f3b1ef44"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "MS=ms36056523",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "43891a3d55f6"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "pL0QIhJMs23KMmvUBrrneOoXtAFoIQ",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "76fddddedd26"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "openai-domain-verification=dv-9sool2N0pERxBxulfzX1UsNx",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "b2b854c05081"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "censys-domain-verification=oCKV9OzJ1EtsMPZGDfdkccVF2WRuGqmhhozTHjaNAsvH",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "b8c68fa70df7"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "_e01yoinuk3n6xrtnc8q3m9bdjyihdd7",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c3dc44b6b751"
+    },
+    {
+      "tool": "dns",
+      "target": "cisa.gov",
+      "kind": "dns.txt",
+      "value": "google-site-verification=BNRBfY90BM54Mf_pgL4Eg07IkwbGvq5nsdZCOYadDlM",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e46dafc8cd5f"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "open_port",
+      "value": "443",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "open TCP port on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "649560f86b35"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "testint-sear.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "ad1910336b73"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "access.ice.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "d8aa67f3f7b2"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "epet-dev.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "79d8d5fcf63c"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "ohss.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "3107884c18ea"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "askcompass.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "42bc26ac398d"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "careers.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "a373b7ca3755"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "www.help.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "3ec1c4aaea25"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "aceaccountreview.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "ca0aa0d59a69"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "aceaccountreview-sat.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "011c4154cb51"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "ace-accounts-d3.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "e304e66141b8"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "ictp-sat.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "097a6df23da8"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "fma.fema.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "1fa9ff3ea96b"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "aceaccountreview-d3.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "ecd01f5a7f16"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "sfiservices-dev.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "038e350418ca"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "ace-accounts-sat.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "021eb7c6bd92"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "kit-sat.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "b66341baa6bf"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "locator.ice.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "8e4a8baed2cf"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "medpar.ice.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "4a79a7b75cea"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "ace-accounts-d6.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "6eba01b4f782"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "labs.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "c6564348417e"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "staging-fma.fema.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "69e5d8ae6cd5"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "ugv.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "e18487222e16"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "sfiservices.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "df87ccb1fd88"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "public-etoc.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "1a85dbe11804"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "homelandsecurity.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "be8d129b3fd4"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "foia.oig.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "b86b96e23348"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "cbplink.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "139c538d933c"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "cisa.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "6fe86d64ac82"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "hsi.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "afeb88ffdc2c"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "itdsservicescert.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "0f06135eb0dd"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "awt.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "365a5580297c"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "ictp.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "ec73936fd608"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "rulings.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "1526b61e108a"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "cbplink-cert.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "35131ab31587"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "join.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "283424741353"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "hotline.oig.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "d7628e714000"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "ace-accounts-test.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "a0fc85f514e1"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "itdsservicesprod.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "64539d6faa3c"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "www.labs.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "526846e51c22"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "caadi-7001-uat.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "9002b17db927"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "www.helpspanish.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "c633cff39613"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "aceaccountreview-test.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "893084db1f68"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "foia-dev.oig.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "710f06b5fa7f"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "hsi.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "34bd44016b53"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "epet.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "d7bc2eb73d23"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "caadi-7001.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "ad5051d38942"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "public-etoc-dev.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "ec38774093be"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "flallegation.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "1e261b073eb0"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "csi-rt.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "b3b07b2a0c68"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "aceaccountreview-d6.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "bea3ee6a0438"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "myapplication-uat.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "7466a6023f13"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "www.hsi.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "046cfadb2efa"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "rsp.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "9bf11e7d066a"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "preview-ohss.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "cf0e30d2ae85"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "kit.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "ce92e0d410e8"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "portal.ice.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "18f48ad66ad3"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "bwt.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "8be888453636"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "eisavpn.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "c1698716b055"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "g-cnmi-eta.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "32764dae9616"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "csi-rt2.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "76e26c0c6fb9"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "a23-57-222-103.deploy.static.akamaitechnologies.com",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "400b462e9cf2"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "hsiportal.ice.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "fcf2eeaf4209"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "ace-accounts.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "09c4e0603a5a"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "sear.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "125c2b335ebd"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "staging-hotline.oig.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "ab992366c5f4"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "www.cisa.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "890b715d72a1"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "www.homelandsecurity.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "4ad6750ac27f"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "flportal.cbp.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "92e474c1c95d"
+    },
+    {
+      "tool": "shodan",
+      "target": "cisa.gov",
+      "kind": "hostname",
+      "value": "csi-rt-sat.cbp.dhs.gov",
+      "source": "https://internetdb.shodan.io/23.57.222.103",
+      "detail": "hostname seen on 23.57.222.103",
+      "confidence": 0.95,
+      "fingerprint": "254a11826fa8"
+    },
+    {
+      "tool": "wayback",
+      "target": "cisa.gov",
+      "kind": "wayback.first_snapshot",
+      "value": "2019-09-11",
+      "source": "https://web.archive.org/web/20190911000912/https://www.cisa.gov/",
+      "detail": "earliest archived snapshot for this domain",
+      "confidence": 0.95,
+      "fingerprint": "f07a6f650fc9"
+    },
+    {
+      "tool": "wayback",
+      "target": "cisa.gov",
+      "kind": "wayback.last_snapshot",
+      "value": "2020-04-07",
+      "source": "https://web.archive.org/web/20200407023353/https://www.cisa.gov/",
+      "detail": "most recent archived snapshot for this domain",
+      "confidence": 0.95,
+      "fingerprint": "2f5c444f73a0"
+    },
+    {
+      "tool": "wayback",
+      "target": "cisa.gov",
+      "kind": "wayback.snapshot_count",
+      "value": "200",
+      "source": "http://web.archive.org/cdx/search/cdx",
+      "detail": "number of distinct daily snapshots returned (capped at 200)",
+      "confidence": 0.95,
+      "fingerprint": "d58ec6a84e7a"
+    }
+  ],
+  "draft_briefing": "## Target\n**cisa.gov** \u2013 the public website of the Cybersecurity and Infrastructure Security Agency (CISA).\n\n## Key facts\n- Registrar: **get.gov** (WHOIS)  \n- Domain created\u202f:\u202f2018\u201112\u201106; expires\u202f:\u202f2026\u201111\u201104 (WHOIS)  \n- Registrant organization: **Department of Homeland Security** (WHOIS)  \n- Authoritative name servers: **blue.foundationdns.com**, **blue.foundationdns.net**, **blue.foundationdns.org** (WHOIS/DNS NS)  \n- Primary A record: **23.57.222.103** (DNS A)  \n- IPv6 records: **2600:1417:75:d8c::3ff9**, **2600:1417:75:d9f::3ff9** (DNS AAAA)  \n- MX hosts: **mxa-00376703.gslb.gpphosted.com**, **mxb-00376703.gslb.gpphosted.com** (DNS MX)  \n- SPF policy: `v=spf1 include:spf.dhs.gov include:spf.protection.outlook.com include:spf-00376703.gpphosted.com -all` (DNS TXT)  \n\n## Notable findings\n- The IP\u202f23.57.222.103 has **port\u202f443** open (Shodan).  \n- Shodan lists **cisa.gov** among many hostnames resolving to this IP, including numerous DHS\u2011related subdomains (e.g., `testint-sear.dhs.gov`, `access.ice.gov`, `fma.fema.gov`, `cbp.gov` sites) (Shodan).  \n- Multiple verification TXT records are present, referencing services such as **Atlassian**, **Google**, **Censys**, **Adobe**, **OpenAI**, and **Microsoft** (DNS TXT).  \n- The domain\u2019s DNS TXT records also contain opaque strings (e.g., `_tufdw17aa2wht723upz8w56htpvpgkw`) that may be used for internal validation or third\u2011party integrations (DNS TXT).\n\n## Open questions\n- What is the operational relationship between cisa.gov and the extensive list of DHS, ICE, FEMA, and CBP hostnames sharing the same IP?  \n- Are the verification TXT records actively used for domain ownership proofs, and what services do they correspond to?  \n- Does the shared IP indicate a load\u2011balanced front\u2011end for multiple agency sites, or is it a misconfiguration?  \n- Are there additional services (e.g., APIs, portals) hosted on this IP that are not captured in the current DNS/Shodan data?",
+  "trace": [
+    "plan: First run whois to get registrar, creation/expiry dates, and name servers; next query dns for A/AAAA/MX/NS/TXT/CNAME to map IPs and services; then use shodan InternetDB to discover open ports, hostnames, known vulnerabilities and CPEs; after that search GitHub with code\u2011search dorks for any accidental commits exposing credentials",
+    "decide -> whois: Start with cheap whois lookup to gather registrar and domain metadata",
+    "observe: whois: 7 findings (7 new), elapsed 2100 ms",
+    "decide -> dns: Next step is to query DNS records (A, AAAA, MX, NS, TXT, CNAME) to map IPs and services for cisa.gov",
+    "observe: dns: 25 findings (25 new), elapsed 6724 ms",
+    "decide -> shodan: Gather open ports, services, and potential vulnerabilities for cisa.gov",
+    "observe: shodan: 70 findings (70 new), elapsed 832 ms",
+    "decide -> github: Search GitHub for code related to cisa.gov to find potential exposed credentials",
+    "observe: github: 0 findings (0 new), elapsed 3676 ms, error: all GitHub dorks errored \u2014 check rate limit",
+    "decide -> wayback: Retrieve historical snapshots of cisa.gov to uncover past content and changes",
+    "observe: wayback: 3 findings (3 new), elapsed 7077 ms",
+    "decide -> stop: All tools have been used and evidence has been gathered"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T08:44:28+00:00",
+    "run_id": 1
+  },
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "github",
+    "whois",
+    "wayback",
+    "dns",
+    "shodan"
+  ]
+}

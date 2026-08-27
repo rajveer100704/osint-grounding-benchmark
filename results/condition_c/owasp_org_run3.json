@@ -1,0 +1,36 @@
+{
+  "condition": "C",
+  "target": "owasp.org",
+  "run_id": 3,
+  "hallucination_rate_draft": 0.333,
+  "hallucination_rate_final": 0.452,
+  "claim_retention": 1.0,
+  "supported_claim_retention": 1.0,
+  "passes_85_guardrail": true,
+  "draft_claim_count": 15,
+  "final_claim_count": 15,
+  "claims_removed": 0,
+  "revision_rounds": 1,
+  "llm_calls": 6,
+  "elapsed_s": 21.64,
+  "evidence_count": 44,
+  "tools_called": [
+    "shodan",
+    "github",
+    "dns",
+    "wayback",
+    "whois"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T10:09:20+00:00",
+    "run_id": 3
+  }
+}

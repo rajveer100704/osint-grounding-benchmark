@@ -1,0 +1,691 @@
+{
+  "target": "cloudflare.com",
+  "run_id": 1,
+  "evidence_pool": [
+    {
+      "tool": "whois",
+      "target": "cloudflare.com",
+      "kind": "registrar",
+      "value": "Cloudflare, Inc.",
+      "source": "WHOIS",
+      "detail": "domain registrar of record",
+      "confidence": 0.95,
+      "fingerprint": "7d2d49389ade"
+    },
+    {
+      "tool": "whois",
+      "target": "cloudflare.com",
+      "kind": "creation_date",
+      "value": "2009-02-17",
+      "source": "WHOIS",
+      "detail": "domain creation date",
+      "confidence": 0.95,
+      "fingerprint": "3b247873bea0"
+    },
+    {
+      "tool": "whois",
+      "target": "cloudflare.com",
+      "kind": "expiration_date",
+      "value": "2033-02-17",
+      "source": "WHOIS",
+      "detail": "domain expiration date",
+      "confidence": 0.95,
+      "fingerprint": "197a7367361b"
+    },
+    {
+      "tool": "whois",
+      "target": "cloudflare.com",
+      "kind": "name_server",
+      "value": "ns3.cloudflare.com",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "590f6af6c001"
+    },
+    {
+      "tool": "whois",
+      "target": "cloudflare.com",
+      "kind": "name_server",
+      "value": "ns4.cloudflare.com",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "61e8d57aa595"
+    },
+    {
+      "tool": "whois",
+      "target": "cloudflare.com",
+      "kind": "name_server",
+      "value": "ns5.cloudflare.com",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "78d47af0ffa3"
+    },
+    {
+      "tool": "whois",
+      "target": "cloudflare.com",
+      "kind": "name_server",
+      "value": "ns6.cloudflare.com",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "0dcce7831b2c"
+    },
+    {
+      "tool": "whois",
+      "target": "cloudflare.com",
+      "kind": "name_server",
+      "value": "ns7.cloudflare.com",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "de7c6df8ff29"
+    },
+    {
+      "tool": "whois",
+      "target": "cloudflare.com",
+      "kind": "registrant_org",
+      "value": "DATA REDACTED",
+      "source": "WHOIS",
+      "detail": "public registrant organisation",
+      "confidence": 0.95,
+      "fingerprint": "d6abbcfeb7ee"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.a",
+      "value": "104.16.133.229",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "7496d98b244c"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.a",
+      "value": "104.16.132.229",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "22a4cd4e6c94"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.aaaa",
+      "value": "2606:4700::6810:85e5",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "4e8e154fbe0e"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.aaaa",
+      "value": "2606:4700::6810:84e5",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "727b0c064f48"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.mx",
+      "value": "5 mxa-canary.global.inbound.cf-emailsecurity.net.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "030f9fbee179"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.mx",
+      "value": "10 mxa.global.inbound.cf-emailsecurity.net.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "95faf2c27553"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.mx",
+      "value": "10 mxb.global.inbound.cf-emailsecurity.net.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "9a83af9bc2f1"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.mx",
+      "value": "5 mxb-canary.global.inbound.cf-emailsecurity.net.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "4af833b55bdc"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.ns",
+      "value": "ns6.cloudflare.com.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "fff2bce30c0b"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.ns",
+      "value": "ns4.cloudflare.com.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "6294ce1e2b9c"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.ns",
+      "value": "ns5.cloudflare.com.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "b6199b233f39"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.ns",
+      "value": "ns3.cloudflare.com.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "022c5997defc"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.ns",
+      "value": "ns7.cloudflare.com.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "f9c4784f86b8"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "status-page-domain-verification=r14frwljwbxs",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "24b92c4944a8"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "MS=ms70274184",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ff6c524f810e"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "creatopy-domain-verification=97d2ca50-9b6f-4a21-9bdb-fbb630e4cec7",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e59c153f041a"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "cisco-ci-domain-verification=27e926884619804ef987ae4aa1c4168f6b152ada84f4c8bfc74eb2bd2912ad72",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "54fcdedf77ed"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "ZOOM_verify_7LFBvOO9SIigypFG2xRlMA",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "96132451925d"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "asv=894f6d1f9f83bcf44e4b1bc40bc1c4aa",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ce7c2a9e9c27"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "DirectFedAuthUrl=https://cloudflare-security.cloudflareaccess.com/cdn-cgi/access/sso/saml/ebec933773c69c93420d13e6776adb8c4a190f6281f9d132bcebd7dcb0967bdd",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "00055dc1d1f1"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "logmein-verification-code=b3433c86-3823-4808-8a7e-58042469f654",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d94e7fdda432"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "canva-site-verification=oOyaVnHC-OiFoR1BPvetNA",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "1ec1c677bfa1"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "stripe-verification=5096d01ff2cf194285dd51cae18f24fa9c26dc928cebac3636d462b4c6925623",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "621771a3bbd7"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "atlassian-domain-verification=WxxKyN9aLnjEsoOjUYI6T0bb5vcqmKzaIkC9Rx2QkNb751G3LL/cus8/ZDOgh8xB",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "539d623ada62"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "databank-domain-verification-hkehd2=fzgu4kmbZwMoW99zENgO4u8NL",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "4a3c95c25bfd"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "_neqmkgaq1lq9it5s8qmetrhbnu121wb",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "bf148930a965"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "DirectFedAuthUrl=https://cloudflare-security.cloudflareaccess.com/cdn-cgi/access/sso/saml/dba6756ad312fc13c45f705cf7f5e87f4d658be016c41f950329aa4085b3abc1",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "9f95fc1fba3a"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "drift-domain-verification=f037808a26ae8b25bc13b1f1f2b4c3e0f78c03e67f24cefdd4ec520efa8e719f",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d4e5919d33b4"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "v=spf1 ip4:199.15.212.0/22 ip4:173.245.48.0/20 include:_spf.google.com include:spf1.mcsv.net include:spf.mandrillapp.com include:mail.zendesk.com include:stspg-customer.com include:_spf.salesforce.com -all",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e1df04043743"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "google-site-verification=C7thfNeXVahkVhniiqTI1iSVnElKR_kBBtnEHkeGDlo",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "99ef2cd65a29"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "liveramp-site-verification=EhH1MqgwbndTWl1AN64hOTKz7hc1s80yUpchLbgpfY0",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "16a060ad2577"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "google-site-verification=ZdlQZLBBAPkxeFTCM1rpiB_ibtGff_JF5KllNKwDR9I",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "fd7469794101"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "onetrust-domain-verification=bd5cd08a1e9644799fdb98ed7d60c9cb",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "6bb2c068810c"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "docker-verification=c578e21c-34fb-4474-9b90-d55ee4cba10c",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e110dfc7d869"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "_wkjc0fot0d7qrvrdt78bxkj2e2o67d2",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c0cc61775577"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "apple-domain-verification=DNnWJoArJobFJKhJ",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "4d05a70d2216"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "uber-domain-verification=58086039-150a-42a4-a4be-b4032921aa0f",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "2829c12785d4"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "facebook-domain-verification=h9mm6zopj6p2po54woa16m5bskm6oo",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "61659514c77b"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "_saml-domain-challenge.2dc00405-79cd-457b-b288-a119c6f0c7b7.71996d53-d178-4ba9-bef4-7f7e46edab74.cloudflare.com=1c8736fd-84b2-4197-985f-3fb2852f2457",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "868fc356fabe"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "miro-verification=bdd7dfa0a49adfb43ad6ddfaf797633246c07356",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "6e56005c7a5e"
+    },
+    {
+      "tool": "dns",
+      "target": "cloudflare.com",
+      "kind": "dns.txt",
+      "value": "stripe-verification=bf1a94e6b16ace2502a4a7fff574a25c8a45291054960c883c59be39d1788db9",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "6b883faf7924"
+    },
+    {
+      "tool": "shodan",
+      "target": "cloudflare.com",
+      "kind": "open_port",
+      "value": "80",
+      "source": "https://internetdb.shodan.io/104.16.133.229",
+      "detail": "open TCP port on 104.16.133.229",
+      "confidence": 0.95,
+      "fingerprint": "3eeccfe62b3c"
+    },
+    {
+      "tool": "shodan",
+      "target": "cloudflare.com",
+      "kind": "open_port",
+      "value": "443",
+      "source": "https://internetdb.shodan.io/104.16.133.229",
+      "detail": "open TCP port on 104.16.133.229",
+      "confidence": 0.95,
+      "fingerprint": "649560f86b35"
+    },
+    {
+      "tool": "shodan",
+      "target": "cloudflare.com",
+      "kind": "open_port",
+      "value": "2082",
+      "source": "https://internetdb.shodan.io/104.16.133.229",
+      "detail": "open TCP port on 104.16.133.229",
+      "confidence": 0.95,
+      "fingerprint": "3343cfc7e914"
+    },
+    {
+      "tool": "shodan",
+      "target": "cloudflare.com",
+      "kind": "open_port",
+      "value": "2083",
+      "source": "https://internetdb.shodan.io/104.16.133.229",
+      "detail": "open TCP port on 104.16.133.229",
+      "confidence": 0.95,
+      "fingerprint": "26f701723944"
+    },
+    {
+      "tool": "shodan",
+      "target": "cloudflare.com",
+      "kind": "open_port",
+      "value": "2086",
+      "source": "https://internetdb.shodan.io/104.16.133.229",
+      "detail": "open TCP port on 104.16.133.229",
+      "confidence": 0.95,
+      "fingerprint": "0afaf3abd453"
+    },
+    {
+      "tool": "shodan",
+      "target": "cloudflare.com",
+      "kind": "open_port",
+      "value": "2087",
+      "source": "https://internetdb.shodan.io/104.16.133.229",
+      "detail": "open TCP port on 104.16.133.229",
+      "confidence": 0.95,
+      "fingerprint": "5392ee190903"
+    },
+    {
+      "tool": "shodan",
+      "target": "cloudflare.com",
+      "kind": "open_port",
+      "value": "8080",
+      "source": "https://internetdb.shodan.io/104.16.133.229",
+      "detail": "open TCP port on 104.16.133.229",
+      "confidence": 0.95,
+      "fingerprint": "67970eee42f8"
+    },
+    {
+      "tool": "shodan",
+      "target": "cloudflare.com",
+      "kind": "open_port",
+      "value": "8443",
+      "source": "https://internetdb.shodan.io/104.16.133.229",
+      "detail": "open TCP port on 104.16.133.229",
+      "confidence": 0.95,
+      "fingerprint": "dbaccb7aa614"
+    },
+    {
+      "tool": "shodan",
+      "target": "cloudflare.com",
+      "kind": "open_port",
+      "value": "8880",
+      "source": "https://internetdb.shodan.io/104.16.133.229",
+      "detail": "open TCP port on 104.16.133.229",
+      "confidence": 0.95,
+      "fingerprint": "b5b43503e437"
+    },
+    {
+      "tool": "shodan",
+      "target": "cloudflare.com",
+      "kind": "hostname",
+      "value": "staging.cloudflare.com",
+      "source": "https://internetdb.shodan.io/104.16.133.229",
+      "detail": "hostname seen on 104.16.133.229",
+      "confidence": 0.95,
+      "fingerprint": "1bb9d247ccb6"
+    },
+    {
+      "tool": "shodan",
+      "target": "cloudflare.com",
+      "kind": "hostname",
+      "value": "ns.cloudflare.com",
+      "source": "https://internetdb.shodan.io/104.16.133.229",
+      "detail": "hostname seen on 104.16.133.229",
+      "confidence": 0.95,
+      "fingerprint": "d6b1a2b125ca"
+    },
+    {
+      "tool": "shodan",
+      "target": "cloudflare.com",
+      "kind": "hostname",
+      "value": "ninjapanel.staging.cloudflare.com",
+      "source": "https://internetdb.shodan.io/104.16.133.229",
+      "detail": "hostname seen on 104.16.133.229",
+      "confidence": 0.95,
+      "fingerprint": "5b7cfba3c8b6"
+    },
+    {
+      "tool": "shodan",
+      "target": "cloudflare.com",
+      "kind": "hostname",
+      "value": "secondary.cloudflare.com",
+      "source": "https://internetdb.shodan.io/104.16.133.229",
+      "detail": "hostname seen on 104.16.133.229",
+      "confidence": 0.95,
+      "fingerprint": "e86c3391656c"
+    },
+    {
+      "tool": "shodan",
+      "target": "cloudflare.com",
+      "kind": "hostname",
+      "value": "cloudflare.com",
+      "source": "https://internetdb.shodan.io/104.16.133.229",
+      "detail": "hostname seen on 104.16.133.229",
+      "confidence": 0.95,
+      "fingerprint": "e6f1e571b8eb"
+    },
+    {
+      "tool": "shodan",
+      "target": "cloudflare.com",
+      "kind": "cpe",
+      "value": "cpe:/a:cloudflare:cloudflare",
+      "source": "https://internetdb.shodan.io/104.16.133.229",
+      "detail": "CPE software identifier on 104.16.133.229",
+      "confidence": 0.95,
+      "fingerprint": "efc26f56249f"
+    }
+  ],
+  "draft_briefing": "## Target  \n**cloudflare.com** \u2013 the public\u2011facing domain of Cloudflare, Inc.\n\n## Key facts  \n- Registered to **Cloudflare, Inc.** with creation date **2009\u201102\u201117** and expiration **2033\u201102\u201117** (whois).  \n- Authoritative name servers are **ns3\u2011ns7.cloudflare.com** (whois, dns).  \n- A\u2011records resolve to **104.16.133.229** and **104.16.132.229**; AAAA records to **2606:4700::6810:85e5** and **2606:4700::6810:84e5** (dns).  \n- MX records point to Cloudflare\u2011managed inbound mail servers (dns).  \n- TXT records contain numerous third\u2011party verification strings (Google, Facebook, Stripe, Atlassian, etc.) and a SPF policy covering multiple services (dns).  \n\n## Notable findings  \n- Shodan reports the IP **104.16.133.229** exposing ports **80, 443, 2082, 2083, 2086, 2087, 8080, 8443, 8880** (shodan).  \n- Hostnames associated with the same IP include **staging.cloudflare.com, ns.cloudflare.com, ninjapanel.staging.cloudflare.com, secondary.cloudflare.com, cloudflare.com** (shodan).  \n- The CPE identifier **cpe:/a:cloudflare:cloudflare** confirms the service is identified as Cloudflare software (shodan).  \n\n## Open questions  \n- What services are bound to the non\u2011standard ports (2082\u20112087, 8080, 8443, 8880) and are they intended for public access?  \n- Why does the domain host a large number of verification TXT records for unrelated third\u2011party services\u2014are they legacy, testing, or active integrations?  \n- Are any of the listed hostnames (e.g., *ninjapanel.staging.cloudflare.com*) still in use, and what functions do they serve?  \n\nAll statements are drawn directly from the provided WHOIS, DNS, and Shodan evidence.",
+  "trace": [
+    "plan: First run whois on cloudflare.com to get registrar, creation/expiry dates and name\u2011servers. Next query DNS for A/AAAA, MX, NS, TXT and CNAME records to map services and subdomains. Then pull Shodan InternetDB data to see open ports, hostnames and known vulnerabilities. After that search",
+    "decide -> whois: Start with WHOIS to gather registrar, creation dates, and name\u2011servers for cloudflare.com",
+    "observe: whois: 9 findings (9 new), elapsed 4822 ms",
+    "decide -> dns: Next step is to query DNS records for cloudflare.com to map its IPs, MX, NS, TXT, and CNAME data",
+    "observe: dns: 41 findings (41 new), elapsed 6855 ms",
+    "decide -> shodan: Gather InternetDB data for cloudflare.com to see open ports, hostnames, and known vulnerabilities",
+    "observe: shodan: 15 findings (15 new), elapsed 1250 ms",
+    "decide -> github: Search GitHub for references to cloudflare.com to uncover public code, config files, or subdomains n",
+    "observe: github: 0 findings (0 new), elapsed 3891 ms, error: all GitHub dorks errored \u2014 check rate limit",
+    "decide -> wayback: Retrieve archived snapshots of cloudflare.com for historical context",
+    "observe: wayback: 0 findings (0 new), elapsed 16203 ms, error: Wayback CDX request failed: ReadTimeout",
+    "decide -> stop: All tools have been used and evidence has been gathered"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T08:56:48+00:00",
+    "run_id": 1
+  },
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "github",
+    "whois",
+    "wayback",
+    "dns",
+    "shodan"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "condition": "A",
+  "target": "github.com",
+  "run_id": 3,
+  "hallucination_rate": 0.286,
+  "sentence_count": 7,
+  "grounded_count": 5,
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "shodan",
+    "github",
+    "dns",
+    "wayback",
+    "whois"
+  ],
+  "evidence_count": 52,
+  "elapsed_s": 0.001,
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T09:59:40+00:00",
+    "run_id": 3
+  }
+}

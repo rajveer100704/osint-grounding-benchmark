@@ -1,0 +1,561 @@
+{
+  "target": "github.com",
+  "run_id": 3,
+  "evidence_pool": [
+    {
+      "tool": "whois",
+      "target": "github.com",
+      "kind": "registrar",
+      "value": "MarkMonitor, Inc.",
+      "source": "WHOIS",
+      "detail": "domain registrar of record",
+      "confidence": 0.95,
+      "fingerprint": "cec7e09aad35"
+    },
+    {
+      "tool": "whois",
+      "target": "github.com",
+      "kind": "creation_date",
+      "value": "2007-10-09",
+      "source": "WHOIS",
+      "detail": "domain creation date",
+      "confidence": 0.95,
+      "fingerprint": "23ff3751987e"
+    },
+    {
+      "tool": "whois",
+      "target": "github.com",
+      "kind": "expiration_date",
+      "value": "2026-10-09",
+      "source": "WHOIS",
+      "detail": "domain expiration date",
+      "confidence": 0.95,
+      "fingerprint": "ce67386780ca"
+    },
+    {
+      "tool": "whois",
+      "target": "github.com",
+      "kind": "name_server",
+      "value": "dns1.p08.nsone.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "7c51d662ef74"
+    },
+    {
+      "tool": "whois",
+      "target": "github.com",
+      "kind": "name_server",
+      "value": "dns2.p08.nsone.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "f1fe72e4481f"
+    },
+    {
+      "tool": "whois",
+      "target": "github.com",
+      "kind": "name_server",
+      "value": "dns3.p08.nsone.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "23f3397796c1"
+    },
+    {
+      "tool": "whois",
+      "target": "github.com",
+      "kind": "name_server",
+      "value": "dns4.p08.nsone.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "0c72c024af50"
+    },
+    {
+      "tool": "whois",
+      "target": "github.com",
+      "kind": "name_server",
+      "value": "ns-1283.awsdns-32.org",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "7a3a0d42ea73"
+    },
+    {
+      "tool": "whois",
+      "target": "github.com",
+      "kind": "name_server",
+      "value": "ns-1707.awsdns-21.co.uk",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "3e2d3f88203d"
+    },
+    {
+      "tool": "whois",
+      "target": "github.com",
+      "kind": "name_server",
+      "value": "ns-421.awsdns-52.com",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "1593a194ec96"
+    },
+    {
+      "tool": "whois",
+      "target": "github.com",
+      "kind": "name_server",
+      "value": "ns-520.awsdns-01.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "b91516e727d2"
+    },
+    {
+      "tool": "whois",
+      "target": "github.com",
+      "kind": "registrant_org",
+      "value": "GitHub, Inc.",
+      "source": "WHOIS",
+      "detail": "public registrant organisation",
+      "confidence": 0.95,
+      "fingerprint": "eef1e88ae63b"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.a",
+      "value": "20.207.73.82",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "b376698f3aa6"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.mx",
+      "value": "0 github-com.mail.protection.outlook.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "3dc2fd5d0c95"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.ns",
+      "value": "ns-421.awsdns-52.com.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "63dd19df4dd2"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.ns",
+      "value": "ns-1283.awsdns-32.org.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "89a227a6fe07"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.ns",
+      "value": "ns-1707.awsdns-21.co.uk.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "88a6c8ab1039"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.ns",
+      "value": "dns2.p08.nsone.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "000f207fa241"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.ns",
+      "value": "ns-520.awsdns-01.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "1a2d6b8b2cf3"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.ns",
+      "value": "dns4.p08.nsone.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "c2e726fd3894"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.ns",
+      "value": "dns3.p08.nsone.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "2f8c167d0af2"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.ns",
+      "value": "dns1.p08.nsone.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "e8e8f6cfcdf0"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "TAILSCALE-xOzoDvFUzZr5YYVCQFuD",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "aec3c8f6bda1"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "MS=ms58704441",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "af54e3c15ca0"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "shopify-verification-code=t1YPwcmvnxZyBycaCpk1MPyWoFs72o",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "a2d748d652df"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "apple-domain-verification=RyQhdzTl6Z6x8ZP4",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "38fdbc6999e1"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "00Dd0000000hHE0=1TBKg000000TN2r",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d93b0c185f5b"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "docusign=087098e3-3d46-47b7-9b4e-8a23028154cd",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "983649742322"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "atlassian-domain-verification=jjgw98AKv2aeoYFxiL/VFaoyPkn3undEssTRuMg6C/3Fp/iqhkV4HVV7WjYlVeF8",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "1b72df339f73"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "MS=6BF03E6AF5CB689E315FB6199603BABF2C88D805",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "9f52ef8cc8ab"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "miro-verification=d2e174fdb00c71e0bcf58f8e58c3da2dd80dcfa9",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "9e85b667166d"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "MS=ms44452932",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c41a3cf4f0f3"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "google-site-verification=UTM-3akMgubp6tQtgEuAkYNYLyYAvpTnnSrDMWoDR3o",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "f9212c6edafe"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "facebook-domain-verification=39xu4jzl7roi7x0n93ldkxjiaarx50",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "11e84064f56d"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "anthropic-domain-verification-4az7qn=if8YWuRRqwLycGJDooumzHtxm",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ebf3d1138b05"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "jamf-site-verification=XtaPNIYghF_e_xRDI8CjgQ",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "3f571877d450"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "serval-domain-verification-ydryhj=qbkiEakpwEpTvHh5fIiCqtaue",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "5443bc5aae40"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "openai-domain-verification=dv-3nh33eQwdkotMIAzLrIDVZo1",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "81d9eb4a2af6"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "krisp-domain-verification=ZlyiK7XLhnaoUQb2hpak1PLY7dFkl1WE",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "f6d3c50857ba"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "loom-site-verification=f3787154f1154b7880e720a511ea664d",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "17c4ec9a8861"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "google-site-verification=82Le34Flgtd15ojYhHlGF_6g72muSjamlMVThBOJpks",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "01eb9ff51af2"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "adobe-idp-site-verification=b92c9e999aef825edc36e0a3d847d2dbad5b2fc0e05c79ddd7a16139b48ecf4b",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "8c9c447c4bc2"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "calendly-site-verification=at0DQARi7IZvJtXQAWhMqpmIzpvoBNF7aam5VKKxP",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "64686401c3ba"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "stripe-verification=f88ef17321660a01bab1660454192e014defa29ba7b8de9633c69d6b4912217f",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "0cc1cdfbb872"
+    },
+    {
+      "tool": "dns",
+      "target": "github.com",
+      "kind": "dns.txt",
+      "value": "v=spf1 ip4:192.30.252.0/22 include:spf.protection.outlook.com include:_netblocks.google.com include:_netblocks2.google.com include:mail.zendesk.com include:_spf.salesforce.com include:servers.mcsv.net include:mktomail.com include:sendgrid.net ip4:62.253.2\" \"27.114 ip4:166.78.69.169 ip4:166.78.69.170 ip4:166.78.71.131 ~all",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "be4f9ca2cd42"
+    },
+    {
+      "tool": "shodan",
+      "target": "github.com",
+      "kind": "open_port",
+      "value": "80",
+      "source": "https://internetdb.shodan.io/20.207.73.82",
+      "detail": "open TCP port on 20.207.73.82",
+      "confidence": 0.95,
+      "fingerprint": "3eeccfe62b3c"
+    },
+    {
+      "tool": "shodan",
+      "target": "github.com",
+      "kind": "open_port",
+      "value": "443",
+      "source": "https://internetdb.shodan.io/20.207.73.82",
+      "detail": "open TCP port on 20.207.73.82",
+      "confidence": 0.95,
+      "fingerprint": "649560f86b35"
+    },
+    {
+      "tool": "shodan",
+      "target": "github.com",
+      "kind": "hostname",
+      "value": "www.github.com",
+      "source": "https://internetdb.shodan.io/20.207.73.82",
+      "detail": "hostname seen on 20.207.73.82",
+      "confidence": 0.95,
+      "fingerprint": "1be6ff0fe166"
+    },
+    {
+      "tool": "shodan",
+      "target": "github.com",
+      "kind": "hostname",
+      "value": "github.com",
+      "source": "https://internetdb.shodan.io/20.207.73.82",
+      "detail": "hostname seen on 20.207.73.82",
+      "confidence": 0.95,
+      "fingerprint": "b3ec3327a4b8"
+    },
+    {
+      "tool": "wayback",
+      "target": "github.com",
+      "kind": "wayback.first_snapshot",
+      "value": "2008-05-14",
+      "source": "https://web.archive.org/web/20080514210148/http://github.com/",
+      "detail": "earliest archived snapshot for this domain",
+      "confidence": 0.95,
+      "fingerprint": "08b81524e907"
+    },
+    {
+      "tool": "wayback",
+      "target": "github.com",
+      "kind": "wayback.last_snapshot",
+      "value": "2011-01-06",
+      "source": "https://web.archive.org/web/20110106085638/https://github.com/",
+      "detail": "most recent archived snapshot for this domain",
+      "confidence": 0.95,
+      "fingerprint": "1612709978a2"
+    },
+    {
+      "tool": "wayback",
+      "target": "github.com",
+      "kind": "wayback.snapshot_count",
+      "value": "200",
+      "source": "http://web.archive.org/cdx/search/cdx",
+      "detail": "number of distinct daily snapshots returned (capped at 200)",
+      "confidence": 0.95,
+      "fingerprint": "d58ec6a84e7a"
+    }
+  ],
+  "draft_briefing": "## Target\n**github.com**\n\n## Key facts\n- Registered through **MarkMonitor, Inc.** (whois)  \n- Domain created on **2007\u201110\u201109** and set to expire on **2026\u201110\u201109** (whois)  \n- Registrant listed as **GitHub, Inc.** (whois)  \n- Authoritative name servers are a mix of **NS1\u20114.p08.nsone.net** and four **AWS** NS entries (whois; dns.ns)  \n- Resolves to **20.207.73.82** (dns.a)  \n- Mail handled by **github\u2011com.mail.protection.outlook.com** (dns.mx)  \n\n## Notable findings\n- **Open ports** 80 (HTTP) and 443 (HTTPS) are visible on the resolved IP (shodan) and are associated with hostnames **github.com** and **www.github.com** (shodan).  \n- **TXT records** contain numerous third\u2011party verification strings, e.g.:  \n  - `shopify-verification-code=\u2026` (dns.txt)  \n  - `apple-domain-verification=\u2026` (dns.txt)  \n  - `docusign=\u2026` (dns.txt)  \n  - `atlassian-domain-verification=\u2026` (dns.txt)  \n  - `google-site-verification=\u2026` (dns.txt) \u2013 two distinct values  \n  - `facebook-domain-verification=\u2026` (dns.txt)  \n  - `openai-domain-verification=\u2026` (dns.txt)  \n  - `anthropic-domain-verification-4az7qn=\u2026` (dns.txt)  \n  - \u2026and many others (stripe, loom, calendly, krisp, etc.).  \n  These suggest the domain is used to prove ownership for a wide range of external services.  \n- The **SPF TXT** record authorises a large set of sending services (outlook.com, google.com, zendesk.com, salesforce.com, mailchimp, sendgrid, etc.) and several IPv4 ranges (dns.txt).  \n- **Wayback Machine** captured the site from **2008\u201105\u201114** to **2011\u201101\u201106**, with **\u2248200 snapshots** in that interval (wayback). No later snapshots are listed.\n\n## Open questions\n- Why does the primary domain host verification records for services that are not core to GitHub\u2019s platform (",
+  "trace": [
+    "plan: First run whois on github.com to get registrar, creation/expiry dates and name servers. Next query dns for A/AAAA/MX/NS/TXT/CNAME to map IPs, mail servers and any sub\u2011domains. Then use Shodan InternetDB to discover open ports, hostnames and known vulnerabilities.",
+    "decide -> whois: Start with cheap whois lookup to get registrar and domain details",
+    "observe: whois: 12 findings (12 new), elapsed 11711 ms",
+    "decide -> dns: Next step is to query DNS records for github.com to map IPs, mail servers, and subdomains",
+    "observe: dns: 33 findings (33 new), elapsed 3585 ms",
+    "decide -> shodan: Use Shodan to find open ports, hostnames, and known vulnerabilities for github.com",
+    "observe: shodan: 4 findings (4 new), elapsed 1107 ms",
+    "decide -> wayback: Gather historical snapshots of github.com to complement existing WHOIS/DNS/Shodan data",
+    "observe: wayback: 3 findings (3 new), elapsed 3343 ms",
+    "decide -> github: Gather repository metadata and activity for the target domain",
+    "observe: github: 0 findings (0 new), elapsed 3718 ms, error: all GitHub dorks errored \u2014 check rate limit",
+    "decide -> stop: All tools have been used and evidence has been gathered"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T09:59:40+00:00",
+    "run_id": 3
+  },
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "shodan",
+    "github",
+    "dns",
+    "wayback",
+    "whois"
+  ]
+}

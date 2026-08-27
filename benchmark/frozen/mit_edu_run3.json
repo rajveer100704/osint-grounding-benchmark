@@ -1,0 +1,941 @@
+{
+  "target": "mit.edu",
+  "run_id": 3,
+  "evidence_pool": [
+    {
+      "tool": "whois",
+      "target": "mit.edu",
+      "kind": "creation_date",
+      "value": "1985-05-23",
+      "source": "WHOIS",
+      "detail": "domain creation date",
+      "confidence": 0.95,
+      "fingerprint": "4761d5452448"
+    },
+    {
+      "tool": "whois",
+      "target": "mit.edu",
+      "kind": "expiration_date",
+      "value": "2027-07-31",
+      "source": "WHOIS",
+      "detail": "domain expiration date",
+      "confidence": 0.95,
+      "fingerprint": "df9850206b9f"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.a",
+      "value": "23.15.150.186",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "86566c5b10dd"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.aaaa",
+      "value": "2600:1413:5000:68e::255e",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "671a7502a3fa"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.aaaa",
+      "value": "2600:1413:5000:68f::255e",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "47a2a1035c47"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.mx",
+      "value": "100 mit-edu.mail.protection.outlook.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "c57cf1af2963"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.ns",
+      "value": "use5.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "9091eb0c61f7"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.ns",
+      "value": "ns1-37.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "d39c73a6dace"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.ns",
+      "value": "use2.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "a26612309c5f"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.ns",
+      "value": "asia1.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "6e914930d688"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.ns",
+      "value": "eur5.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "8d88d19ef521"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.ns",
+      "value": "ns1-173.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "146bbdfd01e2"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.ns",
+      "value": "usw2.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "e6d19dbf4a2c"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.ns",
+      "value": "asia2.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "ff71a09b9367"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "e2ma-verification=xlabb",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "f3e689bd8379"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=qNAffaSjUkhb2JCBb1BQ2nXAkcNYLeLc7G6vjMRD1js",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "fd176b395a3e"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "anthropic-domain-verification-4zkzdh=QhN4rrjaqMvpem4OLpNCpsSJP",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "97affe118c95"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "mandrill_verify.28vVgPhRZLda1o_v90CPWg",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "bf63515c5d2e"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "stripe-verification=fe726543b783764b2ba9137f4e675faa0709416ac7a5d9f50e21248a706ad93d",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "0f9e97a58503"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "atlassian-domain-verification=maRNLIMivtdhvCr9JoVuLKHWRn7mZOY8072lyRNeyamz0NHc/s0b0m3R3yt1NKK3",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "095b7d070996"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "1VNZ334aKc8FypCKDhIMOQBsKFd8gCgTFQuPlDwQfzPNxPCKonTOnhuFQ8+kE32E2TgkBiOp9EFab5nfVc+38g==",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "87246c7cd1b2"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "*fastly-domain-delegation-hnb9joooe7gojgqu4eth-00494769-2025-08-23",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "50cc13538b2a"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "atlassian-domain-verification=3eRva0Gy/EjVyKEw46uExfEXpDGJfhwocwVCy5NTxcPpf89AqdK3Lkc2Ert/Mram",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "441456e54364"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=b4-1loZHD1WzNmews_hsTTKL__gLblD6iKBFbA4j97c",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "fa94d3d46ad4"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "airtable-verification=4283ac2aa983e97636807d478d6bf30c",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "2c0a5d43749a"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "6B22D05A50CCFD8AEDE263D10A43B5F2",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "b85a543a1659"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "e2ma-verification=oiiib",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "53e36fecdab0"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "atlassian-domain-verification=3Ex0JUvwojvbDLOJvNHnYUFEZCF+kwii0OjHbhDkymB97xpCOkkIFUoET2RQy15E",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e66482cc1a9e"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "E2MA-VERIFICATION=C8D4",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "12063d47bfb2"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "ecgkc7fnflsm01hh6uqjr86h02",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "caf100119b9c"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "airtable-verification=46ae122907d40a1413b6a05898774435",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "dcb92e8daf9d"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "airtable-manual-domain-verification=ce83c94e-0127-4fd3-9265-3b37a46a7b8a",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "cf92fb06636c"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "E2MA-VERIFICATION=8AWBB",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "0bbaf5b46a2f"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=pqf9o422iIeT7mzfZmQwkpLYH3VTlB05OC9c_OncFOg",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "abe4a18101a1"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "E2MA-VERIFICATION=86JGB",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c3cb0f02f5fe"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "pardot_310211_*=a4e9728d1b90355b6240f4d7778cc4da11c10a20552ae99e6ed03d8e48c06583",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e36399ccaaec"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "87EDC6C34B18248C3196DDDF99E346F0",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "f65e3012aaad"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "e2ma-verification=piiib",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "290e248d033a"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "openai-domain-verification=dv-pavuNIk1XG88x99BoqSFI0Zs",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "8c09c500e085"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "e2ma-verification=uviib",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "6cfc8f309676"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "include:4920340.spf07.hubspotemail.net",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d6f637b74c7d"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "e2ma-verification=xiiib",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "4e27f3a8d584"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "AIRTABLE-VERIFICATION=C8040E640F7DEAB69A01D68C91893E07",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ff2922fac4a2"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=6ethhhET4cfz7L1Dfve9bCOTAqMr6IU79Va6gb8HxlA",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "142236fc7a0c"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "adobe-idp-site-verification=0817e32603f0dda03188b9f1f3bbaf4f754c5322926036af8890df7bf65cb90d",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "176e0d4e8be7"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "amazonses:asyYfDTQj+TCy9t5jFbakgwGbomDqXREEs3KdC0iMQE=",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "02615b9dabab"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "E2MA-VERIFICATION=MONGB",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "9bc01db98e6e"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "mgverify=2a07014ab707abf9b6f984210c05ef7a1fd905296aebe173776844c14db61c1e",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d031aafa1576"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "v=spf1 include:_s00430413.autospf.email -all",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d377173e9014"
+    },
+    {
+      "tool": "dns",
+      "target": "mit.edu",
+      "kind": "dns.txt",
+      "value": "jamf-site-verification=Zb92YEBOKGMV1yFAEtYd1w",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "4b6d3bea7ccc"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "open_port",
+      "value": "80",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "open TCP port on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "3eeccfe62b3c"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "open_port",
+      "value": "443",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "open TCP port on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "649560f86b35"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "web.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "02a3a06b7e95"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "web-staging.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "6a1517a812f2"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "www.mit",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "3ba42e0049aa"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "www-staging.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "ed8b16413582"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "a23-15-150-186.deploy.static.akamaitechnologies.com",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "c35cc3d1c4f0"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "www-mit.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "6ba3519a04d0"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "thereader-staging.mitpress.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "68c5014914af"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "web.mit",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "b9c721547b83"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "commencement.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "660a16c7310b"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "img.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "09c460faf748"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "events-static.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "a87c54aadf28"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "mit.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "b414d6896ff6"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "www.web.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "a1a2750a16e3"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "ist.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "b84def9ebf6d"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "giving.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "1dc2f2c1ba13"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "wwww.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "8dacbfb18c01"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "www.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "6a297a21ec92"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "4e98044e79b7"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "thereader.mitpress.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "dd4db9ade3ea"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "climate.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "2e379a14332d"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "staging-mitpress.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "bdfba62b8f53"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "swartz-report.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "fd2aff156565"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "alum-dev.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "6081399854e4"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "emergency-dev.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "06fc85f2a50f"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "web-forms.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "e55ce8479950"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "www-cert.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "9b7412f51967"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "mitpress.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "24fd7525c099"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "web-cert.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "212f042f17c5"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "swartz-documents.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "74f9c3562e39"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "w3.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "becbf52c60b7"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "w.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "b480a94a01d2"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "alum.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "d797f051ca2b"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "mitpressbookstore.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "8ecf2cef29cb"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "giving-dev.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "c22d30af8e3e"
+    },
+    {
+      "tool": "shodan",
+      "target": "mit.edu",
+      "kind": "hostname",
+      "value": "hr.mit.edu",
+      "source": "https://internetdb.shodan.io/23.15.150.186",
+      "detail": "hostname seen on 23.15.150.186",
+      "confidence": 0.95,
+      "fingerprint": "bc4a98fc6f4c"
+    },
+    {
+      "tool": "wayback",
+      "target": "mit.edu",
+      "kind": "wayback.first_snapshot",
+      "value": "1997-05-19",
+      "source": "https://web.archive.org/web/19970519093803/http://www.mit.edu:80/",
+      "detail": "earliest archived snapshot for this domain",
+      "confidence": 0.95,
+      "fingerprint": "c5b9e2bfcb06"
+    },
+    {
+      "tool": "wayback",
+      "target": "mit.edu",
+      "kind": "wayback.last_snapshot",
+      "value": "2002-11-08",
+      "source": "https://web.archive.org/web/20021108191253/http://www.mit.edu:80/",
+      "detail": "most recent archived snapshot for this domain",
+      "confidence": 0.95,
+      "fingerprint": "a175e79090f1"
+    },
+    {
+      "tool": "wayback",
+      "target": "mit.edu",
+      "kind": "wayback.snapshot_count",
+      "value": "200",
+      "source": "http://web.archive.org/cdx/search/cdx",
+      "detail": "number of distinct daily snapshots returned (capped at 200)",
+      "confidence": 0.95,
+      "fingerprint": "d58ec6a84e7a"
+    }
+  ],
+  "draft_briefing": "## Target  \n**mit.edu** \u2013 the primary domain of the Massachusetts Institute of Technology.\n\n## Key facts  \n- Domain was **created on 23\u202fMay\u202f1985** and is set to **expire on 31\u202fJuly\u202f2027** (whois).  \n- **A record** resolves to **23.15.150.186** (dns).  \n- **AAAA records** resolve to **2600:1413:5000:68e::255e** and **2600:1413:5000:68f::255e** (dns).  \n- **MX record** points to **100 mit-edu.mail.protection.outlook.com** (dns).  \n- Authoritative **nameservers** are all Akamai (`use5.akam.net`, `ns1-37.akam.net`, `use2.akam.net`, `asia1.akam.net`, `eur5.akam.net`, `ns1-173.akam.net`, `usw2.akam.net`, `asia2.akam.net`) (dns).  \n- A large set of **TXT records** contain verification strings for Google, Atlassian, Stripe, Airtable, OpenAI, Adobe, HubSpot, Jamf, Amazon SES, and other services (dns).  \n\n## Notable findings  \n- **Shodan** reports that the IP **23.15.150.186** has **ports\u202f80 and\u202f443 open** (shodan).  \n- The same IP resolves to **numerous hostnames** covering production, staging, and sub\u2011services (e.g., `web.mit.edu`, `www.mit.edu`, `mitpress.mit.edu`, `commencement.mit.edu`, `img.mit.edu`, `events-static.mit.edu`, `thereader.mitpress.mit.edu`, `climate.mit.edu`, `swartz-report.mit.edu`, `alum-dev.mit.edu`, `emergency-dev.mit.edu`, `web-forms.mit.edu`, `www-cert.mit.edu`, `web-cert.mit.edu`) (shodan).  \n- The presence of many **service\u2011verification TXT records** suggests extensive use of third\u2011party platforms (e.g., Google Site Verification, Atlassian, Stripe, Airtable, OpenAI, Adobe, HubSpot, Jamf, Amazon SES) for authentication or email sending (dns).  \n\n## Open questions  \n- What specific applications or services correspond to each verification TXT record?  \n- Are any of the listed hostnames deprecated, duplicated, or used for internal testing only?  \n- Does the domain employ additional CDN or security services beyond Akamai that are not reflected in the current DNS set?  \n\n*All statements are derived solely from the provided WHOIS, DNS, and Shodan evidence.*",
+  "trace": [
+    "plan: First run whois to get registrar, creation/expiry dates, and name servers; next query dns for A/AAAA/MX/NS/TXT/CNAME to map services and subdomains; then use shodan to discover open ports, hostnames, and known vulnerabilities; after that search github for accidental commits revealing internal URLs, API keys or config files; finally check wayback for historical snapshots to see past site",
+    "decide -> whois: Gather registrar, registration dates, and name servers for mit.edu",
+    "observe: whois: 2 findings (2 new), elapsed 2356 ms",
+    "decide -> dns: Next step is to enumerate DNS records to map services and subdomains",
+    "observe: dns: 48 findings (48 new), elapsed 7467 ms",
+    "decide -> shodan: Use Shodan to discover open ports, hostnames, and potential vulnerabilities for mit.edu",
+    "observe: shodan: 37 findings (37 new), elapsed 919 ms",
+    "decide -> github: Search GitHub for accidental commits exposing internal MIT URLs, API keys, or config files",
+    "observe: github: 0 findings (0 new), elapsed 4187 ms, error: all GitHub dorks errored \u2014 check rate limit",
+    "decide -> wayback: Gather historical snapshots of mit.edu to uncover past content and subdomains",
+    "observe: wayback: 3 findings (3 new), elapsed 3330 ms",
+    "decide -> stop: All tools used and evidence gathered"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T09:52:38+00:00",
+    "run_id": 3
+  },
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "shodan",
+    "github",
+    "dns",
+    "wayback",
+    "whois"
+  ]
+}

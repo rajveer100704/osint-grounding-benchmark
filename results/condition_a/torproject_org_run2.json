@@ -1,0 +1,30 @@
+{
+  "condition": "A",
+  "target": "torproject.org",
+  "run_id": 2,
+  "hallucination_rate": 0.375,
+  "sentence_count": 16,
+  "grounded_count": 10,
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "dns",
+    "shodan",
+    "github",
+    "wayback",
+    "whois"
+  ],
+  "evidence_count": 38,
+  "elapsed_s": 0.002,
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T09:31:47+00:00",
+    "run_id": 2
+  }
+}

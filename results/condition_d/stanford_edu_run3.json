@@ -1,0 +1,36 @@
+{
+  "condition": "D",
+  "target": "stanford.edu",
+  "run_id": 3,
+  "hallucination_rate_draft": 0.091,
+  "hallucination_rate_final": 0.091,
+  "claim_count": 11,
+  "validation_counts": {
+    "supported": 6,
+    "partially_supported": 4,
+    "unsupported": 1
+  },
+  "detection_unsupported_rate": 0.09090909090909091,
+  "detection_contradicted_rate": 0.0,
+  "elapsed_s": 0.03,
+  "evidence_count": 87,
+  "tools_called": [
+    "shodan",
+    "github",
+    "dns",
+    "wayback",
+    "whois"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T09:54:15+00:00",
+    "run_id": 3
+  }
+}

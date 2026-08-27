@@ -1,0 +1,17 @@
+langgraph>=0.2
+langchain-core>=0.3
+openai>=1.30
+python-whois>=0.9
+dnspython>=2.6
+requests>=2.32
+typer>=0.12
+rich>=13.7
+spacy>=3.7
+sentence-transformers>=3.0
+scikit-learn>=1.5
+scipy>=1.13
+numpy>=1.26
+pydantic>=2.7
+python-dotenv>=1.0
+pytest>=8.2
+pytest-cov>=5.0

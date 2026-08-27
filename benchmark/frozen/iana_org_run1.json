@@ -1,0 +1,391 @@
+{
+  "target": "iana.org",
+  "run_id": 1,
+  "evidence_pool": [
+    {
+      "tool": "whois",
+      "target": "iana.org",
+      "kind": "registrar",
+      "value": "CSC Corporate Domains, Inc.",
+      "source": "WHOIS",
+      "detail": "domain registrar of record",
+      "confidence": 0.95,
+      "fingerprint": "9043d7dac9e9"
+    },
+    {
+      "tool": "whois",
+      "target": "iana.org",
+      "kind": "creation_date",
+      "value": "1995-06-05",
+      "source": "WHOIS",
+      "detail": "domain creation date",
+      "confidence": 0.95,
+      "fingerprint": "64bdcfd24d03"
+    },
+    {
+      "tool": "whois",
+      "target": "iana.org",
+      "kind": "expiration_date",
+      "value": "2027-12-08",
+      "source": "WHOIS",
+      "detail": "domain expiration date",
+      "confidence": 0.95,
+      "fingerprint": "85882bdf94c3"
+    },
+    {
+      "tool": "whois",
+      "target": "iana.org",
+      "kind": "name_server",
+      "value": "ns.icann.org",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "87bca6292616"
+    },
+    {
+      "tool": "whois",
+      "target": "iana.org",
+      "kind": "name_server",
+      "value": "a.iana-servers.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "ee57493a0fc7"
+    },
+    {
+      "tool": "whois",
+      "target": "iana.org",
+      "kind": "name_server",
+      "value": "b.iana-servers.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "24bf32c8cc39"
+    },
+    {
+      "tool": "whois",
+      "target": "iana.org",
+      "kind": "name_server",
+      "value": "c.iana-servers.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "83483616aaa7"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.a",
+      "value": "192.0.43.8",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "3816c489ce50"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.aaaa",
+      "value": "2001:500:88:200::8",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "afc16b54aac4"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.mx",
+      "value": "10 pechora6.icann.org.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "eba3e5750706"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.mx",
+      "value": "10 pechora1.icann.org.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "a2c3a6ad51be"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.mx",
+      "value": "10 pechora8.icann.org.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "fe4300bbe549"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.mx",
+      "value": "10 pechora7.icann.org.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "92e91d5904ad"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.ns",
+      "value": "a.iana-servers.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "04acce4c8509"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.ns",
+      "value": "ns.icann.org.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "c36d039d8c88"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.ns",
+      "value": "c.iana-servers.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "cbd2ba67d5b0"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.ns",
+      "value": "b.iana-servers.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "3804ef15f6f2"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.txt",
+      "value": "ZOOM_verify_OSW2jT8DRO7PWDLYayPfa1",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "de631632d274"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.txt",
+      "value": "c9e864a6c53444038d34fe3a22513b74",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "cdb8d739a6a9"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.txt",
+      "value": "v=spf1 redirect=icann.org",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "1eb952a9efb9"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.txt",
+      "value": "smartsheet-site-validation=CcnvONgQ2ibuzf2zHZxgPaWUqTwt-Sjr",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "8c5c30978372"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.txt",
+      "value": "MS=ms22660639",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "cbd6c3c24328"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.txt",
+      "value": "docusign=b2d7c7b0-4627-494b-a7aa-682ee87c265d",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ca61ec767fae"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.txt",
+      "value": "google-site-verification=6UylNQOBC9EN1ZNfySQ3g8XdRBqkGG4gifrzF9zsPD0",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "155dbd5183fd"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.txt",
+      "value": "hibp-verify=dweb_deeci9b66kmruhrzqi0rgz1m",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "58245defe59f"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.txt",
+      "value": "yahoo-verification-key=a1BzYfCAaz0f0Lu5ciZqvFkN93BwOIFipV9hvjjvqJw=",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "0ae5dc0e7f7e"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.txt",
+      "value": "openai-domain-verification=dv-PthFCD7xcAsc4Af2tmFj9sui",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "4baa1635bd41"
+    },
+    {
+      "tool": "dns",
+      "target": "iana.org",
+      "kind": "dns.txt",
+      "value": "google-site-verification=iIqTTcUxND4wZOeVe5Ho728rH3JOSDnssYsYJ7pUtQQ",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c9ca1534d73e"
+    },
+    {
+      "tool": "shodan",
+      "target": "iana.org",
+      "kind": "open_port",
+      "value": "21",
+      "source": "https://internetdb.shodan.io/192.0.43.8",
+      "detail": "open TCP port on 192.0.43.8",
+      "confidence": 0.95,
+      "fingerprint": "c80a27191ca8"
+    },
+    {
+      "tool": "shodan",
+      "target": "iana.org",
+      "kind": "open_port",
+      "value": "80",
+      "source": "https://internetdb.shodan.io/192.0.43.8",
+      "detail": "open TCP port on 192.0.43.8",
+      "confidence": 0.95,
+      "fingerprint": "3eeccfe62b3c"
+    },
+    {
+      "tool": "shodan",
+      "target": "iana.org",
+      "kind": "open_port",
+      "value": "443",
+      "source": "https://internetdb.shodan.io/192.0.43.8",
+      "detail": "open TCP port on 192.0.43.8",
+      "confidence": 0.95,
+      "fingerprint": "649560f86b35"
+    },
+    {
+      "tool": "shodan",
+      "target": "iana.org",
+      "kind": "hostname",
+      "value": "rs.iana.org",
+      "source": "https://internetdb.shodan.io/192.0.43.8",
+      "detail": "hostname seen on 192.0.43.8",
+      "confidence": 0.95,
+      "fingerprint": "9ce2b57537e0"
+    },
+    {
+      "tool": "shodan",
+      "target": "iana.org",
+      "kind": "hostname",
+      "value": "43-8.any.icann.org",
+      "source": "https://internetdb.shodan.io/192.0.43.8",
+      "detail": "hostname seen on 192.0.43.8",
+      "confidence": 0.95,
+      "fingerprint": "5729705ce74d"
+    },
+    {
+      "tool": "shodan",
+      "target": "iana.org",
+      "kind": "hostname",
+      "value": "iana.org",
+      "source": "https://internetdb.shodan.io/192.0.43.8",
+      "detail": "hostname seen on 192.0.43.8",
+      "confidence": 0.95,
+      "fingerprint": "415a5f705b4a"
+    },
+    {
+      "tool": "shodan",
+      "target": "iana.org",
+      "kind": "cpe",
+      "value": "cpe:/a:apache:http_server",
+      "source": "https://internetdb.shodan.io/192.0.43.8",
+      "detail": "CPE software identifier on 192.0.43.8",
+      "confidence": 0.95,
+      "fingerprint": "e3ac2a45dfbd"
+    }
+  ],
+  "draft_briefing": "## Target  \n**iana.org** \u2013 the public website of the Internet Assigned Numbers Authority.\n\n## Key facts  \n- Registrar: CSC Corporate Domains, Inc. (WHOIS)  \n- Domain created\u202f5\u202fJun\u202f1995, expires\u202f8\u202fDec\u202f2027 (WHOIS)  \n- Authoritative name servers: ns.icann.org, a.iana-servers.net, b.iana-servers.net, c.iana-servers.net (WHOIS)  \n- A record\u202f\u2192\u202f192.0.43.8; AAAA record\u202f\u2192\u202f2001:500:88:200::8 (DNS)  \n- MX records all point to `pechoraX.icann.org` (priority\u202f10) (DNS)  \n- NS records repeat the four name servers above (DNS)  \n- TXT records include a variety of service\u2011verification strings: Zoom, Smartsheet, Microsoft, DocuSign, Google (two entries), Yahoo, OpenAI, Have\u2011I\u2011Been\u2011Pwned, SPF redirect to icann.org, and a generic verification hash (DNS)  \n\n## Notable findings  \n- The host at 192.0.43.8 runs an Apache HTTP server (Shodan) and exposes ports 21 (FTP), 80 (HTTP), and 443 (HTTPS) (Shodan).  \n- Shodan hostnames associated with the IP: `rs.iana.org`, `43-8.any.icann.org`, and `iana.org` (Shodan).  \n- The presence of numerous third\u2011party verification TXT records suggests the domain is used for multiple external service integrations (DNS).  \n\n## Open questions  \n- What services, if any, are actively listening on FTP (port\u202f21) and how are they secured? (Shodan)  \n- Are the verification TXT records still required, or are they legacy artifacts? (DNS)  \n- Is there any additional infrastructure (e.g., CDN, load balancers) not captured by the current DNS and Shodan snapshots? (DNS, Shodan)",
+  "trace": [
+    "plan: First run whois to get registrar, creation/expiry dates, and name servers; next query dns for A/AAAA/MX/NS/TXT/CNAME to map services and subdomains; then use shodan InternetDB to discover open ports, hostnames, known vulnerabilities and CPEs; after that",
+    "decide -> whois: Start with cheap WHOIS lookup to gather registrar and domain metadata",
+    "observe: whois: 7 findings (7 new), elapsed 4844 ms",
+    "decide -> dns: Query DNS records to map IP addresses, subdomains, and services for iana.org",
+    "observe: dns: 21 findings (21 new), elapsed 8502 ms",
+    "decide -> shodan: Use Shodan to discover open ports, hostnames, and known vulnerabilities for iana.org",
+    "observe: shodan: 7 findings (7 new), elapsed 1184 ms",
+    "decide -> github: Gather any public code or repositories referencing iana.org to expand intel before moving to Wayback",
+    "observe: github: 0 findings (0 new), elapsed 3892 ms, error: all GitHub dorks errored \u2014 check rate limit",
+    "decide -> wayback: We have used the other four tools; next call wayback to gather historical snapshots and uncover past",
+    "observe: wayback: 0 findings (0 new), elapsed 17328 ms, error: Wayback CDX request failed: ReadTimeout",
+    "decide -> stop: All tools used and evidence gathered"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T09:04:12+00:00",
+    "run_id": 1
+  },
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "github",
+    "whois",
+    "wayback",
+    "dns",
+    "shodan"
+  ]
+}

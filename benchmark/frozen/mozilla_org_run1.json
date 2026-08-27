@@ -1,0 +1,421 @@
+{
+  "target": "mozilla.org",
+  "run_id": 1,
+  "evidence_pool": [
+    {
+      "tool": "whois",
+      "target": "mozilla.org",
+      "kind": "registrar",
+      "value": "MarkMonitor, Inc.",
+      "source": "WHOIS",
+      "detail": "domain registrar of record",
+      "confidence": 0.95,
+      "fingerprint": "cec7e09aad35"
+    },
+    {
+      "tool": "whois",
+      "target": "mozilla.org",
+      "kind": "creation_date",
+      "value": "1998-01-24",
+      "source": "WHOIS",
+      "detail": "domain creation date",
+      "confidence": 0.95,
+      "fingerprint": "0888fcbc5e5a"
+    },
+    {
+      "tool": "whois",
+      "target": "mozilla.org",
+      "kind": "expiration_date",
+      "value": "2027-01-23",
+      "source": "WHOIS",
+      "detail": "domain expiration date",
+      "confidence": 0.95,
+      "fingerprint": "2ef99b8eaa89"
+    },
+    {
+      "tool": "whois",
+      "target": "mozilla.org",
+      "kind": "name_server",
+      "value": "ns1-240.akam.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "c708a9de52bf"
+    },
+    {
+      "tool": "whois",
+      "target": "mozilla.org",
+      "kind": "name_server",
+      "value": "ns4-64.akam.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "0801442c7bd9"
+    },
+    {
+      "tool": "whois",
+      "target": "mozilla.org",
+      "kind": "name_server",
+      "value": "ns5-65.akam.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "aab4cce90201"
+    },
+    {
+      "tool": "whois",
+      "target": "mozilla.org",
+      "kind": "name_server",
+      "value": "ns7-66.akam.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "9ae44468e2b0"
+    },
+    {
+      "tool": "whois",
+      "target": "mozilla.org",
+      "kind": "registrant_org",
+      "value": "Mozilla Corporation",
+      "source": "WHOIS",
+      "detail": "public registrant organisation",
+      "confidence": 0.95,
+      "fingerprint": "dcf7b506bcf5"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.a",
+      "value": "35.190.14.201",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "9a936281ea39"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.aaaa",
+      "value": "2600:1901:0:c197::",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "eb9139896ec3"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.mx",
+      "value": "5 alt2.aspmx.l.google.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "7d6d0f5aa03c"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.mx",
+      "value": "1 aspmx.l.google.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "1571b35a954a"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.mx",
+      "value": "5 alt1.aspmx.l.google.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "deabce1478f0"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.mx",
+      "value": "10 aspmx3.googlemail.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "4d7c7411a68e"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.ns",
+      "value": "ns5-65.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "699e446f181d"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.ns",
+      "value": "ns1-240.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "339676499821"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.ns",
+      "value": "ns4-64.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "8d93a1be3780"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.ns",
+      "value": "ns7-66.akam.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "87d7c5aedfba"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "zoom-domain-verification=ZOOM_verify_671ea7b9c47d4b7b8cc9441f40817e3e",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e7cd7b8651bd"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "openai-domain-verification=dv-J6NgbJamHFrHSyNqlhElIX5K",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "0d838a8bc8b3"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "bzbkzkxj2ws8gvtw6hpssfy7lv9kym88",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "a477c8cbf781"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "yandex-verification",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "92583d0f1b26"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "v=spf1 include:%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email include:_spf.mozilla.com include:_spf.google.com include:spf.fundraiseup.com ~all",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "5ac7ca152bb2"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "MS=ms14343235",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "31b4a139eedf"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "google-site-verification=Brpe3hQpo9FlGIHMtK4ViKL60L0G8VM16nXopwVDoEU",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "59e9513465e2"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "ZOOM_verify_lGxIzL49Id7PipUgDgTd9K",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "719ad32e215b"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "anthropic-domain-verification-w5rph5=bZ2V4N0ps4oFSU6yrv4DfD6nA",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "23cdb485bf7b"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "google-site-verification=Ep3NdzNxaf8Vl48dniNneaqm7JcWUiy3GjKS0wx5zQw",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "036cbc045c1e"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "google-site-verification=E1vBHtOW-D9IlAj-pbRM-8PrOSiPDT48lrwRlW82ysw",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "51efb09d7fab"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "google-site-verification=Lo_B34AJAe70BQVNF1Fo1zGGJudPmw9bLTnP2C8lV-s",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "3c14afeaff29"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "google-site-verification=mU3ta-ZJga-aCNg7IlaRaGYK9sDOMagHRNGVW1FSJGE",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "2324200084f2"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "rz8t7zvjv5frpfbjs3y5n6g5tkw7gt2q",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ce3537dffc81"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "google-site-verification=S3M17z96OKfZJ2dq7mYqQDfRWsEVjy3hdxaSyB72YPc",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "dbfebe8db475"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "google-site-verification=z68pON7CWSaZu_sBqDQofmDL19OVp3krGEjaDl7cSaU",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "2ac33b774fde"
+    },
+    {
+      "tool": "dns",
+      "target": "mozilla.org",
+      "kind": "dns.txt",
+      "value": "_zojr3c56nq36tokzhnj9crit28tiqly",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "1e3d0a9eaab0"
+    },
+    {
+      "tool": "shodan",
+      "target": "mozilla.org",
+      "kind": "open_port",
+      "value": "80",
+      "source": "https://internetdb.shodan.io/35.190.14.201",
+      "detail": "open TCP port on 35.190.14.201",
+      "confidence": 0.95,
+      "fingerprint": "3eeccfe62b3c"
+    },
+    {
+      "tool": "shodan",
+      "target": "mozilla.org",
+      "kind": "open_port",
+      "value": "443",
+      "source": "https://internetdb.shodan.io/35.190.14.201",
+      "detail": "open TCP port on 35.190.14.201",
+      "confidence": 0.95,
+      "fingerprint": "649560f86b35"
+    },
+    {
+      "tool": "shodan",
+      "target": "mozilla.org",
+      "kind": "hostname",
+      "value": "201.14.190.35.bc.googleusercontent.com",
+      "source": "https://internetdb.shodan.io/35.190.14.201",
+      "detail": "hostname seen on 35.190.14.201",
+      "confidence": 0.95,
+      "fingerprint": "1fa8f9edd021"
+    }
+  ],
+  "draft_briefing": "## Target  \n**mozilla.org** \u2013 the primary domain of the Mozilla Corporation.\n\n## Key facts  \n- Registered through **MarkMonitor, Inc.** (WHOIS)  \n- Domain created on **1998\u201101\u201124** and set to expire on **2027\u201101\u201123** (WHOIS)  \n- Registrant organization: **Mozilla Corporation** (WHOIS)  \n- Authoritative name servers: **ns1-240.akam.net**, **ns4-64.akam.net**, **ns5-65.akam.net**, **ns7-66.akam.net** (WHOIS / DNS NS)  \n- A record resolves to **35.190.14.201** (DNS A) and AAAA to **2600:1901:0:c197::** (DNS AAAA)  \n- MX records point to Google Workspace servers (e.g., `aspmx.l.google.com.`) (DNS MX)  \n- SPF TXT record includes `_spf.mozilla.com`, `_spf.google.com`, and `spf.fundraiseup.com` (DNS TXT)  \n\n## Notable findings  \n- Multiple third\u2011party verification TXT records: Google Site Verification (several values), Zoom (`zoom-domain-verification`), OpenAI (`openai-domain-verification`), Yandex, Microsoft (`MS=ms14343235`), Anthropic (`anthropic-domain-verification-w5rph5`), and others (DNS TXT).  \n- Presence of a generic verification string (`bzbkzkxj2ws8gvtw6hpssfy7lv9kym88`) and a hash\u2011like value (`rz8t7zvjv5frpfbjs3y5n6g5tkw7gt2q`).  \n- Shodan reports ports **80** and **443** open on the A\u2011record IP (Shodan IDB) and resolves the IP to hostname **201.14.190.35.bc.googleusercontent.com**, indicating hosting on Google Cloud (Shodan IDB).  \n\n## Open questions  \n- What specific services or applications correspond to each verification TXT record?  \n- Are there additional IP addresses or CDN endpoints serving `mozilla.org` not captured in this snapshot?  \n- Does the SPF configuration fully reflect all authorized sending sources for Mozilla\u2019s mail?  \n- No Wayback or GitHub data were provided; further investigation may be needed to assess historical changes or repository links.",
+  "trace": [
+    "plan: First run whois to get registrar, creation/expiry dates, and name servers; next query dns for A/AAAA/MX/NS/TXT/CNAME to map IPs and services; then use shodan InternetDB to discover open ports, hostnames, known vulnerabilities and CPEs; after that search GitHub with code\u2011search dorks for accidental commits exposing keys or config;",
+    "decide -> whois: Start with cheap WHOIS lookup to gather registrar, creation dates, and name servers for mozilla.org",
+    "observe: whois: 8 findings (8 new), elapsed 9067 ms",
+    "decide -> dns: Gather IP addresses, MX, NS, and other records to map the domain's infrastructure",
+    "observe: dns: 27 findings (27 new), elapsed 4163 ms",
+    "decide -> shodan: Gather open ports, services, and vulnerabilities for mozilla.org",
+    "observe: shodan: 3 findings (3 new), elapsed 1020 ms",
+    "decide -> github: Proceed with planned GitHub code search for accidental disclosures",
+    "observe: github: 0 findings (0 new), elapsed 3701 ms, error: all GitHub dorks errored \u2014 check rate limit",
+    "decide -> wayback: Retrieve historical snapshots of mozilla.org to uncover past content and potential exposed data",
+    "observe: wayback: 0 findings (0 new), elapsed 16114 ms, error: Wayback CDX request failed: ReadTimeout",
+    "decide -> stop: All tools have been used and we have gathered relevant evidence"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T08:58:04+00:00",
+    "run_id": 1
+  },
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "github",
+    "whois",
+    "wayback",
+    "dns",
+    "shodan"
+  ]
+}

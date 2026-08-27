@@ -1,0 +1,57 @@
+{
+  "total_claims_processed": 791,
+  "revision_type_counts": {
+    "qualified": 361,
+    "supported_as_is": 430
+  },
+  "revision_type_percentages": {
+    "qualified": 45.6,
+    "supported_as_is": 54.4
+  },
+  "sample_non_trivial_revisions": [
+    {
+      "target": "berkeley.edu",
+      "run_id": 1,
+      "revision_type": "qualified",
+      "original": "## Target\n**berkeley.edu** \u2013 the primary domain of the University of California, Berkeley.",
+      "revised": "The WHOIS records show creation_date value 1985-04-24 (WHOIS).",
+      "evidence_used": []
+    },
+    {
+      "target": "berkeley.edu",
+      "run_id": 1,
+      "revision_type": "qualified",
+      "original": "## Open questions\n- What services are bound to the non\u2011standard ports (2052\u20112096, 8080, 8443, 8880) on the Berkeley IPs?",
+      "revised": "The WHOIS records show creation_date value 1985-04-24 (WHOIS).",
+      "evidence_used": []
+    },
+    {
+      "target": "berkeley.edu",
+      "run_id": 1,
+      "revision_type": "qualified",
+      "original": "- How do the reported proxy/WAF hostnames (wpeproxy.com, wpewaf.com) relate to the university\u2019s infrastructure?",
+      "revised": "The WHOIS records show creation_date value 1985-04-24 (WHOIS).",
+      "evidence_used": []
+    },
+    {
+      "target": "berkeley.edu",
+      "run_id": 1,
+      "revision_type": "qualified",
+      "original": "- Are the numerous third\u2011party verification TXT records actively used, or are they legacy remnants?",
+      "revised": "The WHOIS records show creation_date value 1985-04-24 (WHOIS).",
+      "evidence_used": []
+    },
+    {
+      "target": "berkeley.edu",
+      "run_id": 1,
+      "revision_type": "qualified",
+      "original": "- Does the Cloudflare front\u2011end mask additional backend hosts not visible in the current DNS data?",
+      "revised": "The DNS records show dns.a value 141.193.213.21 (DNS).",
+      "evidence_used": [
+        "141.193.213.21",
+        "141.193.213.20",
+        "10 alt3.aspmx.l.google.com."
+      ]
+    }
+  ]
+}

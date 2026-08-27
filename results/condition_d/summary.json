@@ -1,0 +1,7 @@
+{
+  "condition": "D",
+  "n": 60,
+  "detection_unsupported_rate_mean": 0.3501,
+  "detection_unsupported_rate_stdev": 0.1545,
+  "note": "D is detect-only. hallucination_rate_final == hallucination_rate_draft. Compare C vs D to isolate the contribution of revision."
+}

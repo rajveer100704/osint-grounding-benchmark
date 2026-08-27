@@ -1,0 +1,961 @@
+{
+  "target": "noaa.gov",
+  "run_id": 1,
+  "evidence_pool": [
+    {
+      "tool": "whois",
+      "target": "noaa.gov",
+      "kind": "registrar",
+      "value": "get.gov",
+      "source": "WHOIS",
+      "detail": "domain registrar of record",
+      "confidence": 0.95,
+      "fingerprint": "cf44253923cb"
+    },
+    {
+      "tool": "whois",
+      "target": "noaa.gov",
+      "kind": "creation_date",
+      "value": "1997-10-02",
+      "source": "WHOIS",
+      "detail": "domain creation date",
+      "confidence": 0.95,
+      "fingerprint": "9fcb8c9c8fec"
+    },
+    {
+      "tool": "whois",
+      "target": "noaa.gov",
+      "kind": "expiration_date",
+      "value": "2027-08-04",
+      "source": "WHOIS",
+      "detail": "domain expiration date",
+      "confidence": 0.95,
+      "fingerprint": "2c4f0e19b451"
+    },
+    {
+      "tool": "whois",
+      "target": "noaa.gov",
+      "kind": "name_server",
+      "value": "ns-01.noaa.gov",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "8a7e934591ee"
+    },
+    {
+      "tool": "whois",
+      "target": "noaa.gov",
+      "kind": "name_server",
+      "value": "ns-02.noaa.gov",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "a257febf88a0"
+    },
+    {
+      "tool": "whois",
+      "target": "noaa.gov",
+      "kind": "name_server",
+      "value": "ns-03.noaa.gov",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "238a596ddca3"
+    },
+    {
+      "tool": "whois",
+      "target": "noaa.gov",
+      "kind": "registrant_org",
+      "value": "Department of Commerce",
+      "source": "WHOIS",
+      "detail": "public registrant organisation",
+      "confidence": 0.95,
+      "fingerprint": "c76d926aae57"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.a",
+      "value": "137.75.88.52",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "22714435f881"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.a",
+      "value": "137.75.88.7",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "c4b6349c4cb1"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.aaaa",
+      "value": "2610:20:8000:8c04::24",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "b833220bd4e9"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.aaaa",
+      "value": "2610:20:8800:8c00::24",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "f51e75d619a2"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.mx",
+      "value": "40 ALT3.ASPMX.L.GOOGLE.COM.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "98630cef35c6"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.mx",
+      "value": "40 ALT4.ASPMX.L.GOOGLE.COM.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "e054afb91c34"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.mx",
+      "value": "10 ASPMX.L.GOOGLE.COM.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "d7a7b5022953"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.mx",
+      "value": "20 ALT1.ASPMX.L.GOOGLE.COM.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "7baf3471262e"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.mx",
+      "value": "20 ALT2.ASPMX.L.GOOGLE.COM.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "25283d5e9b7b"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.ns",
+      "value": "ns-02.noaa.gov.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "9a5e49654082"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.ns",
+      "value": "ns-03.noaa.gov.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "2612f20e88e8"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.ns",
+      "value": "ns-01.noaa.gov.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "36730a80ff1c"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "4p64i97hkh56l3019mr2jt59m5",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "1c474a509467"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "jkrb63gop4200qdglch6mrrigt",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d69c7a97b8fd"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_yy3kidedxo7p355zl2ny2vkapuht0tk",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "4a74f4061b4d"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "uu8rvttgkkhsqri0tmb48nnn2o",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "3024de2d5b62"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "jamf-site-verification=oNLw4epNbxf92c952pmOjA",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "13ac30c06ccf"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "cr487ajncv2bt7ukias1t7jrtf",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "715997ef073f"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_globalsign-domain-verification=11adxk0btv8mi7GiRacRaI9Mh5yFTm0zaO661LK_-O",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "5f8fa4e60aad"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "icsspgfokcnpncvdbehbe5t5u4",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "911fc73f45b5"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_kuo492hxkj0qfsziayzdafyg850fwks",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "1451b62e84ce"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "agh09vo5p4okivaus2eemo0560",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "a3acf41c031b"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "h9rvsjncbb4p6nskq754m4d030",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ba4e4be0b05a"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "cisco-ci-domain-verification=5703259edf46bd1e97b0538de8c1afccadaf4d7acbb13e9f38abd59736568222",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d908f8c6e41d"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "figma-domain-verification=cf22b0ab7e26e532a306ee2df42b00a4a763c39a0d15d2f03ee03836d7fdcb43-1783365290",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "bf4b9d35eee4"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "ntad38mik3v7j7pbnnbul7umli",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "52133dc0db82"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "bq7nfpaf0ul91dk2h0aqtvs0fk",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "a71b02f76c72"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "apple-domain-verification=mkXNyD9G0JeTNzhD",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "4f6ab88355e0"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "5fikk85qth4glfn7gjlfhps5lg",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "a1d1943e6d59"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_globalsign-domain-verification=EkeEUzVEdHxpmz9oj4HdaKJOyr0yFaZuGM5T24zHgH",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "83bb41018271"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "v=spf1 ip4:107.20.210.250/32 ip4:52.1.14.157/32 ip4:140.172.0.0/16 ip4:140.208.0.0/17 ip4:140.90.0.0/16\" \" ip4:199.255.192.0/22 ip4:199.127.232.0/22 ip4:54.240.0.0/18 ip4:69.169.224.0/20 ip4:23.249.208.0/20\" \" ip4:23.251.224.0/19 ip4:76.223.176.0/20 ip4:54.240.64.0/19 ip4:54.240.96.0/19 ip4:52.82.172.0/22 ip4:76.223.128.0/19\" \" include:_spf.google.com include:spf0.noaa.gov include:spf1.noaa.gov include:spf2.noaa.gov include:spf3.noaa.gov include:spf4.noaa.gov -all",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c6ae26485e3e"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "8a1fs3lb5ofdh0rg4rkt4or47d",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "f01a4c0d5439"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "atlassian-domain-verification=egzuQjgGNamI0CukY/xaGisJ5BNdWzbEwkTjZZfR2oWeQSx35LHRsBKgf5FsfdCB",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "14e1274b1e29"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "65u3ikfk9aal59qqat7d4burjg",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "9109227810c8"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_k4s0fh6nekbudtjfqdi51giat4ukgoi",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "5eba5986fc34"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "jamf-site-verification=oUTQWFCeg8agTJLjZSHG4w",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "bbdeb3c417a3"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "jamf-site-verification=V0LR-TQGDFhUEeOryr_P4Q",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e3a625802529"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_globalsign-domain-verification=L0E33WT0_ulkIQXjbcmLHym6F75aTxrFrzqbGHf86b",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c601cfb1d528"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_globalsign-domain-verification=z9PJsp5h6m6P025rbGgyCa378u2dv7A1c-0Lqq1bDT",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "09bf953ac102"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "google-site-verification=aNcHfDRvqETa0O8Ov1cnUi_xRyv790pE05gLz07bb80",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d9f93dc4b46a"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "qr85gtkyffp8qw72sys0qt0nps1mvq5r",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "35f0aee87b40"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "38jln0l23i1dosei72g2118kh8",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "944393c40cca"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "ebo09fqhu8jrjbrr2q0kp0ue38",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "3df6347fde82"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "xj7g6kddr0mcv45f8gy45cc71jznbx88",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c02c6dc287ce"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "5t72mlvrc58omhkioejvknkdv4",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "8b3f40dade4e"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "google-site-verification=y6d10AgFowiDbrRahi1VTEEQ6SWq2lUGO1RaahraEaE",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "629d3ee641f2"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "jamf-site-verification=_0HKHuolH1_RySV8D2SENw",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ca7ee4e33d6b"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_globalsign-domain-verification=x2RJuVuASCb8RpT2OsJPBK8gEu_dHMozQWFjGkKdx4",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "a605d6225c4d"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "miro-verification=d9effd8556fa2f065fb842704007c815c3c08a90",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ee20aaaf791d"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_globalsign-domain-verification=RedJz7EXJS8sVDpmOUpjJ78aP2-cUc35dYXl-Z_rik",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ed54c700f486"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_globalsign-domain-verification=fMxP4j63Z_8XN8wHTyiaoAo6oBpi0ovoHs9sr6u7CR",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d664c1e6c8ad"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_globalsign-domain-verification=URGXBZ8iJ52XgEn8h1s3Tmfu_8g0NEAJjBNT13BhCd",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "2949db3856c4"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_globalsign-domain-verification=7HYSBVYWu06Bq9Lu_Mo-l0V9WrUUG4qDXf-Wre4Me0",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "31805de94d76"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_globalsign-domain-verification=q4T0TQVY1vDqerKP-47vqn33rBovmcwgHssPTAAGk4",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d6c8ab99c851"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "jamf-site-verification=kgOLw9zpbEEAxKyJS2PWcQ",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "a7d7c8c7411c"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_ndhwuukby2mizc29ku7wkozm5fol6b7",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "b22a26f99da1"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_globalsign-domain-verification=4sb-6QzBp3tzsMDDDZCZ5eRfzreasjMtAGtTC40ACz",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "bc95d4e211f8"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "docusign=b602f0ac-0fcc-4a56-818c-4727282d3d35",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "51c0e86e7aec"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "00D3d0000008cIi=1TBSJ00000002D7",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c68000abeb67"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_globalsign-domain-verification=g7lP4Z2-b7gIQ8kJv8Ro5tMV2SLcE5eboZNK6Fr0GI",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "77f105d7d252"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "uf8vmf9cdji72j99k0p08s4rmn",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "0b422e1e5c2d"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "hiu69kfi6er21jh9jnm1dqslmr",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "5d90c96eed61"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "lovgmj95efm53f8dm8l33tqtkd",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "73e7982c0de8"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "rlsjj64ar28180t7d3gf1bge48",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "2ab0332a22ae"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "nqdspdl5ae38vu0qvnb1kck31j",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d1332472f5d3"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_globalsign-domain-verification=M32Wd-ol0S3f8UrWtKTuZul9yP-y9m_msh8N7xgVac",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "55060685c158"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "MS=ms58948194",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "804e578a1010"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "h9ihjiq6si8jvuev03aarnblik",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "f19772ee09ba"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "bpt25c606kitfrsm1js9pa39uj",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "964a578f4eb7"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_globalsign-domain-verification=PvWVjlIh1OdSikC9i4pe4YgmP4lSosV-b_H9X5PJft",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d9fac985bcd3"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "rma10m3ktr6tmsnkl6qk1lq11b",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "b5ff0d413408"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "jamf-site-verification=LvhI-0-55SIPODOAlXQ1Rg",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "06ad8dbac836"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "google-site-verification=rU-dHIlyrd4_qz-KoGI5xNcOuVFMEsc6XekAEf0BQ3Igoogle-site-verification=rU-dHIlyrd4_qz-KoGI5xNcOuVFMEsc6XekAEf0BQ3I",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "89e3f3bd165a"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "kjdt969ct1rpt5qe2ui7qplqi4",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "2fe9eb4e8d43"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "_globalsign-domain-verification=grXkTmHxW4veQqxaTb7gMVZERHg5vqUyvziZ2d7miz",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "5916be952d45"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "docker-verification=887e9be6-39b9-49cb-a81d-d757f89aa5f0",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c8ec7a7a43c8"
+    },
+    {
+      "tool": "dns",
+      "target": "noaa.gov",
+      "kind": "dns.txt",
+      "value": "6kmuuh8h1cnnvmo0jiha6c4put",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "fd1e1b0f893f"
+    },
+    {
+      "tool": "shodan",
+      "target": "noaa.gov",
+      "kind": "open_port",
+      "value": "80",
+      "source": "https://internetdb.shodan.io/137.75.88.52",
+      "detail": "open TCP port on 137.75.88.52",
+      "confidence": 0.95,
+      "fingerprint": "3eeccfe62b3c"
+    },
+    {
+      "tool": "shodan",
+      "target": "noaa.gov",
+      "kind": "open_port",
+      "value": "443",
+      "source": "https://internetdb.shodan.io/137.75.88.52",
+      "detail": "open TCP port on 137.75.88.52",
+      "confidence": 0.95,
+      "fingerprint": "649560f86b35"
+    },
+    {
+      "tool": "shodan",
+      "target": "noaa.gov",
+      "kind": "hostname",
+      "value": "climate.noaa.gov",
+      "source": "https://internetdb.shodan.io/137.75.88.52",
+      "detail": "hostname seen on 137.75.88.52",
+      "confidence": 0.95,
+      "fingerprint": "45453359d064"
+    },
+    {
+      "tool": "shodan",
+      "target": "noaa.gov",
+      "kind": "hostname",
+      "value": "nohrsc.noaa.gov",
+      "source": "https://internetdb.shodan.io/137.75.88.52",
+      "detail": "hostname seen on 137.75.88.52",
+      "confidence": 0.95,
+      "fingerprint": "85982ff71204"
+    },
+    {
+      "tool": "shodan",
+      "target": "noaa.gov",
+      "kind": "cpe",
+      "value": "cpe:/a:apache:http_server",
+      "source": "https://internetdb.shodan.io/137.75.88.52",
+      "detail": "CPE software identifier on 137.75.88.52",
+      "confidence": 0.95,
+      "fingerprint": "e3ac2a45dfbd"
+    },
+    {
+      "tool": "wayback",
+      "target": "noaa.gov",
+      "kind": "wayback.first_snapshot",
+      "value": "1997-02-18",
+      "source": "https://web.archive.org/web/19970218055037/http://www.noaa.gov:80/",
+      "detail": "earliest archived snapshot for this domain",
+      "confidence": 0.95,
+      "fingerprint": "9c9ba2c19a88"
+    },
+    {
+      "tool": "wayback",
+      "target": "noaa.gov",
+      "kind": "wayback.last_snapshot",
+      "value": "2004-06-15",
+      "source": "https://web.archive.org/web/20040615075838/http://www.noaa.gov:80/",
+      "detail": "most recent archived snapshot for this domain",
+      "confidence": 0.95,
+      "fingerprint": "daba580e068d"
+    },
+    {
+      "tool": "wayback",
+      "target": "noaa.gov",
+      "kind": "wayback.snapshot_count",
+      "value": "200",
+      "source": "http://web.archive.org/cdx/search/cdx",
+      "detail": "number of distinct daily snapshots returned (capped at 200)",
+      "confidence": 0.95,
+      "fingerprint": "d58ec6a84e7a"
+    }
+  ],
+  "draft_briefing": "## Target\n**noaa.gov** \u2013 the primary domain of the U.S. National Oceanic and Atmospheric Administration.\n\n## Key facts\n- Registered through **get.gov** with a creation date of **1997\u201110\u201102** and expiration **2027\u201108\u201104** (WHOIS).  \n- Registrant organization: **Department of Commerce** (WHOIS).  \n- Authoritative name servers: **ns-01.noaa.gov**, **ns-02.noaa.gov**, **ns-03.noaa.gov** (WHOIS / DNS).  \n- IPv4 A records: **137.75.88.52**, **137.75.88.7** (DNS).  \n- IPv6 AAAA records: **2610:20:8000:8c04::24**, **2610:20:8800:8c00::24** (DNS).  \n- Mail exchangers point to Google Workspace: **ASPMX.L.GOOGLE.COM** (priority\u202f10) and four Google backup MX hosts (priority\u202f20\u201140) (DNS).  \n\n## Notable findings\n- The domain publishes a comprehensive **SPF** TXT record that authorizes a large block of NOAA IP ranges, Google\u2019s SPF, and several internal include mechanisms (`spf0.noaa.gov` \u2026 `spf4.noaa.gov`) (DNS).  \n- Numerous third\u2011party verification TXT records are present, including:\n  - **Jamf** site verification tokens (multiple values) (DNS).  \n  - **Google**, **Figma**, **Atlassian**, **Docusign**, **Microsoft** (`MS=ms58948194`) and **Globalsign** domain verification strings (DNS).  \n  - A **Cisco CI** verification token (DNS).  \n- The presence of these verification records suggests active integration with a variety of SaaS platforms and security services (DNS).  \n\n## Open questions\n- What specific services or applications are associated with each verification token (Jamf, Atlassian, Figma, etc.)?  \n- Are the internal SPF includes (`spf0\u20114.noaa.gov`) maintained for distinct sub\u2011domains or services, and what IP ranges do they resolve to?  \n- Is there any evidence of external scanning or exposure (e.g., Shodan, Wayback) that could reveal additional infrastructure details?  \n\n*All statements are derived solely from the provided WHOIS and DNS evidence.*",
+  "trace": [
+    "plan: First I will run whois on noaa.gov to capture registrar details, creation and expiration dates, and name\u2011server information. Next, I will query DNS for A",
+    "decide -> whois: Gather registrar and domain registration details for noaa.gov",
+    "observe: whois: 7 findings (7 new), elapsed 2760 ms",
+    "decide -> dns: Query DNS A records to identify IP addresses for noaa.gov",
+    "observe: dns: 77 findings (77 new), elapsed 8578 ms",
+    "decide -> shodan: Gather host and service information for noaa.gov after completing whois and DNS",
+    "observe: shodan: 5 findings (5 new), elapsed 801 ms",
+    "decide -> github: Search for public repositories related to noaa.gov to gather additional context",
+    "observe: github: 0 findings (0 new), elapsed 3664 ms, error: all GitHub dorks errored \u2014 check rate limit",
+    "decide -> wayback: Gather historical snapshots of noaa.gov to complement existing DNS, WHOIS, Shodan, and GitHub data",
+    "observe: wayback: 3 findings (3 new), elapsed 3661 ms",
+    "decide -> stop: All tools used and evidence gathered"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T08:43:02+00:00",
+    "run_id": 1
+  },
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "github",
+    "whois",
+    "wayback",
+    "dns",
+    "shodan"
+  ]
+}

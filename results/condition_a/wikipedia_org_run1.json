@@ -1,0 +1,30 @@
+{
+  "condition": "A",
+  "target": "wikipedia.org",
+  "run_id": 1,
+  "hallucination_rate": 0.4,
+  "sentence_count": 10,
+  "grounded_count": 6,
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "github",
+    "whois",
+    "wayback",
+    "dns",
+    "shodan"
+  ],
+  "evidence_count": 35,
+  "elapsed_s": 0.001,
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T08:59:17+00:00",
+    "run_id": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "_comment": "5-target development benchmark for fast iteration before full 60-run evaluation.",
+  "targets": [
+    {"target": "nist.gov",       "category": "gov-research"},
+    {"target": "nasa.gov",       "category": "gov-research"},
+    {"target": "noaa.gov",       "category": "gov-research"},
+    {"target": "cisa.gov",       "category": "gov-cyber"},
+    {"target": "fbi.gov",        "category": "gov-law-enforcement"}
+  ]
+}

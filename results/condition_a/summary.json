@@ -1,0 +1,9 @@
+{
+  "condition": "A",
+  "n": 60,
+  "hallucination_rate_mean": 0.3411,
+  "hallucination_rate_median": 0.301,
+  "hallucination_rate_stdev": 0.1553,
+  "hallucination_rate_ci95_lo": 0.3018,
+  "hallucination_rate_ci95_hi": 0.3803
+}

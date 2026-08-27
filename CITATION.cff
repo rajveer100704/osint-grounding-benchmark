@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "OSINT Grounding Benchmark"
+message: "If you use this benchmark or evaluation framework in your research, please cite it as below."
+type: software
+authors:
+  - given-names: Rajveer
+    family-names: Saggu
+repository-code: "https://github.com/rajveer100704/osint-grounding-benchmark"
+abstract: "A reproducible benchmark studying evidence grounding, semantic fidelity, and metric gaming in autonomous OSINT report generation."
+keywords:
+  - osint
+  - open-source-intelligence
+  - ai-agents
+  - agentic-ai
+  - llm-evaluation
+  - benchmark
+  - evidence-grounding
+  - information-integrity
+license: MIT
+version: "1.0.0"
+date-released: "2026-08-28"

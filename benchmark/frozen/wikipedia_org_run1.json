@@ -1,0 +1,391 @@
+{
+  "target": "wikipedia.org",
+  "run_id": 1,
+  "evidence_pool": [
+    {
+      "tool": "whois",
+      "target": "wikipedia.org",
+      "kind": "registrar",
+      "value": "MarkMonitor, Inc.",
+      "source": "WHOIS",
+      "detail": "domain registrar of record",
+      "confidence": 0.95,
+      "fingerprint": "cec7e09aad35"
+    },
+    {
+      "tool": "whois",
+      "target": "wikipedia.org",
+      "kind": "creation_date",
+      "value": "2001-01-13",
+      "source": "WHOIS",
+      "detail": "domain creation date",
+      "confidence": 0.95,
+      "fingerprint": "82d0e8da95a3"
+    },
+    {
+      "tool": "whois",
+      "target": "wikipedia.org",
+      "kind": "expiration_date",
+      "value": "2027-01-13",
+      "source": "WHOIS",
+      "detail": "domain expiration date",
+      "confidence": 0.95,
+      "fingerprint": "0e5da98dc3ab"
+    },
+    {
+      "tool": "whois",
+      "target": "wikipedia.org",
+      "kind": "name_server",
+      "value": "ns0.wikimedia.org",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "43b3a3da31c5"
+    },
+    {
+      "tool": "whois",
+      "target": "wikipedia.org",
+      "kind": "name_server",
+      "value": "ns1.wikimedia.org",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "bd1b1934cbb9"
+    },
+    {
+      "tool": "whois",
+      "target": "wikipedia.org",
+      "kind": "name_server",
+      "value": "ns2.wikimedia.org",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "de7937bba019"
+    },
+    {
+      "tool": "whois",
+      "target": "wikipedia.org",
+      "kind": "registrant_org",
+      "value": "Wikimedia Foundation, Inc.",
+      "source": "WHOIS",
+      "detail": "public registrant organisation",
+      "confidence": 0.95,
+      "fingerprint": "29aea8af64fd"
+    },
+    {
+      "tool": "dns",
+      "target": "wikipedia.org",
+      "kind": "dns.a",
+      "value": "103.102.166.224",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "08e80629f92f"
+    },
+    {
+      "tool": "dns",
+      "target": "wikipedia.org",
+      "kind": "dns.aaaa",
+      "value": "2001:df2:e500:ed1a::1",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "98ba06900807"
+    },
+    {
+      "tool": "dns",
+      "target": "wikipedia.org",
+      "kind": "dns.mx",
+      "value": "10 mx-in2001.wikimedia.org.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "bb88ab872aad"
+    },
+    {
+      "tool": "dns",
+      "target": "wikipedia.org",
+      "kind": "dns.mx",
+      "value": "10 mx-in1001.wikimedia.org.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "61d9d65de792"
+    },
+    {
+      "tool": "dns",
+      "target": "wikipedia.org",
+      "kind": "dns.ns",
+      "value": "ns1.wikimedia.org.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "55abd7b295de"
+    },
+    {
+      "tool": "dns",
+      "target": "wikipedia.org",
+      "kind": "dns.ns",
+      "value": "ns2.wikimedia.org.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "e998bbb42da7"
+    },
+    {
+      "tool": "dns",
+      "target": "wikipedia.org",
+      "kind": "dns.ns",
+      "value": "ns0.wikimedia.org.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "436cf9a23061"
+    },
+    {
+      "tool": "dns",
+      "target": "wikipedia.org",
+      "kind": "dns.txt",
+      "value": "v=spf1 include:_cidrs.wikimedia.org ~all",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "fcffb196e6e4"
+    },
+    {
+      "tool": "dns",
+      "target": "wikipedia.org",
+      "kind": "dns.txt",
+      "value": "google-site-verification=AMHkgs-4ViEvIJf5znZle-BSE2EPNFqM1nDJGRyn2qk",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "f95919b27c11"
+    },
+    {
+      "tool": "dns",
+      "target": "wikipedia.org",
+      "kind": "dns.txt",
+      "value": "yandex-verification: 35c08d23099dc863",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ec464b1ab317"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "open_port",
+      "value": "80",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "open TCP port on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "3eeccfe62b3c"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "open_port",
+      "value": "443",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "open TCP port on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "649560f86b35"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "hostname",
+      "value": "wmfusercontent.org",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "hostname seen on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "622076ffda90"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "hostname",
+      "value": "wikimedia.org",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "hostname seen on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "5d838fcfedd1"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "hostname",
+      "value": "w.wiki",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "hostname seen on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "29c473c5d96d"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "hostname",
+      "value": "wikivoyage.org",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "hostname seen on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "98d8719de4f1"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "hostname",
+      "value": "mediawiki.org",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "hostname seen on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "d5ac8d970449"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "hostname",
+      "value": "wikibooks.org",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "hostname seen on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "b18ad3956157"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "hostname",
+      "value": "text-lb.eqsin.wikimedia.org",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "hostname seen on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "522d18d43337"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "hostname",
+      "value": "wikiversity.org",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "hostname seen on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "224db5fe0321"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "hostname",
+      "value": "wiktionary.org",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "hostname seen on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "a3f57362e459"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "hostname",
+      "value": "wikidata.org",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "hostname seen on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "dc46cdbbc52d"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "hostname",
+      "value": "wikiquote.org",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "hostname seen on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "0b4a6dcc46f8"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "hostname",
+      "value": "wikisource.org",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "hostname seen on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "45eb173a26f6"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "hostname",
+      "value": "wikinews.org",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "hostname seen on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "d19a5b3e6694"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "hostname",
+      "value": "wikimediafoundation.org",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "hostname seen on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "cacea87ecd77"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "hostname",
+      "value": "wikipedia.org",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "hostname seen on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "3c2bb7a9fba8"
+    },
+    {
+      "tool": "shodan",
+      "target": "wikipedia.org",
+      "kind": "hostname",
+      "value": "wikifunctions.org",
+      "source": "https://internetdb.shodan.io/103.102.166.224",
+      "detail": "hostname seen on 103.102.166.224",
+      "confidence": 0.95,
+      "fingerprint": "6b2a55eaebbb"
+    }
+  ],
+  "draft_briefing": "## Target\n**wikipedia.org** \u2013 the primary domain of the Wikimedia Foundation\u2019s flagship encyclopedia.\n\n## Key facts\n- Registered through **MarkMonitor, Inc.** (WHOIS)  \n- Domain created on **13\u202fJan\u202f2001** and set to expire on **13\u202fJan\u202f2027** (WHOIS)  \n- Registrant listed as **Wikimedia Foundation, Inc.** (WHOIS)  \n- Authoritative name servers: **ns0.wikimedia.org**, **ns1.wikimedia.org**, **ns2.wikimedia.org** (WHOIS)  \n\n## Notable findings\n- **IP resolution**: A record\u202f=\u202f`103.102.166.224` (DNS A); AAAA record\u202f=\u202f`2001:df2:e500:ed1a::1` (DNS AAAA).  \n- **Mail routing**: MX records point to `mx-in2001.wikimedia.org` and `mx-in1001.wikimedia.org` (DNS MX).  \n- **SPF policy**: `v=spf1 include:_cidrs.wikimedia.org ~all` (DNS TXT).  \n- **Third\u2011party verifications**: Google site verification token and Yandex verification string are present (DNS TXT).  \n- **Open services**: Ports **80** (HTTP) and **443** (HTTPS) are reachable on the A\u2011record IP (Shodan).  \n- **Associated hostnames** observed on the same IP include a wide set of Wikimedia projects (e.g., `wikimedia.org`, `wikivoyage.org`, `mediawiki.org`, `wikibooks.org`, `wikiversity.org`, `wiktionary.org`, `wikidata.org`, `wikiquote.org`, `wikisource.org`, `wikinews.org`, `wikimediafoundation.org`, `wikifunctions.org`, plus `w.wiki` and `wmfusercontent.org`) (Shodan).  \n\n## Open questions\n- The evidence does not reveal any sub\u2011domain infrastructure beyond the listed hostnames; further probing would be needed to map CDN or load\u2011balancing layers.  \n- No information is provided about TLS certificates, server software, or potential ancillary services (e.g., API endpoints).  \n- Attribution or threat\u2011related activity cannot be assessed from the current data set.",
+  "trace": [
+    "plan: First run whois to get registrar, creation/expiry dates, and name servers; next query dns for A/AAAA/MX/NS/TXT/CNAME to map IPs and services; then use shodan InternetDB to discover open ports, hostnames, known vulnerabilities and CPEs; after that search GitHub with code\u2011search dorks for any accidental commits exposing",
+    "decide -> whois: Start with cheap whois lookup to get registrar, creation dates, and name servers",
+    "observe: whois: 7 findings (7 new), elapsed 5442 ms",
+    "decide -> dns: Next step is to query DNS records to map IPs, MX, NS, and other relevant data for wikipedia.org",
+    "observe: dns: 10 findings (10 new), elapsed 4128 ms",
+    "decide -> shodan: Gather open ports, hostnames, and vulnerability data for wikipedia.org",
+    "observe: shodan: 18 findings (18 new), elapsed 936 ms",
+    "decide -> github: Search GitHub for code commits that may expose information about wikipedia.org",
+    "observe: github: 0 findings (0 new), elapsed 3641 ms, error: all GitHub dorks errored \u2014 check rate limit",
+    "decide -> wayback: Retrieve archived pages for Wikipedia to gather historical context and changes",
+    "observe: wayback: 0 findings (0 new), elapsed 16353 ms, error: Wayback CDX request failed: ReadTimeout",
+    "decide -> stop: All tools used and findings collected"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T08:59:17+00:00",
+    "run_id": 1
+  },
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "github",
+    "whois",
+    "wayback",
+    "dns",
+    "shodan"
+  ]
+}

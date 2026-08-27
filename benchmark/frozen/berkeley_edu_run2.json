@@ -1,0 +1,641 @@
+{
+  "target": "berkeley.edu",
+  "run_id": 2,
+  "evidence_pool": [
+    {
+      "tool": "whois",
+      "target": "berkeley.edu",
+      "kind": "creation_date",
+      "value": "1985-04-24",
+      "source": "WHOIS",
+      "detail": "domain creation date",
+      "confidence": 0.95,
+      "fingerprint": "188aa2ade825"
+    },
+    {
+      "tool": "whois",
+      "target": "berkeley.edu",
+      "kind": "expiration_date",
+      "value": "2027-07-31",
+      "source": "WHOIS",
+      "detail": "domain expiration date",
+      "confidence": 0.95,
+      "fingerprint": "df9850206b9f"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.a",
+      "value": "141.193.213.20",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "ef67a2d39170"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.a",
+      "value": "141.193.213.21",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "bf77ebd7ad68"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.mx",
+      "value": "5 alt2.aspmx.l.google.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "7d6d0f5aa03c"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.mx",
+      "value": "10 alt3.aspmx.l.google.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "05e40ab3f830"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.mx",
+      "value": "10 alt4.aspmx.l.google.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "37f02eda21b7"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.mx",
+      "value": "5 alt1.aspmx.l.google.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "deabce1478f0"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.mx",
+      "value": "1 aspmx.l.google.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "1571b35a954a"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.ns",
+      "value": "adns1.berkeley.edu.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "bbe181bd7326"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.ns",
+      "value": "adns2.berkeley.edu.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "7bdbd8b10a06"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.ns",
+      "value": "adns3.berkeley.edu.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "c35a9cb099bb"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "MS=10BE0CF63C8BD5AFF9A6EF7B71763B098A905719",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "1bbc8c372a34"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "brevo-code:e1e8345a4a2352cdbd9d6979093f2aec",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "da2bc4b24cc6"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "v=spf1 include:_spf.berkeley.edu include:_spf2.berkeley.edu include:_spf.google.com include:_spf.qualtrics.com include:servers.mcsv.net include:spf.mailjet.com a:c.spf.service-now.com ~all",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "60e7f357cc15"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=C4YkQW0t-gtD5FpVWdjxAipEUofVb2p0KmW3xFaUJeA",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "6633cb1268c2"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "brevo-code:ee0b01818d57850991280d3999efc841",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "b7b76e2c7972"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "sending_domain102272=da1fdb1bce80fcb235c498ec3ad47745fed6ea7c6dc03752d88318531e6b07b7",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d443bce4bc37"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "brevo-code:a2b2aef0282cf9caec92be7bed7630ad",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "59ac11ddb1e6"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=R5hbazPMfJqtXtm6OHprlDpBnSThQvYDrt-i-IqZvjE",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "3393312415a1"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=CDuttEoV44OF0dD7qwidnTj3wvYxIPz05W6MKEZfKYc",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "98811242fad9"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "apple-domain-verification=ZDtApcKYPmKfYxn4",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "761eea835916"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "docusign=31f4475e-737f-4a3a-b6ea-60b1ac273c95",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "235734078805"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=fL93jj-VPnl_5wdFDh26YshzKVPraWAurHaBCu-k-Xw",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "a56d3a27e3df"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "jamf-site-verification=2jicltwxCxH93ep4OhO0dA",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c307571a5d5d"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "iContact1583632",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "bca5c28a6cae"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "klaviyo-site-verification=SWYLuM",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "37769e0fb93f"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "iContact1393487",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ac252b1e37f7"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "MS=ms19521665",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "3349f98a15f4"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "ZOOM_verify_RirbP7N1QWC3Zzm02oL4Cw",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "0afa1487398c"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "adobe-idp-site-verification=a113c870-3c49-4b4a-b3a4-31e1cf1860cb",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "861d5efc2f04"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=loQrJWyMsMB249uINb-AsRGTWVoLdTc44Td3aMGn-NE",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e4ed54df3224"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "docusign=25bb9bc1-b377-48ce-a907-61472fca6261",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "4b7a812072f6"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "brevo-code:c6f4c03d44819f8975dc05ff6b3df3a9",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "0b2b2bff3a03"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "atlassian-domain-verification=RIwGoMGAwFoHKm3AJg0bhFvuzEkRseqI6LStzthTqt4dWfA6Mqm5OCHFbZd1BJ9e",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e426183d3f7c"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "iContact1462072",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "07d14841180e"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "amazonses:IuakF7FVH1Y7h0Kap7krqHwRvoXFOzSET+Ri1VBHziA=",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d27f371f10f9"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "896263912-18360412",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "72ecac042d6a"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "canva-site-verification=HJ933woS6KmNfYtvOaJHZA",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ae1c08cb5891"
+    },
+    {
+      "tool": "dns",
+      "target": "berkeley.edu",
+      "kind": "dns.txt",
+      "value": "MS=ms37758698",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "505419fe37e2"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "open_port",
+      "value": "80",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "open TCP port on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "3eeccfe62b3c"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "open_port",
+      "value": "443",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "open TCP port on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "649560f86b35"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "open_port",
+      "value": "2052",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "open TCP port on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "03acbd8eb805"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "open_port",
+      "value": "2053",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "open TCP port on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "f7fa9cc33386"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "open_port",
+      "value": "2082",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "open TCP port on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "3343cfc7e914"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "open_port",
+      "value": "2083",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "open TCP port on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "26f701723944"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "open_port",
+      "value": "2086",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "open TCP port on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "0afaf3abd453"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "open_port",
+      "value": "2087",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "open TCP port on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "5392ee190903"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "open_port",
+      "value": "2095",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "open TCP port on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "f038fe76bafe"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "open_port",
+      "value": "2096",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "open TCP port on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "0c248af3be7b"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "open_port",
+      "value": "8080",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "open TCP port on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "67970eee42f8"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "open_port",
+      "value": "8443",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "open TCP port on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "dbaccb7aa614"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "open_port",
+      "value": "8880",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "open TCP port on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "b5b43503e437"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "hostname",
+      "value": "www.thrivebhri.org",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "hostname seen on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "c09189477e01"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "hostname",
+      "value": "wpewaf.com",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "hostname seen on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "f6d929e585db"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "hostname",
+      "value": "09zpswubtqxu.wpeproxy.com",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "hostname seen on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "f5a1c0d183ef"
+    },
+    {
+      "tool": "shodan",
+      "target": "berkeley.edu",
+      "kind": "cpe",
+      "value": "cpe:/a:cloudflare:cloudflare",
+      "source": "https://internetdb.shodan.io/141.193.213.20",
+      "detail": "CPE software identifier on 141.193.213.20",
+      "confidence": 0.95,
+      "fingerprint": "efc26f56249f"
+    },
+    {
+      "tool": "wayback",
+      "target": "berkeley.edu",
+      "kind": "wayback.first_snapshot",
+      "value": "1996-10-30",
+      "source": "https://web.archive.org/web/19961030020502/http://www.berkeley.edu:80/",
+      "detail": "earliest archived snapshot for this domain",
+      "confidence": 0.95,
+      "fingerprint": "7a3929547f5c"
+    },
+    {
+      "tool": "wayback",
+      "target": "berkeley.edu",
+      "kind": "wayback.last_snapshot",
+      "value": "2004-07-24",
+      "source": "https://web.archive.org/web/20040724083502/http://www.berkeley.edu:80/",
+      "detail": "most recent archived snapshot for this domain",
+      "confidence": 0.95,
+      "fingerprint": "a2eaae3bd251"
+    },
+    {
+      "tool": "wayback",
+      "target": "berkeley.edu",
+      "kind": "wayback.snapshot_count",
+      "value": "200",
+      "source": "http://web.archive.org/cdx/search/cdx",
+      "detail": "number of distinct daily snapshots returned (capped at 200)",
+      "confidence": 0.95,
+      "fingerprint": "d58ec6a84e7a"
+    }
+  ],
+  "draft_briefing": "## Target\n**berkeley.edu** \u2013 the primary domain of the University of California, Berkeley.\n\n## Key facts\n- Domain created on **1985\u201104\u201124** and expires on **2027\u201107\u201131** (WHOIS).  \n- Authoritative name servers: `adns1.berkeley.edu`, `adns2.berkeley.edu`, `adns3.berkeley.edu` (DNS NS).  \n- A\u2011records resolve to **141.193.213.20** and **141.193.213.21** (DNS A).  \n- Mail is handled by Google Workspace (`aspmx.l.google.com` and `alt*.aspmx.l.google.com`) (DNS MX).  \n- SPF record includes `_spf.berkeley.edu`, `_spf2.berkeley.edu`, Google, Qualtrics, Mailjet, Service\u2011Now, etc. (DNS TXT).  \n- Numerous TXT verification strings for services such as Google, Apple, Docusign, Adobe, Atlassian, Brevo, Qualtrics, Mailjet, Amazon SES, Canva, Jamf, Klaviyo, iContact, Zoom, etc. (DNS TXT).  \n- Shodan reports **open ports** on 141.193.213.20: 80, 443, 2052\u20112053, 2082\u20112087, 2095\u20112096, 8080, 8443, 8880 (Shodan).  \n- Associated hostnames: `www.thrivebhri.org`, `wpewaf.com`, `09zpswubtqxu.wpeproxy.com` (Shodan).  \n- CPE indicates use of **Cloudflare** CDN (Shodan).  \n- Wayback Machine shows first snapshot **1996\u201110\u201130**, last **2004\u201107\u201124**, with **200** total captures (Wayback).\n\n## Notable findings\n- The domain leverages a wide array of third\u2011party platforms (email, marketing, authentication, document signing) as evidenced by the extensive TXT verification records.  \n- The IP address hosts many non\u2011standard ports (2052\u20112096, 8080, 8443, 8880), suggesting additional services (e.g., control panels, proxy or application servers).  \n- Shared hostnames (`wpewaf.com`, `thrivebhri.org`) point to possible multi\u2011tenant infrastructure or reverse\u2011proxy usage behind Cloudflare.\n\n## Open questions\n- What specific services are bound to the uncommon open ports, and are they publicly exposed?  \n- How do the external hostnames relate to Berkeley\u2019s infrastructure\u2014are they legacy services, partner sites, or unrelated tenants?  \n- Are the numerous verification TXT records actively used, and do they present any misconfiguration or security risk?",
+  "trace": [
+    "plan: First run whois to get registrar, registration dates, and name\u2011servers, establishing ownership and timeline. Next query DNS for A/AAAA, MX, NS, TXT, and CNAME records to map hosts, mail routing, and any SPF/DKIM data. Then use Shodan InternetDB to discover open ports, services, hostnames, and known vulnerabilities. After that search GitHub with code\u2011search dorks for accidental commits revealing internal URLs or config files. Finally pull Wayback snapshots to see historical site changes and hidden pages.",
+    "decide -> whois: Start with cheap whois lookup to confirm domain ownership, registration dates, and name\u2011servers",
+    "observe: whois: 2 findings (2 new), elapsed 1841 ms",
+    "decide -> dns: Gather A/AAAA, MX, NS, TXT, and CNAME records to map the domain's infrastructure",
+    "observe: dns: 38 findings (38 new), elapsed 8121 ms",
+    "decide -> shodan: Query Shodan to identify open ports, services, hostnames, and potential vulnerabilities for berkeley",
+    "observe: shodan: 17 findings (17 new), elapsed 1298 ms",
+    "decide -> github: Search GitHub for code or commits that reference berkeley.edu to uncover internal URLs or configurat",
+    "observe: github: 0 findings (0 new), elapsed 6934 ms, error: all GitHub dorks errored \u2014 check rate limit",
+    "decide -> wayback: Retrieve historical snapshots of berkeley.edu to uncover past site changes and hidden pages",
+    "observe: wayback: 3 findings (3 new), elapsed 14159 ms",
+    "decide -> stop: All tools used and findings obtained"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T09:21:26+00:00",
+    "run_id": 2
+  },
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "dns",
+    "shodan",
+    "github",
+    "wayback",
+    "whois"
+  ]
+}

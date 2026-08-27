@@ -1,0 +1,421 @@
+{
+  "target": "torproject.org",
+  "run_id": 2,
+  "evidence_pool": [
+    {
+      "tool": "whois",
+      "target": "torproject.org",
+      "kind": "registrar",
+      "value": "CSL Computer Service Langenbach GmbH d/b/a joker.com",
+      "source": "WHOIS",
+      "detail": "domain registrar of record",
+      "confidence": 0.95,
+      "fingerprint": "e3e9ed583f50"
+    },
+    {
+      "tool": "whois",
+      "target": "torproject.org",
+      "kind": "creation_date",
+      "value": "2006-10-17",
+      "source": "WHOIS",
+      "detail": "domain creation date",
+      "confidence": 0.95,
+      "fingerprint": "a29cff482160"
+    },
+    {
+      "tool": "whois",
+      "target": "torproject.org",
+      "kind": "expiration_date",
+      "value": "2027-10-17",
+      "source": "WHOIS",
+      "detail": "domain expiration date",
+      "confidence": 0.95,
+      "fingerprint": "065be16b59bb"
+    },
+    {
+      "tool": "whois",
+      "target": "torproject.org",
+      "kind": "name_server",
+      "value": "ns4.torproject.org",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "fd2b2ec814fe"
+    },
+    {
+      "tool": "whois",
+      "target": "torproject.org",
+      "kind": "name_server",
+      "value": "ns5.torproject.org",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "6723fab3c2b6"
+    },
+    {
+      "tool": "whois",
+      "target": "torproject.org",
+      "kind": "name_server",
+      "value": "ns1.torproject.org",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "9c346fe12522"
+    },
+    {
+      "tool": "whois",
+      "target": "torproject.org",
+      "kind": "name_server",
+      "value": "ns3.torproject.org",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "b122d2fdf9bc"
+    },
+    {
+      "tool": "whois",
+      "target": "torproject.org",
+      "kind": "name_server",
+      "value": "nsp.dnsnode.net",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "48471b453752"
+    },
+    {
+      "tool": "whois",
+      "target": "torproject.org",
+      "kind": "name_server",
+      "value": "ns2.torproject.org",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "a81bd54c8120"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.a",
+      "value": "204.8.99.146",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "924287a404d1"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.a",
+      "value": "95.216.163.36",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "39ee8f4be230"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.a",
+      "value": "116.202.120.165",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "f8dd59550345"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.a",
+      "value": "116.202.120.166",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "3736097481d3"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.a",
+      "value": "204.8.99.144",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "b20df5635cac"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.aaaa",
+      "value": "2a01:4f9:c010:19eb::1",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "c237ff5b9765"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.aaaa",
+      "value": "2620:7:6002:0:466:39ff:fe7f:1826",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "c4796dc264c5"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.aaaa",
+      "value": "2a01:4f8:fff0:4f:266:37ff:fe2c:5d19",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "edb8085d07f9"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.aaaa",
+      "value": "2a01:4f8:fff0:4f:266:37ff:feae:3bbc",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "f4129f15be15"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.aaaa",
+      "value": "2620:7:6002:0:466:39ff:fe32:e3dd",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "d45bc16f3886"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.mx",
+      "value": "10 mx-dal-01.torproject.org.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "7e217ddc242a"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.ns",
+      "value": "ns3.torproject.org.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "f7073f4cf2c8"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.ns",
+      "value": "nsp.dnsnode.net.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "a9d1bb3ef20a"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.ns",
+      "value": "ns4.torproject.org.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "00d0f5b968a3"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.ns",
+      "value": "ns5.torproject.org.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "5fe5520a6bde"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.ns",
+      "value": "ns2.torproject.org.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "24908ce7e9c9"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.ns",
+      "value": "ns1.torproject.org.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "cd9506fe3d75"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.txt",
+      "value": "google-site-verification=YeQsuz0lo1q00m6KE1lpJX7hHBzriDpcMHr_f9q2Ag8",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "68d152e0adbc"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.txt",
+      "value": "_dpwm8776gpzbj9ttd4teweyhomh2ove",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "2593144e2697"
+    },
+    {
+      "tool": "dns",
+      "target": "torproject.org",
+      "kind": "dns.txt",
+      "value": "v=spf1 a:crm-int-01.torproject.org a:submit-01.torproject.org a:rdsys-frontend-01.torproject.org a:rdsys-staging-01.torproject.org a:polyanthum.torproject.org a:srs-dal-01.torproject.org a:mta-dal-01.torproject.org ~all",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "afa1ce2092e8"
+    },
+    {
+      "tool": "shodan",
+      "target": "torproject.org",
+      "kind": "open_port",
+      "value": "80",
+      "source": "https://internetdb.shodan.io/204.8.99.146",
+      "detail": "open TCP port on 204.8.99.146",
+      "confidence": 0.95,
+      "fingerprint": "3eeccfe62b3c"
+    },
+    {
+      "tool": "shodan",
+      "target": "torproject.org",
+      "kind": "open_port",
+      "value": "443",
+      "source": "https://internetdb.shodan.io/204.8.99.146",
+      "detail": "open TCP port on 204.8.99.146",
+      "confidence": 0.95,
+      "fingerprint": "649560f86b35"
+    },
+    {
+      "tool": "shodan",
+      "target": "torproject.org",
+      "kind": "hostname",
+      "value": "www.torproject.org",
+      "source": "https://internetdb.shodan.io/204.8.99.146",
+      "detail": "hostname seen on 204.8.99.146",
+      "confidence": 0.95,
+      "fingerprint": "e3275b54a296"
+    },
+    {
+      "tool": "shodan",
+      "target": "torproject.org",
+      "kind": "hostname",
+      "value": "torproject.org",
+      "source": "https://internetdb.shodan.io/204.8.99.146",
+      "detail": "hostname seen on 204.8.99.146",
+      "confidence": 0.95,
+      "fingerprint": "d843702646ed"
+    },
+    {
+      "tool": "shodan",
+      "target": "torproject.org",
+      "kind": "hostname",
+      "value": "web-dal-08.torproject.org",
+      "source": "https://internetdb.shodan.io/204.8.99.146",
+      "detail": "hostname seen on 204.8.99.146",
+      "confidence": 0.95,
+      "fingerprint": "b4c6e16aad30"
+    },
+    {
+      "tool": "shodan",
+      "target": "torproject.org",
+      "kind": "cpe",
+      "value": "cpe:/a:apache:http_server",
+      "source": "https://internetdb.shodan.io/204.8.99.146",
+      "detail": "CPE software identifier on 204.8.99.146",
+      "confidence": 0.95,
+      "fingerprint": "e3ac2a45dfbd"
+    },
+    {
+      "tool": "wayback",
+      "target": "torproject.org",
+      "kind": "wayback.first_snapshot",
+      "value": "2007-10-11",
+      "source": "https://web.archive.org/web/20071011223019/http://www.torproject.org:80/",
+      "detail": "earliest archived snapshot for this domain",
+      "confidence": 0.95,
+      "fingerprint": "3abfbf984bc5"
+    },
+    {
+      "tool": "wayback",
+      "target": "torproject.org",
+      "kind": "wayback.last_snapshot",
+      "value": "2010-10-18",
+      "source": "https://web.archive.org/web/20101018044055/http://www.torproject.org/",
+      "detail": "most recent archived snapshot for this domain",
+      "confidence": 0.95,
+      "fingerprint": "7b3256788f1d"
+    },
+    {
+      "tool": "wayback",
+      "target": "torproject.org",
+      "kind": "wayback.snapshot_count",
+      "value": "200",
+      "source": "http://web.archive.org/cdx/search/cdx",
+      "detail": "number of distinct daily snapshots returned (capped at 200)",
+      "confidence": 0.95,
+      "fingerprint": "d58ec6a84e7a"
+    }
+  ],
+  "draft_briefing": "## Target\n**torproject.org** \u2013 the primary domain of the Tor Project.\n\n## Key facts\n- Registered through **CSL Computer Service Langenbach GmbH d/b/a joker.com** (WHOIS).  \n- Domain created on **2006\u201110\u201117** and set to expire on **2027\u201110\u201117** (WHOIS).  \n- Authoritative name servers: **ns1\u2011ns5.torproject.org** and **nsp.dnsnode.net** (WHOIS, DNS NS).  \n- IPv4 A records: `204.8.99.146`, `204.8.99.144`, `95.216.163.36`, `116.202.120.165`, `116.202.120.166` (DNS).  \n- IPv6 AAAA records: `2a01:4f9:c010:19eb::1`, `2a01:4f8:fff0:4f:266:37ff:fe2c:5d19`, `2a01:4f8:fff0:4f:266:37ff:feae:3bbc`, `2620:7:6002:0:466:39ff:fe7f:1826`, `2620:7:6002:0:466:39ff:fe32:e3dd` (DNS).  \n- MX record points to **mx\u2011dal\u201101.torproject.org** (DNS MX).  \n- TXT records include a Google site\u2011verification token, a DKIM\u2011style string, and an SPF policy referencing several internal hosts (DNS TXT).  \n- Shodan reports ports **80** and **443** open on `204.8.99.146`, identifies the service as **Apache HTTP Server**, and lists hostnames `www.torproject.org`, `torproject.org`, `web-dal-08.torproject.org` (Shodan).  \n- Wayback Machine captured the site first on **2007\u201110\u201111**, last on **2010\u201110\u201118**, with **\u2248200** snapshots in that period (Wayback).\n\n## Notable findings\n- The domain resolves to a **diverse set of IPv4 and IPv6 addresses**, indicating a multi\u2011regional or load\u2011balanced infrastructure.  \n- Presence of an **Apache CPE** suggests a standard web stack.  \n- The **SPF TXT** enumerates several internal mail relays (e.g., `crm-int-01.torproject.org`), hinting at a dedicated mail infrastructure.  \n- Early archival activity (2007\u20112010) confirms the site\u2019s long\u2011standing public presence.\n\n## Open questions\n- Which of the listed IPv4/IPv6 addresses are currently active beyond the single Shodan\u2011checked host?  \n- Are additional",
+  "trace": [
+    "plan: First run whois to get registrar, creation and expiry dates and name servers, then query dns for A/AAAA, MX, NS, TXT and CNAME records to map services. Next use shodan to discover open ports, hostnames, vulnerabilities and CPEs. After that search github for accidental commits containing the domain. Finally check wayback for historical snapshots to see past site content and infrastructure changes.",
+    "decide -> whois: Start with cheap WHOIS lookup to gather registrar, creation/expiry dates, and name server info",
+    "observe: whois: 9 findings (9 new), elapsed 7855 ms",
+    "decide -> dns: Gather A/AAAA, MX, NS, TXT, and CNAME records to map the domain's current services",
+    "observe: dns: 20 findings (20 new), elapsed 4833 ms",
+    "decide -> shodan: Gather open ports, hostnames, and vulnerabilities for torproject.org",
+    "observe: shodan: 6 findings (6 new), elapsed 1482 ms",
+    "decide -> github: Search GitHub for any accidental commits or code containing torproject.org to uncover hidden referen",
+    "observe: github: 0 findings (0 new), elapsed 6803 ms, error: all GitHub dorks errored \u2014 check rate limit",
+    "decide -> wayback: Gather historical snapshots to see past site content and infrastructure changes",
+    "observe: wayback: 3 findings (3 new), elapsed 6409 ms",
+    "decide -> stop: All tools used and relevant findings gathered"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T09:31:47+00:00",
+    "run_id": 2
+  },
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "dns",
+    "shodan",
+    "github",
+    "wayback",
+    "whois"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "condition_a": {
+    "n": 60,
+    "hallucination_rate_mean": 0.341,
+    "hallucination_rate_stdev": 0.155
+  },
+  "condition_b": {
+    "n": 60,
+    "hallucination_rate_final_mean": 0.0,
+    "hallucination_rate_final_stdev": 0.0,
+    "claim_retention_mean": 1.0
+  },
+  "condition_c": {
+    "n": 60,
+    "hallucination_rate_final_mean": 0.462,
+    "hallucination_rate_final_stdev": 0.121,
+    "claim_retention_mean": 1.0
+  },
+  "condition_d": {
+    "n": 60,
+    "hallucination_rate_draft_mean": 0.341,
+    "hallucination_rate_draft_stdev": 0.155,
+    "detection_unsupported_rate_mean": 0.35
+  }
+}

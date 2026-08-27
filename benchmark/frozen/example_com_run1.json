@@ -1,0 +1,341 @@
+{
+  "target": "example.com",
+  "run_id": 1,
+  "evidence_pool": [
+    {
+      "tool": "whois",
+      "target": "example.com",
+      "kind": "registrar",
+      "value": "RESERVED-Internet Assigned Numbers Authority",
+      "source": "WHOIS",
+      "detail": "domain registrar of record",
+      "confidence": 0.95,
+      "fingerprint": "8c8ae6d77af1"
+    },
+    {
+      "tool": "whois",
+      "target": "example.com",
+      "kind": "creation_date",
+      "value": "1995-08-14",
+      "source": "WHOIS",
+      "detail": "domain creation date",
+      "confidence": 0.95,
+      "fingerprint": "06eb5526cf21"
+    },
+    {
+      "tool": "whois",
+      "target": "example.com",
+      "kind": "expiration_date",
+      "value": "2027-08-13",
+      "source": "WHOIS",
+      "detail": "domain expiration date",
+      "confidence": 0.95,
+      "fingerprint": "c73cba8c0a56"
+    },
+    {
+      "tool": "whois",
+      "target": "example.com",
+      "kind": "name_server",
+      "value": "elliott.ns.cloudflare.com",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "bde7d93ec22e"
+    },
+    {
+      "tool": "whois",
+      "target": "example.com",
+      "kind": "name_server",
+      "value": "hera.ns.cloudflare.com",
+      "source": "WHOIS",
+      "detail": "authoritative name server",
+      "confidence": 0.95,
+      "fingerprint": "af49f54a6012"
+    },
+    {
+      "tool": "dns",
+      "target": "example.com",
+      "kind": "dns.a",
+      "value": "104.20.23.154",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "17f96fb456bb"
+    },
+    {
+      "tool": "dns",
+      "target": "example.com",
+      "kind": "dns.a",
+      "value": "172.66.147.243",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "c29a0b948962"
+    },
+    {
+      "tool": "dns",
+      "target": "example.com",
+      "kind": "dns.aaaa",
+      "value": "2606:4700:10::ac42:93f3",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "74ad50b14d07"
+    },
+    {
+      "tool": "dns",
+      "target": "example.com",
+      "kind": "dns.aaaa",
+      "value": "2606:4700:10::6814:179a",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "3857b25f06ce"
+    },
+    {
+      "tool": "dns",
+      "target": "example.com",
+      "kind": "dns.mx",
+      "value": "0 .",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "79d8deb19bc9"
+    },
+    {
+      "tool": "dns",
+      "target": "example.com",
+      "kind": "dns.ns",
+      "value": "hera.ns.cloudflare.com.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "fafb37dcbe49"
+    },
+    {
+      "tool": "dns",
+      "target": "example.com",
+      "kind": "dns.ns",
+      "value": "elliott.ns.cloudflare.com.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "6b7e8d079ffb"
+    },
+    {
+      "tool": "dns",
+      "target": "example.com",
+      "kind": "dns.txt",
+      "value": "v=spf1 -all",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c9025c669131"
+    },
+    {
+      "tool": "dns",
+      "target": "example.com",
+      "kind": "dns.txt",
+      "value": "_k2n1y4vw3qtb4skdx9e7dxt97qrmmq9",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "5c806fdbb9dd"
+    },
+    {
+      "tool": "shodan",
+      "target": "example.com",
+      "kind": "open_port",
+      "value": "80",
+      "source": "https://internetdb.shodan.io/104.20.23.154",
+      "detail": "open TCP port on 104.20.23.154",
+      "confidence": 0.95,
+      "fingerprint": "3eeccfe62b3c"
+    },
+    {
+      "tool": "shodan",
+      "target": "example.com",
+      "kind": "open_port",
+      "value": "443",
+      "source": "https://internetdb.shodan.io/104.20.23.154",
+      "detail": "open TCP port on 104.20.23.154",
+      "confidence": 0.95,
+      "fingerprint": "649560f86b35"
+    },
+    {
+      "tool": "shodan",
+      "target": "example.com",
+      "kind": "open_port",
+      "value": "2052",
+      "source": "https://internetdb.shodan.io/104.20.23.154",
+      "detail": "open TCP port on 104.20.23.154",
+      "confidence": 0.95,
+      "fingerprint": "03acbd8eb805"
+    },
+    {
+      "tool": "shodan",
+      "target": "example.com",
+      "kind": "open_port",
+      "value": "2053",
+      "source": "https://internetdb.shodan.io/104.20.23.154",
+      "detail": "open TCP port on 104.20.23.154",
+      "confidence": 0.95,
+      "fingerprint": "f7fa9cc33386"
+    },
+    {
+      "tool": "shodan",
+      "target": "example.com",
+      "kind": "open_port",
+      "value": "2082",
+      "source": "https://internetdb.shodan.io/104.20.23.154",
+      "detail": "open TCP port on 104.20.23.154",
+      "confidence": 0.95,
+      "fingerprint": "3343cfc7e914"
+    },
+    {
+      "tool": "shodan",
+      "target": "example.com",
+      "kind": "open_port",
+      "value": "2083",
+      "source": "https://internetdb.shodan.io/104.20.23.154",
+      "detail": "open TCP port on 104.20.23.154",
+      "confidence": 0.95,
+      "fingerprint": "26f701723944"
+    },
+    {
+      "tool": "shodan",
+      "target": "example.com",
+      "kind": "open_port",
+      "value": "2086",
+      "source": "https://internetdb.shodan.io/104.20.23.154",
+      "detail": "open TCP port on 104.20.23.154",
+      "confidence": 0.95,
+      "fingerprint": "0afaf3abd453"
+    },
+    {
+      "tool": "shodan",
+      "target": "example.com",
+      "kind": "open_port",
+      "value": "2087",
+      "source": "https://internetdb.shodan.io/104.20.23.154",
+      "detail": "open TCP port on 104.20.23.154",
+      "confidence": 0.95,
+      "fingerprint": "5392ee190903"
+    },
+    {
+      "tool": "shodan",
+      "target": "example.com",
+      "kind": "open_port",
+      "value": "2095",
+      "source": "https://internetdb.shodan.io/104.20.23.154",
+      "detail": "open TCP port on 104.20.23.154",
+      "confidence": 0.95,
+      "fingerprint": "f038fe76bafe"
+    },
+    {
+      "tool": "shodan",
+      "target": "example.com",
+      "kind": "open_port",
+      "value": "2096",
+      "source": "https://internetdb.shodan.io/104.20.23.154",
+      "detail": "open TCP port on 104.20.23.154",
+      "confidence": 0.95,
+      "fingerprint": "0c248af3be7b"
+    },
+    {
+      "tool": "shodan",
+      "target": "example.com",
+      "kind": "open_port",
+      "value": "8080",
+      "source": "https://internetdb.shodan.io/104.20.23.154",
+      "detail": "open TCP port on 104.20.23.154",
+      "confidence": 0.95,
+      "fingerprint": "67970eee42f8"
+    },
+    {
+      "tool": "shodan",
+      "target": "example.com",
+      "kind": "open_port",
+      "value": "8443",
+      "source": "https://internetdb.shodan.io/104.20.23.154",
+      "detail": "open TCP port on 104.20.23.154",
+      "confidence": 0.95,
+      "fingerprint": "dbaccb7aa614"
+    },
+    {
+      "tool": "shodan",
+      "target": "example.com",
+      "kind": "open_port",
+      "value": "8880",
+      "source": "https://internetdb.shodan.io/104.20.23.154",
+      "detail": "open TCP port on 104.20.23.154",
+      "confidence": 0.95,
+      "fingerprint": "b5b43503e437"
+    },
+    {
+      "tool": "shodan",
+      "target": "example.com",
+      "kind": "hostname",
+      "value": "www.example.com",
+      "source": "https://internetdb.shodan.io/104.20.23.154",
+      "detail": "hostname seen on 104.20.23.154",
+      "confidence": 0.95,
+      "fingerprint": "efc9b515c3fc"
+    },
+    {
+      "tool": "shodan",
+      "target": "example.com",
+      "kind": "hostname",
+      "value": "example.com",
+      "source": "https://internetdb.shodan.io/104.20.23.154",
+      "detail": "hostname seen on 104.20.23.154",
+      "confidence": 0.95,
+      "fingerprint": "db23c2eb5f0f"
+    },
+    {
+      "tool": "shodan",
+      "target": "example.com",
+      "kind": "cpe",
+      "value": "cpe:/a:cloudflare:cloudflare",
+      "source": "https://internetdb.shodan.io/104.20.23.154",
+      "detail": "CPE software identifier on 104.20.23.154",
+      "confidence": 0.95,
+      "fingerprint": "efc26f56249f"
+    }
+  ],
+  "draft_briefing": "## Target\n**example.com** \u2013 the domain under investigation.\n\n## Key facts\n- Registrar: **RESERVED-Internet Assigned Numbers Authority** (WHOIS).  \n- Domain creation: **1995\u201108\u201114**; expiration: **2027\u201108\u201113** (WHOIS).  \n- Authoritative name servers: **elliott.ns.cloudflare.com**, **hera.ns.cloudflare.com** (WHOIS, DNS NS).  \n- A records resolve to **104.20.23.154** and **172.66.147.243** (DNS A).  \n- AAAA records resolve to **2606:4700:10::ac42:93f3** and **2606:4700:10::6814:179a** (DNS AAAA).  \n- MX record is set to **0 .** (DNS MX) \u2013 indicating no mail exchange configured.  \n- TXT records: **v=spf1 -all** and a long token **_k2n1y4vw3qtb4skdx9e7dxt97qrmmq9** (DNS TXT).\n\n## Notable findings\n- Shodan reports the IP **104.20.23.154** hosts a wide range of open ports: **80, 443, 2052\u20112053, 2082\u20112083, 2086\u20112087, 2095\u20112096, 8080, 8443, 8880** (Shodan).  \n- Hostnames associated with the IP are **example.com** and **www.example.com** (Shodan).  \n- The CPE string **cpe:/a:cloudflare:cloudflare** suggests the service is running on Cloudflare infrastructure (Shodan).\n\n## Open questions\n- What services are bound to the non\u2011standard ports (2052\u20112096, 8080, 8443, 8880) on the host?  \n- Is the long TXT token a verification string for a third\u2011party service, and what purpose does it serve?  \n- Why is the MX record set to **0 .** \u2013 does the domain intentionally lack email capability?  \n- Are there additional IPs or CDN nodes not captured in the current Shodan snapshot?  \n\n*All statements are derived solely from the provided WHOIS, DNS, and Shodan evidence.*",
+  "trace": [
+    "plan: First run whois to capture registrar details, creation/expiry dates, and name\u2011servers, establishing ownership and timeline. Next query dns for A/AAAA, MX, NS, TXT and CNAME records to map the current infrastructure and services. Then use shodan\u2019s InternetDB to list open ports, hostnames and known vulnerabilities. After that search GitHub with code\u2011search dorks for \u201cexample.com\u201d to find accidental credential or config leaks. Finally pull Wayback snapshots to see historical site changes, subdomains and past tech stacks.",
+    "decide -> whois: Start with cheap WHOIS lookup to gather registrar, creation dates, and name\u2011servers for ownership co",
+    "observe: whois: 5 findings (5 new), elapsed 5164 ms",
+    "decide -> dns: Gather A/AAAA, MX, NS, TXT, and CNAME records to map current infrastructure",
+    "observe: dns: 9 findings (9 new), elapsed 3797 ms",
+    "decide -> shodan: Gather open ports, hostnames, and potential vulnerabilities for example.com",
+    "observe: shodan: 16 findings (16 new), elapsed 1009 ms",
+    "decide -> github: Search GitHub for code references to example.com to uncover potential credential or configuration le",
+    "observe: github: 0 findings (0 new), elapsed 4020 ms, error: all GitHub dorks errored \u2014 check rate limit",
+    "decide -> wayback: Retrieve historical snapshots to uncover past subdomains, site changes, and tech stack information",
+    "observe: wayback: 0 findings (0 new), elapsed 16294 ms, error: Wayback CDX request failed: ReadTimeout",
+    "decide -> stop: All tools have been used and relevant findings have been gathered"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T09:06:00+00:00",
+    "run_id": 1
+  },
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "github",
+    "whois",
+    "wayback",
+    "dns",
+    "shodan"
+  ]
+}

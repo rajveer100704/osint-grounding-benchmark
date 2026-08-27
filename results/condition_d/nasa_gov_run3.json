@@ -1,0 +1,36 @@
+{
+  "condition": "D",
+  "target": "nasa.gov",
+  "run_id": 3,
+  "hallucination_rate_draft": 0.267,
+  "hallucination_rate_final": 0.267,
+  "claim_count": 15,
+  "validation_counts": {
+    "unsupported": 4,
+    "supported": 10,
+    "partially_supported": 1
+  },
+  "detection_unsupported_rate": 0.26666666666666666,
+  "detection_contradicted_rate": 0.0,
+  "elapsed_s": 0.03,
+  "evidence_count": 44,
+  "tools_called": [
+    "shodan",
+    "github",
+    "dns",
+    "wayback",
+    "whois"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T09:46:35+00:00",
+    "run_id": 3
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "condition": "C",
+  "n": 60,
+  "hallucination_rate_final_mean": 0.462,
+  "hallucination_rate_final_stdev": 0.1208,
+  "hallucination_rate_final_ci95": [
+    0.4314,
+    0.4925
+  ]
+}

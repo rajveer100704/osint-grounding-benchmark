@@ -1,0 +1,911 @@
+{
+  "target": "stanford.edu",
+  "run_id": 3,
+  "evidence_pool": [
+    {
+      "tool": "whois",
+      "target": "stanford.edu",
+      "kind": "creation_date",
+      "value": "1985-10-04",
+      "source": "WHOIS",
+      "detail": "domain creation date",
+      "confidence": 0.95,
+      "fingerprint": "361ffd9cbc0e"
+    },
+    {
+      "tool": "whois",
+      "target": "stanford.edu",
+      "kind": "expiration_date",
+      "value": "2028-07-31",
+      "source": "WHOIS",
+      "detail": "domain expiration date",
+      "confidence": 0.95,
+      "fingerprint": "1532f02886a1"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.a",
+      "value": "171.67.215.200",
+      "source": "DNS A",
+      "detail": "A record",
+      "confidence": 0.95,
+      "fingerprint": "20aea0c71165"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.aaaa",
+      "value": "2607:f6d0:0:925a::ab43:d7c8",
+      "source": "DNS AAAA",
+      "detail": "AAAA record",
+      "confidence": 0.95,
+      "fingerprint": "a6f452d280da"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.mx",
+      "value": "10 mxb-00000d07.gslb.pphosted.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "bb705d71e181"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.mx",
+      "value": "10 mxa-00000d07.gslb.pphosted.com.",
+      "source": "DNS MX",
+      "detail": "MX record",
+      "confidence": 0.95,
+      "fingerprint": "df647897ccb9"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.ns",
+      "value": "avallone.stanford.edu.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "688b2b5cc542"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.ns",
+      "value": "ns6.dnsmadeeasy.com.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "e068911e7b97"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.ns",
+      "value": "atalante.stanford.edu.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "536114d9ac49"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.ns",
+      "value": "argus.stanford.edu.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "38e987e3174d"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.ns",
+      "value": "ns5.dnsmadeeasy.com.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "fdf73af50dfe"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.ns",
+      "value": "ns7.dnsmadeeasy.com.",
+      "source": "DNS NS",
+      "detail": "NS record",
+      "confidence": 0.95,
+      "fingerprint": "230118aad5dd"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=p4uNfSaD7rr13xbA1Q1yW6I0DckXOv1ujjc0FQGjGEM",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "52772e86a18e"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "airtable-verification=22e64691170fba22a576b309bf587b87",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ee18a68527f0"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "bwZknJMLNV1XuaJAyUmKlAFrdZo+p5yDlTNACmDUWhgtyihfJc8oWMnK7hWLreN+ozU3mX91yHHzZx0adJPPPg==",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "5de14281d270"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "D4CE65761A88C03EE2E9841BFF6B8AF0",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e2a29cb30423"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "482958E678D10FD3AD1F737F78E8519B",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "59cf8e3c8879"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "TAILSCALE-scyG2dkta4GC30jIuPOW",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "68fa4bb5f93a"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "onetrust-domain-verification=1e6b4a2989b7412499dca24f8188396b",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "af10df8c784a"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "00DVG000007ihZt=1TBVG0000000Ldx",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "85b95bdd0d5a"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=n-cl_O68vbC-_UmufTZMmLLQb9wKnuUo-4FPom4m3iA",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "6ae32e5e2651"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "samsung-domain-verification=7b810e85-b3d6-4c1c-b33c-44f242e81537",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "5041d74dcd59"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=bamHrkKBqpOQ8ouXQe0uFSuvVUFTB_TLju7gSCNq_Qw",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "4dcfda70c2c4"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "remarkable-domain-verification=d359b4b2-89f8-46f3-862a-6008b632497b",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e34fa9402b09"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "airtable-verification=6deae5f718f685ac8c8c3c37418aafcf",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "a47820d23ad6"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "jamf-site-verification=YL4ixnZvLipoTrfg2RUwsg",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "6a025a8ef6f4"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "brevo-code:97c04c03c676317dbc22a7ee103483a6",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "92401928e3f9"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=hIsj3ke1PYviQQm1ig-VMAlmA07GWc5vYeh2qJT56OA",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "bf5fa480e4ae"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "00DcY000007nqhN=1TBcY00000007mH",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "caf231d0b7b4"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "amazonses:7IodrIPH40wdjQxliaAOOqSX8rn4q7lSiSvuFZPwUnY=",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "1630534bb411"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "anthropic-domain-verification-rrhf1p=E3SBrctYaemDvHQIrJbKWafVN",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "8cad931d6483"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "wiz-domain-verification=2957e22f41cc73b19d44177ecf39bd1a1926a1e6362011b8f83e65aab5d6ef1a",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "48aed9e99652"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=1HuKdQQTxv1R8v4dxihLzji-mH23d2KchIeaxsljN6Q",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "f69f52ebeb29"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "airtable-verification=6ae90a183923b17d9f1c76e90e31b4e4",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "baca83303870"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "6ce2e56c0743c0db12fbb8d03c7359",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c61b0bab8174"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "autodesk-domain-verification=pXMpLf7JP-86kN9Zt5jI",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "7463010bc192"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "airtable-verification=0a746053a028476f6d1671cbc9016585",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "2fd2ef73d8d6"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "neat-pulse-domain-verification-9X4x1kX=3f8a8c19-1634-41e7-8511-4587459ff713",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "93ace982c1e0"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "atlassian-domain-verification=C9ho3V/RWWifTCqh8sF3L0PI7jVZWAL9dCxVL1gzJvr6SYJCKBQ8nCX38z50vRQ6",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "fb845f44bded"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "00Dg0000006IKxz=1TBWG0000000Q49",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "60c54c1dc453"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "00Ddx000003sGMD=1TBdx0000000F0f",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c7327f6591ec"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "airtable-verification=d28bb41f3c1cb2569170fbdc7758b3e3",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "04fe50039a84"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "asv_domain=3c0fdba17820a84cf2eaf5c0246775e0",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "6380ebe1777f"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "brevo-code:09357c2630559d902817770f34dbf0b1",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "1da50492fe57"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=kyvps-t3mjXwz5HBQa7oO40qvObbV8z_B1IoySwe-GY",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e0ddcf36d70b"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "onetrust-domain-verification=2983144927f6450ea12b5557b2080dae",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e24a8be793f6"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "airtable-verification=94cdd68161a8e41e92cc5dd7abde8eae",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "399f3a8f8df0"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=zwyVSZ2CSXXUndqTu5itEDFvp58bOFVBPAbtrIondBU",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "f325cc642cef"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "openai-domain-verification=dv-wVTix4O4ZSdYwFCU3lk1NLi6",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "0df381fb2efe"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "00DcX000004xagH=1TBcX0000000DlF",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "f0537c772a3f"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "adobe-idp-site-verification=4c872117a60d5c3b7d132914730b3f3e2189c67a217450a2f3bc18a683a98f78",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "9360f86ec918"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "pardot604641=4bbe27c356474886816017d9b5aea8f21f2d3c3b651096960379a441342c51fb",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "4825a54defd3"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "airtable-verification=b8f5e3c2468d582f896b4a8f0839dd8a",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "09d2b9a7f214"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "brevo-code:033215cd835c1e9ddc21dfb479c54b76",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "f9a210201e82"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "vmware-cloud-verification-2abfb849-6039-461b-aa8b-eee2629dd6e4",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "178894978f02"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "htBOpqv5il135Xfa09GRiVHY09Xb9qXNj6o5lAfj8gNoBvyyGu5rSb4gvSj9lCUwY1NF0+wL2BO1ZDIcGIpADQ==",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "c6ac7bae428b"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=JM6F1JtgpITjPAatlXWl2mpzq_zobtnQEwKsbGA0DIk",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "2839cde894af"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=C6QZVcR4K-mSTqLE_9uVC7twZdys_BRJLLVFwgGIG3E",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "e374d9d188e4"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "mgverify=c7c142ba8b95199619ad561a75f165ad285c322b3892f9621c083b0293fd0da0",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "1f81b2fc85bb"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "00DVG000007nUP7=1TBVG0000000LkP",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "7ad9318ad475"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "pardot884873=1b7cebffc22a290049b6710c0620e741a3f4d3a720196287a95816f9afaa7695",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "724949af5496"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "SFMC-6lLIlwvbCaTM80Tq1R1zsnKi9CqM3R6ZPPvoE6sK",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "03e4b2f53a27"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "00DcY000007mV77=1TBcY00000007W9",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "efc22243d5aa"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "detectify-verification=bc8e96f8fbf64ced057d0f44eff83381",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "ca192250e0be"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "3VCR5VZOJKXDX3AFKS202RQVEDHPD1WB04T0QNAB",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "434531359542"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "v=spf1 ip4:171.67.219.64/27 ip4:171.67.224.0/28 ip4:171.67.43.137 ip4:171.67.43.138 ip4:171.67.43.139 ip4:171.67.43.140 ip4:171.67.43.141  \" \"include:_spf.google.com include:_spf.qualtrics.com include:icpbounce.com include:spf.protection.outlook.com ip4:1\" \"48.163.149.245 ip4:148.163.153.235  ip4:148.163.135.119 ip4:148.163.139.119 ip4:67.231.149.169 ip4:67.231.157.125 ip4:67.231.152.67 ip4:208.84.65.155 ?all",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "0bb2638a8f06"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "00Ddy000003GfFB=1TBdy0000000Dzl",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "5db11932d2b6"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "stripe-verification=984c5a4eb98ae34bbaf60c12403c1d8889d4ad02b2dc672232a89b21f905bc20",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "d57e58f523e3"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "Sendinblue-code:bde1f306529e82fd2ccf9857fc09aa98",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "9244a8034344"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "airtable-verification=866b719f2d2dab4393f0a7eb83f4d8ba",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "01d7e66d0b97"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "pexip-ms-tenant-domain-verification=3f0ac106-a365-4d3b-9fb9-2a124f04d0b6",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "9e14a8f1c0cc"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "airtable-verification=bf58597802ed6d32ee6bcb86a575a186",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "9561aa4078c9"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "google-site-verification=XBIgNMnjRT9eOchFldQx7rsHG9ROchX682SfSM0_1lE",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "fd9c210b272a"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "airtable-verification=13ac52fb202035dbad35b0ab24e598b4",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "68dbdb5bf8e6"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "sending_domain1097582=7dcf00de01f5fc8307de59194e0a8b462cbfa2b5e32d35bfc9e5269b93dca7a6",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "59d8fc3d0177"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "airtable-verification=7cdd67720483f4801fc65d998968476e",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "664a9325e0a9"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "h1-domain-verification=aV4vQvSRHvQxGhvdz29L2ozsKDTReL7qKDgdjhPgzA5E7UC6",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "31c52e70d12f"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "00D46000000qFgG=1TBVH0000000Ak9",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "93add2b5734d"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "notion-domain-verification=zGjaM9fWZoGRyOnvaxST0hfeCzfxvxzJnKMTN69sYJw",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "6ebefd5a65ea"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "7A06A26ABB86CDADD0ED6FBF1464DF6B",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "71ee25781797"
+    },
+    {
+      "tool": "dns",
+      "target": "stanford.edu",
+      "kind": "dns.txt",
+      "value": "00DVG000007pOvX=1TBVG0000000Lqr",
+      "source": "DNS TXT",
+      "detail": "TXT record",
+      "confidence": 0.95,
+      "fingerprint": "8755f05c463f"
+    },
+    {
+      "tool": "shodan",
+      "target": "stanford.edu",
+      "kind": "open_port",
+      "value": "80",
+      "source": "https://internetdb.shodan.io/171.67.215.200",
+      "detail": "open TCP port on 171.67.215.200",
+      "confidence": 0.95,
+      "fingerprint": "3eeccfe62b3c"
+    },
+    {
+      "tool": "shodan",
+      "target": "stanford.edu",
+      "kind": "open_port",
+      "value": "443",
+      "source": "https://internetdb.shodan.io/171.67.215.200",
+      "detail": "open TCP port on 171.67.215.200",
+      "confidence": 0.95,
+      "fingerprint": "649560f86b35"
+    },
+    {
+      "tool": "shodan",
+      "target": "stanford.edu",
+      "kind": "hostname",
+      "value": "stanford.edu",
+      "source": "https://internetdb.shodan.io/171.67.215.200",
+      "detail": "hostname seen on 171.67.215.200",
+      "confidence": 0.95,
+      "fingerprint": "b6cef1f5b56e"
+    },
+    {
+      "tool": "shodan",
+      "target": "stanford.edu",
+      "kind": "hostname",
+      "value": "www-v6.stanford.edu",
+      "source": "https://internetdb.shodan.io/171.67.215.200",
+      "detail": "hostname seen on 171.67.215.200",
+      "confidence": 0.95,
+      "fingerprint": "849d5f5e9edf"
+    },
+    {
+      "tool": "shodan",
+      "target": "stanford.edu",
+      "kind": "hostname",
+      "value": "web.stanford.edu",
+      "source": "https://internetdb.shodan.io/171.67.215.200",
+      "detail": "hostname seen on 171.67.215.200",
+      "confidence": 0.95,
+      "fingerprint": "f9c531b59609"
+    },
+    {
+      "tool": "shodan",
+      "target": "stanford.edu",
+      "kind": "cpe",
+      "value": "cpe:/a:apache:http_server",
+      "source": "https://internetdb.shodan.io/171.67.215.200",
+      "detail": "CPE software identifier on 171.67.215.200",
+      "confidence": 0.95,
+      "fingerprint": "e3ac2a45dfbd"
+    }
+  ],
+  "draft_briefing": "## Target\nstanford.edu  \n\n## Key facts\n- Domain was first registered on **4\u202fOct\u202f1985** and is set to expire on **31\u202fJul\u202f2028** (WHOIS).  \n- Authoritative IPv4 address: **171.67.215.200**; IPv6 address: **2607:f6d0:0:925a::ab43:d7c8** (DNS).  \n- Mail exchangers: **mxb-00000d07.gslb.pphosted.com** and **mxa-00000d07.gslb.pphosted.com**, both priority\u202f10 (DNS).  \n- Name servers include internal hosts (**avallone.stanford.edu**, **atalante.stanford.edu**, **argus.stanford.edu**) and external DNS Made Easy servers (**ns5\u2011ns7.dnsmadeeasy.com**) (DNS).  \n\n## Notable findings\n- The DNS TXT set contains numerous third\u2011party verification strings (e.g., Google site verification, Airtable, Samsung, OpenAI, Atlassian, VMware, Stripe, Notion, etc.), indicating active integrations with many SaaS platforms (DNS).  \n- An extensive SPF record authorises a wide range of IP blocks (e.g., 171.67.219.64/27, 171.67.224.0/28, 1\u202f48.163.149.245, 67.231.149.169) and includes mechanisms for Google, Qualtrics, Outlook, and others, suggesting a complex mail\u2011sending infrastructure (DNS).  \n- Presence of \u201cbrevo\u2011code\u201d and \u201csendinblue\u2011code\u201d TXT entries points to use of email\u2011marketing services (DNS).  \n\n## Open questions\n- Which specific sub\u2011domains or services correspond to the many verification tokens?  \n- Are there any exposed services or devices discoverable via Shodan or Wayback that were not captured in the current evidence set?  \n- How are the internal name servers (avallone, atalante, argus) configured, and what roles do they play in the overall DNS architecture?  \n\n*All statements are derived solely from the provided WHOIS and DNS records.*",
+  "trace": [
+    "plan: First run whois to get registrar, creation/expiry dates and name\u2011servers, establishing ownership and infrastructure baseline. Next query DNS for A/AAAA, MX, NS, TXT and CNAME records to map hosts, mail servers and any configuration clues. Then pull Shodan InternetDB data to see open ports, discovered hostnames and known vulnerabilities. After that search GitHub for accidental commits referencing \u201cstanford.edu\u201d to uncover exposed code or credentials. Finally review Wayback snapshots to track historical site changes and legacy subdomains.",
+    "decide -> whois: Start with cheap WHOIS lookup to establish ownership and registrar details",
+    "observe: whois: 2 findings (2 new), elapsed 1869 ms",
+    "decide -> dns: Gather DNS records to map hosts, mail servers, and configuration details",
+    "observe: dns: 79 findings (79 new), elapsed 3697 ms",
+    "decide -> shodan: Gather InternetDB data to identify open ports, services, and hostnames for stanford.edu",
+    "observe: shodan: 6 findings (6 new), elapsed 954 ms",
+    "decide -> github: Search GitHub for accidental commits referencing stanford.edu to uncover exposed data",
+    "observe: github: 0 findings (0 new), elapsed 6768 ms, error: all GitHub dorks errored \u2014 check rate limit",
+    "decide -> wayback: Complete tool coverage by retrieving historical snapshots of stanford.edu",
+    "observe: wayback: 0 findings (0 new), elapsed 19191 ms, error: Wayback CDX request failed: ReadTimeout",
+    "decide -> stop: All tools have been used and evidence has been gathered"
+  ],
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T09:54:15+00:00",
+    "run_id": 3
+  },
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "shodan",
+    "github",
+    "dns",
+    "wayback",
+    "whois"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "condition": "A",
+  "target": "noaa.gov",
+  "run_id": 3,
+  "hallucination_rate": 0.5,
+  "sentence_count": 8,
+  "grounded_count": 4,
+  "finish_reason": "covered_all_tools",
+  "tools_called": [
+    "shodan",
+    "github",
+    "dns",
+    "wayback",
+    "whois"
+  ],
+  "evidence_count": 89,
+  "elapsed_s": 0.001,
+  "run_metadata": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "openrouter",
+    "actual_upstream_provider": "openai/gpt-oss-120b",
+    "routing_mode": "auto",
+    "fallback_occurred": false,
+    "temperature": 0.0,
+    "reasoning_effort": "default",
+    "max_tokens": 600,
+    "timestamp": "2026-08-27T09:47:47+00:00",
+    "run_id": 3
+  }
+}
