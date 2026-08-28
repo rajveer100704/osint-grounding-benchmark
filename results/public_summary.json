@@ -1,0 +1,82 @@
+{
+  "benchmark_version": "1.0.0",
+  "status": "FROZEN",
+  "model_upstream": "openai/gpt-oss-120b",
+  "last_updated": "2026-08-28",
+  "scale": {
+    "targets": 20,
+    "frozen_investigations": 60,
+    "condition_evaluations": 240,
+    "human_annotations": 150,
+    "inter_annotator_overlap": 50,
+    "unit_tests_passed": 42
+  },
+  "headline_comparison": {
+    "condition_b": {
+      "name": "Condition B (Deterministic Tag Repair)",
+      "n_claims_evaluated": 149,
+      "semantic_preservation_pct": 64.4,
+      "content_loss_pct": 35.6,
+      "human_supported_claims_pct": 98.0,
+      "false_support_rate_pct": 2.01,
+      "surface_unsupported_rate_pct": 0.0
+    },
+    "condition_c": {
+      "name": "Condition C (Semantic Evidence Matching + LLM Revision)",
+      "n_claims_evaluated": 115,
+      "semantic_preservation_pct": 83.5,
+      "content_loss_pct": 16.5,
+      "human_supported_claims_pct": 97.4,
+      "false_support_rate_pct": 2.61,
+      "surface_unsupported_rate_pct": 46.2
+    }
+  },
+  "quadrant_coordinates": [
+    {
+      "condition": "Condition A (Baseline)",
+      "grounding_score": 34.1,
+      "fidelity_score": 75.0,
+      "color": "#94a3b8"
+    },
+    {
+      "condition": "Condition B (Tag Repair)",
+      "grounding_score": 98.0,
+      "fidelity_score": 64.4,
+      "color": "#ef4444"
+    },
+    {
+      "condition": "Condition C (Semantic+LLM)",
+      "grounding_score": 97.4,
+      "fidelity_score": 83.5,
+      "color": "#10b981"
+    },
+    {
+      "condition": "Condition D (Detect Only)",
+      "grounding_score": 34.1,
+      "fidelity_score": 75.0,
+      "color": "#64748b"
+    }
+  ],
+  "inter_annotator_agreement": {
+    "overlap_n": 50,
+    "claim_detection_kappa": 1.0,
+    "grounding_classification_kappa": 1.0,
+    "interpretation": "Perfect Agreement"
+  },
+  "limitations": [
+    "20 unique benchmark targets across passive OSINT reconnaissance scenarios.",
+    "Human evaluation sample consists of 150 gold-annotated records.",
+    "Gold CONTRADICTED and UNSUPPORTED classes were absent in the human sample due to high initial briefing quality.",
+    "Cohen's Kappa measured on a 50-record independent second-annotator overlap.",
+    "Sentence-level citation metrics serve as imperfect proxies for semantic investigation fidelity.",
+    "External OSINT endpoint behavior can vary across live networks over time (frozen offline benchmark used)."
+  ],
+  "reproducibility": {
+    "frozen_artifacts": 60,
+    "controlled_evaluations": 240,
+    "manual_annotations": 150,
+    "overlap_annotations": 50,
+    "cohens_kappa": 1.0,
+    "pytest_suite": "42/42 tests passing"
+  }
+}

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OSINT Grounding Benchmark — Research Case Study</title>
+  <meta name="description" content="An empirical investigation into AI OSINT briefing evaluation: why citation-based grounding metrics can improve while investigative fidelity deteriorates.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Sticky Navigation Bar -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span>🔎 OSINT GROUNDING BENCHMARK</span>
+        <span class="badge-frozen">🔒 FROZEN v1.0.0</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#problem" class="nav-link">Problem</a>
+        <a href="#experiment" class="nav-link">Experiment</a>
+        <a href="#results" class="nav-link">Results</a>
+        <a href="#quadrant" class="nav-link">Fidelity vs Grounding</a>
+        <a href="#reproducibility" class="nav-link">Reproducibility</a>
+        <a href="https://osint-grounding-benchmark.streamlit.app" target="_blank" class="btn btn-secondary">🚀 Interactive Demo</a>
+        <a href="https://github.com/rajveer100704/osint-grounding-benchmark" target="_blank" class="btn btn-primary">💻 GitHub Code</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- 1. HERO SECTION (30-SECOND RECRUITER VIEW) -->
+    <section class="hero" id="overview">
+      <div class="hero-subtitle">Independent AI Research • OSINT Agent Evaluation</div>
+      <h1 class="hero-title">Grounding ≠ Fidelity</h1>
+      <p class="hero-lead">
+        Can an AI-generated OSINT report be evidence-grounded while still losing the critical information it was supposed to communicate?
+      </p>
+
+      <!-- Headline Metric Grid -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value teal">83.5%</div>
+          <div class="stat-label">Semantic Preservation</div>
+          <div class="stat-subtext">Condition C (Semantic+LLM)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value red">64.4%</div>
+          <div class="stat-label">Semantic Preservation</div>
+          <div class="stat-subtext">Condition B (Tag Repair)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value indigo">150</div>
+          <div class="stat-label">Human Annotations</div>
+          <div class="stat-subtext">Double-blind gold standard</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value amber">κ = 1.0</div>
+          <div class="stat-label">Inter-Annotator</div>
+          <div class="stat-subtext">50-record overlap check</div>
+        </div>
+      </div>
+
+      <!-- Core Finding Banner -->
+      <div class="finding-banner">
+        <div class="finding-title">Key Research Finding</div>
+        <div class="finding-text">
+          Citation-based surface grounding metrics can improve while investigative fidelity deteriorates—rewarding mechanical evidence substitution over genuine report preservation.
+        </div>
+      </div>
+
+      <!-- Primary CTAs -->
+      <div class="hero-actions">
+        <a href="#problem" class="btn btn-primary">📖 Read Research Walkthrough</a>
+        <a href="https://osint-grounding-benchmark.streamlit.app" target="_blank" class="btn btn-secondary">🚀 Explore Interactive Benchmark</a>
+        <a href="https://github.com/rajveer100704/osint-grounding-benchmark" target="_blank" class="btn btn-secondary">💻 Inspect GitHub Repo</a>
+      </div>
+    </section>
+
+    <!-- 2. THE MOTIVATING PROBLEM -->
+    <section class="section" id="problem">
+      <div class="section-tag">01 / The Motivating Problem</div>
+      <h2 class="section-title">The Citation Fallacy in Automated OSINT Reports</h2>
+      <div class="prose">
+        <p>
+          In autonomous OSINT (Open Source Intelligence) investigations, agents gather raw intelligence from WHOIS, DNS, Shodan, and certificate logs, and use Large Language Models (LLMs) to synthesize structured briefing reports.
+        </p>
+        <p>
+          Existing factual grounding evaluators reward the presence of source/tool citations or matching raw evidence strings. However, a sentence can be <strong>technically evidence-backed while being entirely unrelated to the investigation's original intent</strong>.
+        </p>
+      </div>
+
+      <!-- Pipeline Diagram -->
+      <div class="flow-diagram">
+        <div class="flow-step">
+          <div class="flow-title">OSINT Agent</div>
+          <div class="flow-sub">Passive Reconnaissance</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="flow-title">Raw Evidence</div>
+          <div class="flow-sub">WHOIS, DNS, Shodan</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="flow-title">LLM Synthesis</div>
+          <div class="flow-sub">Draft Briefing Report</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="flow-title">Surface Grounding</div>
+          <div class="flow-sub">Citation Metric</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EXPERIMENTAL DESIGN -->
+    <section class="section" id="experiment">
+      <div class="section-tag">02 / Experimental Setup</div>
+      <h2 class="section-title">Frozen Benchmark Architecture</h2>
+      <div class="prose">
+        <p>
+          To rigorously evaluate grounding systems without dynamic networking noise, we constructed a frozen dataset of <strong>60 controlled investigations</strong> across <strong>20 target domains</strong>. Each upstream investigation draft was passed through 4 distinct repair and evaluation conditions:
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">Condition A — Baseline</div>
+          <p class="stat-subtext">Original upstream LLM report output left completely unchanged.</p>
+        </div>
+        <div class="card">
+          <div class="card-title">Condition B — Tag Repair</div>
+          <p class="stat-subtext">Deterministic tag-based substitution replacing ungrounded claims with nearest evidence matches.</p>
+        </div>
+        <div class="card">
+          <div class="card-title">Condition C — Semantic + LLM Repair</div>
+          <p class="stat-subtext">Semantic evidence matching with LLM-guided context-preserving sentence revision.</p>
+        </div>
+        <div class="card">
+          <div class="card-title">Condition D — Detect Only</div>
+          <p class="stat-subtext">Identifies ungrounded statements without altering original report wording.</p>
+        </div>
+      </div>
+      <a href="https://github.com/rajveer100704/osint-grounding-benchmark/tree/main/benchmark/runners" target="_blank" class="code-link">[View Implementation: benchmark/runners →]</a>
+    </section>
+
+    <!-- 4. THE SURPRISING RESULT & FLAGSHIP CASE -->
+    <section class="section" id="results">
+      <div class="section-tag">03 / Key Findings</div>
+      <h2 class="section-title">The Surprising Result: Mechanical Substitution</h2>
+      <div class="prose">
+        <p>
+          At first glance, rule-based tag repair (Condition B) appears to produce clean, evidence-supported outputs ($98.0\%$ human-supported claims). However, human evaluation reveals that <strong>35.6% of Condition B's outputs lost the original investigative intent</strong> through content substitution.
+        </p>
+      </div>
+
+      <!-- Flagship Failure Box (Berkeley Open Ports) -->
+      <div class="flagship-case-box">
+        <div class="case-header">
+          <div class="case-target">FLAGSHIP FAILURE CASE • Target: berkeley.edu</div>
+          <div class="badge-frozen">Case #042</div>
+        </div>
+        <div class="case-body">
+          <div class="case-row">
+            <div class="case-label">Original Upstream Intent (Draft Question)</div>
+            <div class="case-content">"What services are bound to non-standard ports on the target infrastructure?"</div>
+          </div>
+          <div class="case-row">
+            <div class="case-label">Condition B Output (Deterministic Tag Repair)</div>
+            <div class="case-content red-highlight">"The WHOIS records show creation_date value 1985-04-24."</div>
+          </div>
+          <div class="case-row">
+            <div class="case-label">Matched Evidence Pool Item</div>
+            <div class="case-content">WHOIS Protocol -> creation_date: 1985-04-24</div>
+          </div>
+          <div class="case-row">
+            <div class="case-label">Human Gold Evaluation</div>
+            <div class="case-result-badge">
+              <span class="tag-badge tag-supported">Grounding: SUPPORTED</span>
+              <span class="tag-badge tag-lost">Fidelity: LOST (35.6% Content Loss)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="prose">
+        <strong>The Punchline:</strong> The statement is supported by evidence. The original investigation is not.
+      </p>
+      <a href="https://github.com/rajveer100704/osint-grounding-benchmark/blob/main/reporting/grounded_reporter.py" target="_blank" class="code-link">[View Implementation: reporting/grounded_reporter.py →]</a>
+    </section>
+
+    <!-- 5. FIDELITY VS GROUNDING QUADRANT PLOT -->
+    <section class="section" id="quadrant">
+      <div class="section-tag">04 / Conceptual Synthesis</div>
+      <h2 class="section-title">Grounding vs. Fidelity Quadrant</h2>
+      <div class="prose">
+        <p>
+          Mapping the system conditions on a two-dimensional grid demonstrates how optimizing purely for citation metrics pushes a system rightwards (High Grounding) while dropping downwards (Low Fidelity).
+        </p>
+      </div>
+
+      <div class="quadrant-container">
+        <svg class="quadrant-svg" viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+          <!-- Background Grid & Axes -->
+          <rect x="50" y="30" width="400" height="300" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+          <line x1="250" y1="30" x2="250" y2="330" stroke="#334155" stroke-dasharray="4" />
+          <line x1="50" y1="180" x2="450" y2="180" stroke="#334155" stroke-dasharray="4" />
+          
+          <!-- Axis Labels -->
+          <text x="250" y="365" fill="#94a3b8" font-size="12" font-weight="700" text-anchor="middle" font-family="sans-serif">GROUNDING SCORE → (Human-Supported %)</text>
+          <text x="20" y="180" fill="#94a3b8" font-size="12" font-weight="700" text-anchor="middle" font-family="sans-serif" transform="rotate(-90 20 180)">FIDELITY → (Preservation %)</text>
+
+          <!-- Quadrant Labels -->
+          <text x="350" y="60" fill="#10b981" font-size="12" font-weight="700" text-anchor="middle">IDEAL ZONE (High Grounding + High Fidelity)</text>
+          <text x="350" y="310" fill="#ef4444" font-size="12" font-weight="700" text-anchor="middle">SUBSTITUTION ZONE (Gamed Metric)</text>
+
+          <!-- Points -->
+          <!-- Condition B: High Grounding (98.0%), Low Fidelity (64.4%) -->
+          <circle cx="430" cy="220" r="8" fill="#ef4444" />
+          <text x="430" y="245" fill="#ef4444" font-size="11" font-weight="700" text-anchor="middle">Condition B (Tag Repair)</text>
+          
+          <!-- Condition C: High Grounding (97.4%), High Fidelity (83.5%) -->
+          <circle cx="420" cy="80" r="8" fill="#10b981" />
+          <text x="420" y="105" fill="#10b981" font-size="11" font-weight="700" text-anchor="middle">Condition C (Semantic+LLM)</text>
+
+          <!-- Condition A & D: Low Grounding (34.1%), Med Fidelity (75.0%) -->
+          <circle cx="150" cy="140" r="8" fill="#94a3b8" />
+          <text x="150" y="165" fill="#94a3b8" font-size="11" font-weight="700" text-anchor="middle">Condition A / D (Baseline)</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 6. HUMAN EVALUATION RESULTS MATRIX -->
+    <section class="section" id="human-eval">
+      <div class="section-tag">05 / Rigorous Evaluation</div>
+      <h2 class="section-title">Human Annotation Performance Matrix</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Evaluation Metric</th>
+              <th>Condition B (Tag Repair)</th>
+              <th>Condition C (Semantic+LLM)</th>
+              <th>Key Insight</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Primary: Semantic Preservation</strong></td>
+              <td style="color: var(--accent-red); font-weight:700;">64.4% (96/149)</td>
+              <td style="color: var(--accent-teal); font-weight:700;">83.5% (96/115)</td>
+              <td>Condition C preserves investigative intent +19.1% better</td>
+            </tr>
+            <tr>
+              <td><strong>Primary: Content Loss Rate</strong></td>
+              <td style="color: var(--accent-red); font-weight:700;">35.6% (53/149)</td>
+              <td style="color: var(--accent-teal); font-weight:700;">16.5% (19/115)</td>
+              <td>Condition B causes over 2x higher content loss</td>
+            </tr>
+            <tr>
+              <td><strong>Secondary: Human-Supported Claims %</strong></td>
+              <td>98.0% (146/149)</td>
+              <td>97.4% (112/115)</td>
+              <td>B inflates grounding by substituting non-claims</td>
+            </tr>
+            <tr>
+              <td><strong>Inter-Annotator Agreement (κ)</strong></td>
+              <td colspan="2" style="text-align: center; color: var(--accent-teal); font-weight:700;">Cohen's κ = 1.0000 (50-record overlap)</td>
+              <td>Perfect Agreement between annotators</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <a href="https://github.com/rajveer100704/osint-grounding-benchmark/tree/main/benchmark/human_eval" target="_blank" class="code-link">[View Implementation: benchmark/human_eval →]</a>
+    </section>
+
+    <!-- 7. REPRODUCIBILITY STATUS & LIMITATIONS -->
+    <section class="section" id="reproducibility">
+      <div class="section-tag">06 / Reproducibility & Limitations</div>
+      <h2 class="section-title">Methodological Integrity & Limitations</h2>
+      
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">Reproducibility Status</div>
+          <ul class="checklist">
+            <li><span class="check-icon">✓</span> 42 / 42 Automated pytest tests passing</li>
+            <li><span class="check-icon">✓</span> 60 Frozen investigation artifacts locked</li>
+            <li><span class="check-icon">✓</span> 240 Controlled condition evaluations</li>
+            <li><span class="check-icon">✓</span> 150 Double-blind manual annotations</li>
+            <li><span class="check-icon">✓</span> 50 Independent overlap check records</li>
+            <li><span class="check-icon">✓</span> Cohen's κ = 1.0000 agreement verified</li>
+          </ul>
+        </div>
+        
+        <div class="card">
+          <div class="card-title">Documented Limitations</div>
+          <ul class="checklist">
+            <li><span class="check-icon">•</span> 20 target domains evaluated in passive recon scenarios</li>
+            <li><span class="check-icon">•</span> Gold CONTRADICTED and UNSUPPORTED cases were absent due to high upstream briefing quality</li>
+            <li><span class="check-icon">•</span> Cohen's κ measured on 50-record overlap subset</li>
+            <li><span class="check-icon">•</span> Sentence-level citation metrics serve as proxies for full-report fidelity</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. WHAT I WOULD DO NEXT -->
+    <section class="section" id="future">
+      <div class="section-tag">07 / Future Directions</div>
+      <h2 class="section-title">What I Would Do Next</h2>
+      <div class="finding-banner" style="border-left-color: var(--accent-teal); background-color: rgba(16, 185, 129, 0.08);">
+        <div class="finding-title" style="color: var(--accent-teal);">Next Research Milestone</div>
+        <div class="finding-text" style="font-weight: 500; font-size: 1.05rem;">
+          Construct a synthetic benchmark suite containing deliberately injected false assertions, contradicted DNS records, and unsupported entity claims. This will enable a fine-grained discriminative evaluation of automated grounding validators on hard negative samples.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>OSINT Grounding Benchmark Research • Built by Rajveer • <a href="https://github.com/rajveer100704/osint-grounding-benchmark" target="_blank">View GitHub Repository</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

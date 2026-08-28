@@ -1,0 +1,10 @@
+{
+  "annotation_count": 150,
+  "annotator_1_records": 150,
+  "annotator_2_overlap_records": 50,
+  "claim_detection_accuracy": 0.7667,
+  "claim_detection_f1": 0.7362,
+  "validator_accuracy": 0.8962,
+  "validator_supported_f1": 0.9442,
+  "cohens_kappa": 1.0
+}
