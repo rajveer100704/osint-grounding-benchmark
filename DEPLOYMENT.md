@@ -13,7 +13,7 @@ This guide provides exact step-by-step instructions to deploy both presentation 
              ▼                                                               ▼
     Primary Experience                                              Secondary Experience
     GitHub Pages Case Study                                         Streamlit Interactive Explorer
-    https://rajveer100704.github.io/osint-grounding-benchmark/       https://osint-grounding-benchmark.streamlit.app
+    https://rajveer100704.github.io/osint-grounding-benchmark/       https://osint-grounding-benchmark-100704.streamlit.app
 ```
 
 ---
@@ -58,7 +58,7 @@ The Streamlit app is entrypoint `app.py` in the root directory. It requires **0 
 5. Click **Deploy!**
 6. Streamlit Cloud will install dependencies from `requirements.txt` and launch your app.
 7. Your live Streamlit URL will be:
-   👉 **`https://osint-grounding-benchmark.streamlit.app`**
+   👉 **`https://osint-grounding-benchmark-100704.streamlit.app`**
 
 ---
 

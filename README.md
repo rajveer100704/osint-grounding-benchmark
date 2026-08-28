@@ -5,7 +5,7 @@
 ## 🔗 Explore the Research
 
 **[🌐 Research Case Study (GitHub Pages)](https://rajveer100704.github.io/osint-grounding-benchmark/)** &nbsp;|&nbsp; 
-**[🚀 Interactive Benchmark Explorer (Streamlit Cloud)](https://osint-grounding-benchmark.streamlit.app)** &nbsp;|&nbsp; 
+**[🚀 Interactive Benchmark Explorer (Streamlit Cloud)](https://osint-grounding-benchmark-100704.streamlit.app)** &nbsp;|&nbsp; 
 **[📊 Final Human Eval Report](benchmark/human_eval/final_human_eval_report.md)** &nbsp;|&nbsp; 
 **[💻 Source Code](https://github.com/rajveer100704/osint-grounding-benchmark)**
 
